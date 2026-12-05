@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cxtjjarvbus3h"]
+
+[ext_resource type="Script" uid="uid://b2l7lvrgmpywm" path="res://Scenes/ReusablesBasket/reusables_basket.gd" id="1_w3hys"]
+
+[node name="ReusablesBasket" type="Node" unique_id=881319694]
+script = ExtResource("1_w3hys")
+start_x_range = 100.0
+start_y_range = 100.0

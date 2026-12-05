@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ced421xlyhoys"]
+
+[ext_resource type="Script" uid="uid://bgl28algwwhvt" path="res://Scenes/ReusablesBasket/TestReusable/test_reusable.gd" id="1_rjpye"]
+
+[node name="TestReusable" type="Node2D" unique_id=2115793432]
+script = ExtResource("1_rjpye")
+
+[node name="Label" type="Label" parent="." unique_id=1870124087]
+offset_left = -31.0
+offset_top = -27.0
+offset_right = 31.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 36
+text = "000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer" type="Timer" parent="." unique_id=1025280839]
+wait_time = 1.5
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
