@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bmnyow01x2fs4"]
+
+[ext_resource type="Texture2D" uid="uid://b222dp53bh564" path="res://Assets/Particles/whirl_pool.png" id="1_nkuxi"]
+
+[sub_resource type="Gradient" id="Gradient_3akhb"]
+offsets = PackedFloat32Array(0, 0.25438598, 0.51754385, 0.7982456, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 0.18431373, 0.6509804, 0.7254902, 0.42745098, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="WhirlPool" type="CPUParticles2D" unique_id=1744439789]
+amount = 5
+texture = ExtResource("1_nkuxi")
+speed_scale = 0.25
+emission_shape = 1
+emission_sphere_radius = 2.2
+spread = 0.0
+gravity = Vector2(0, 0)
+orbit_velocity_min = 0.25
+orbit_velocity_max = 0.5
+scale_amount_min = 0.1
+scale_amount_max = 0.3
+color = Color(0.18431373, 0.6509804, 0.7254902, 0.42745098)
+color_initial_ramp = SubResource("Gradient_3akhb")
