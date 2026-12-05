@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://fg7imlcukvjk"]
 
 [ext_resource type="PackedScene" uid="uid://7qy65g83spgb" path="res://Scenes/Player/rescue_boat.tscn" id="1_o8bfy"]
+[ext_resource type="PackedScene" uid="uid://2goe17dkds5k" path="res://Scenes/Components/RiverCurrent/river_current.tscn" id="1_wha8p"]
 [ext_resource type="PackedScene" uid="uid://bmnyow01x2fs4" path="res://Scenes/Components/WhirlPool/whirl_pool.tscn" id="2_3m6a1"]
 
 [node name="River" type="Node2D" unique_id=354897737]
 
-[node name="RescueBoat" parent="." unique_id=1676714829 instance=ExtResource("1_o8bfy")]
-position = Vector2(558, 526)
-
 [node name="WhirlPool" parent="." unique_id=1744439789 instance=ExtResource("2_3m6a1")]
 position = Vector2(419, 131)
+
+[node name="RiverCurrent" parent="." unique_id=57084110 instance=ExtResource("1_wha8p")]
+
+[node name="RescueBoat" parent="." unique_id=1676714829 instance=ExtResource("1_o8bfy")]
+position = Vector2(558, 526)

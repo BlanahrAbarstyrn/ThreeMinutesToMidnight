@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cvthqh5043top" path="res://Assets/Particles/spark_04.png" id="1_6soge"]
 
 [sub_resource type="Gradient" id="Gradient_qsdye"]
-offsets = PackedFloat32Array(0, 0.086904764, 1)
+offsets = PackedFloat32Array(0, 0.1360424, 1)
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0)
 
 [node name="BoatWake" type="CPUParticles2D" unique_id=950242659]
@@ -21,5 +21,5 @@ initial_velocity_min = 50.0
 initial_velocity_max = 70.0
 scale_amount_min = 0.1
 scale_amount_max = 0.3
-color = Color(0.18431373, 0.6509804, 0.7254902, 0.42745098)
+color = Color(0.6323836, 0.92395586, 0.97921795, 0.42745098)
 color_initial_ramp = SubResource("Gradient_qsdye")

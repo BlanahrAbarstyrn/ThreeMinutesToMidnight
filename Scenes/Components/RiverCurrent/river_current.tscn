@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://2goe17dkds5k"]
+
+[ext_resource type="Texture2D" uid="uid://c8jqhgt2stv0v" path="res://Assets/Particles/river_current.png" id="1_m8hep"]
+[ext_resource type="Texture2D" uid="uid://dplvdlh0s1rm" path="res://Assets/Particles/river_current_mirrored.png" id="2_u0q0a"]
+
+[sub_resource type="Gradient" id="Gradient_n8bcc"]
+colors = PackedColorArray(1, 1, 1, 0.85882354, 0, 0.8614189, 0.86560094, 0)
+
+[node name="RiverCurrent" type="Node2D" unique_id=57084110]
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=2129397452]
+position = Vector2(630, -278)
+amount = 300
+texture = ExtResource("1_m8hep")
+lifetime = 60.0
+preprocess = 60.0
+randomness = 1.0
+lifetime_randomness = 0.2
+emission_shape = 3
+emission_rect_extents = Vector2(700, 1)
+direction = Vector2(0, 1)
+spread = 10.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.1
+scale_amount_max = 0.35
+color = Color(0.57254905, 0.80784315, 1, 0.5411765)
+color_initial_ramp = SubResource("Gradient_n8bcc")
+
+[node name="CPUParticles2D2" type="CPUParticles2D" parent="." unique_id=2078905156]
+position = Vector2(507, -279)
+amount = 300
+texture = ExtResource("2_u0q0a")
+lifetime = 60.0
+preprocess = 60.0
+randomness = 1.0
+lifetime_randomness = 0.2
+emission_shape = 3
+emission_rect_extents = Vector2(700, 1)
+direction = Vector2(0, 1)
+spread = 10.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+scale_amount_min = 0.1
+scale_amount_max = 0.35
+color = Color(0.57254905, 0.80784315, 1, 0.5411765)
+color_initial_ramp = SubResource("Gradient_n8bcc")

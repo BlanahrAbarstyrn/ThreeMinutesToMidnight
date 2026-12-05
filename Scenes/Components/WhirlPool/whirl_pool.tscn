@@ -4,19 +4,21 @@
 
 [sub_resource type="Gradient" id="Gradient_3akhb"]
 offsets = PackedFloat32Array(0, 0.25438598, 0.51754385, 0.7982456, 1)
-colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 0.18431373, 0.6509804, 0.7254902, 0.42745098, 1, 1, 1, 1, 1, 1, 1, 0)
+colors = PackedColorArray(1, 1, 1, 0, 1, 0.5803922, 0.5411765, 1, 0.7764189, 0.6291612, 0.33069903, 0.9843137, 1, 0.5803922, 0.5411765, 1, 1, 1, 1, 0)
 
 [node name="WhirlPool" type="CPUParticles2D" unique_id=1744439789]
 amount = 5
 texture = ExtResource("1_nkuxi")
+lifetime = 0.4
+preprocess = 5.0
 speed_scale = 0.25
 emission_shape = 1
-emission_sphere_radius = 2.2
+emission_sphere_radius = 3.0
 spread = 0.0
 gravity = Vector2(0, 0)
 orbit_velocity_min = 0.25
-orbit_velocity_max = 0.5
-scale_amount_min = 0.1
+orbit_velocity_max = 5.0
+scale_amount_min = 0.2
 scale_amount_max = 0.3
-color = Color(0.18431373, 0.6509804, 0.7254902, 0.42745098)
+color = Color(0.74994236, 0.84803164, 0.89823055, 0.42745098)
 color_initial_ramp = SubResource("Gradient_3akhb")
