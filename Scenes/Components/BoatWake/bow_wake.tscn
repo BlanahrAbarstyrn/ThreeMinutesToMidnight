@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cpg1754tdh62w"]
+
+[ext_resource type="Texture2D" uid="uid://cquf0hgavxhme" path="res://Assets/Particles/circle_05.png" id="1_ae1lg"]
+
+[sub_resource type="Curve" id="Curve_ae1lg"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.12018141, 0.35398233), 5.4036813, 5.4036813, 0, 0, Vector2(0.9863946, 0.06194687), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_ae1lg"]
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.6117647)
+
+[node name="BowWake" type="CPUParticles2D" unique_id=860082053]
+rotation = 0.7853982
+amount = 50
+texture = ExtResource("1_ae1lg")
+lifetime = 0.5
+local_coords = true
+direction = Vector2(0, 45)
+spread = 4.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 40.0
+initial_velocity_max = 60.0
+scale_amount_min = 0.05
+scale_amount_max = 0.08
+scale_amount_curve = SubResource("Curve_ae1lg")
+color = Color(0.331152, 0.8297132, 0.91448563, 0.42745098)
+color_initial_ramp = SubResource("Gradient_ae1lg")

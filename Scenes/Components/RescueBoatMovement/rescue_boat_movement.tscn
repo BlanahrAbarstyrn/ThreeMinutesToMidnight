@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://otbwudtp64ag"]
+
+[ext_resource type="Script" uid="uid://b1xb0ixgpjvps" path="res://Scenes/Components/RescueBoatMovement/rescue_boat_movement.gd" id="1_n21e6"]
+
+[node name="RescueBoatMovement" type="Node" unique_id=1550223728]
+script = ExtResource("1_n21e6")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bdftmbqvd4dk4"]
+
+[ext_resource type="PackedScene" uid="uid://cpg1754tdh62w" path="res://Scenes/Components/BoatWake/bow_wake.tscn" id="1_nua1v"]
+
+[node name="BowWakeMirrored" unique_id=860082053 instance=ExtResource("1_nua1v")]
+direction = Vector2(45, 0)

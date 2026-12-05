@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b8eyo7yjw323c"]
+
+[ext_resource type="PackedScene" uid="uid://d6qta27m1465" path="res://Scenes/Components/BoatWake/boat_wake.tscn" id="1_jqqyl"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h07iq"]
+load_path = "res://.godot/imported/spark_04.png-ea77ef8b46ed6bd3427ab270b3c846d5.ctex"
+
+[node name="BoatWakeMirrored" unique_id=950242659 instance=ExtResource("1_jqqyl")]
+texture = SubResource("CompressedTexture2D_h07iq")
