@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://0kngpdjvgwuk"]
+
+[ext_resource type="PackedScene" uid="uid://d2ksxu23auntg" path="res://Scenes/Components/Explosions/explosion.tscn" id="1_vk3pb"]
+[ext_resource type="Texture2D" uid="uid://dde8rpih1somu" path="res://Assets/Particles/magic_05.png" id="2_k4upv"]
+[ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="3_8sgoj"]
+
+[sub_resource type="Curve" id="Curve_8sgoj"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.13035381, 0.77935946), -6.0061, -6.0061, 0, 0, Vector2(0.28119177, 0.92170817), -2.8665473, -2.8665473, 0, 0, Vector2(0.5270018, 0.93594307), 2.4631097, 2.4631097, 0, 0, Vector2(0.69832397, 0.6014235), 3.9226468, 3.9226468, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 6
+
+[sub_resource type="Gradient" id="Gradient_n8bcc"]
+offsets = PackedFloat32Array(0.52228683, 1)
+colors = PackedColorArray(2.844042, 0.88279074, 0.48407474, 1, 0.8352941, 0.23137255, 0.14509805, 1)
+
+[node name="CannonBallExplosion" unique_id=2003825989 instance=ExtResource("1_vk3pb")]
+
+[node name="CPUParticles2D" parent="." index="0" unique_id=227717812]
+amount = 32
+texture = ExtResource("2_k4upv")
+lifetime = 0.8
+explosiveness = 0.75
+randomness = 0.29
+emission_shape = 1
+emission_sphere_radius = 3.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 20.0
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+scale_amount_min = 0.1
+scale_amount_max = 0.12
+scale_amount_curve = SubResource("Curve_8sgoj")
+color_initial_ramp = SubResource("Gradient_n8bcc")
+
+[node name="ExplosionSound" parent="." index="1" unique_id=640794043]
+stream = ExtResource("3_8sgoj")
+volume_db = 0.0

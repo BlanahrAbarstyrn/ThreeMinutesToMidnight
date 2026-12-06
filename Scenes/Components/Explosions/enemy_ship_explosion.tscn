@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://c00i6hidymbh1"]
+
+[ext_resource type="PackedScene" uid="uid://d2ksxu23auntg" path="res://Scenes/Components/Explosions/explosion.tscn" id="1_ql77x"]
+[ext_resource type="Texture2D" uid="uid://cduwjytk28m5y" path="res://Assets/Particles/scorch_02.png" id="2_ipq1s"]
+[ext_resource type="AudioStream" uid="uid://e3c641843bi1" path="res://Assets/Audio/SoundEfffects/large-underwater-explosion.mp3" id="3_603tj"]
+
+[sub_resource type="Curve" id="Curve_8sgoj"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.13035381, 0.5338078), 0.0, 0.0, 0, 0, Vector2(0.21787708, 0.6192171), 2.3582945, 2.3582945, 0, 0, Vector2(0.29608935, 0.9145907), 0.0, 0.0, 0, 0, Vector2(0.44506514, 0.7935943), -0.47775778, -0.47775778, 0, 0, Vector2(0.7001862, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 7
+
+[sub_resource type="Gradient" id="Gradient_n8bcc"]
+offsets = PackedFloat32Array(0, 0.15213178, 0.7393411, 1)
+colors = PackedColorArray(1, 1, 1, 1, 2.454227, 1.4748801, 0.63543963, 1, 2.3164525, 1.4201012, 0.6517997, 1, 1, 0.5686275, 0.20784314, 0.12941177)
+
+[node name="EnemyShipExplosion" unique_id=2003825989 instance=ExtResource("1_ql77x")]
+
+[node name="CPUParticles2D" parent="." index="0" unique_id=227717812]
+amount = 48
+texture = ExtResource("2_ipq1s")
+lifetime = 1.2
+explosiveness = 0.64
+randomness = 0.23
+emission_shape = 2
+emission_sphere_radius = 3.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 15.0
+initial_velocity_max = 20.0
+radial_accel_min = 20.0
+radial_accel_max = 30.0
+angle_max = 360.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+scale_amount_curve = SubResource("Curve_8sgoj")
+color_initial_ramp = SubResource("Gradient_n8bcc")
+
+[node name="ExplosionSound" parent="." index="1" unique_id=640794043]
+stream = ExtResource("3_603tj")
+volume_db = 0.0

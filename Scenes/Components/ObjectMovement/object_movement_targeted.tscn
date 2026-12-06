@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://s5etdjkqqvsg"]
+
+[ext_resource type="Script" uid="uid://bvnaw2ueyw8id" path="res://Scenes/Components/ObjectMovement/object_movement_targeted.gd" id="1_atg0q"]
+
+[node name="ObjectMovementTargeted" type="Node" unique_id=556443108]
+script = ExtResource("1_atg0q")

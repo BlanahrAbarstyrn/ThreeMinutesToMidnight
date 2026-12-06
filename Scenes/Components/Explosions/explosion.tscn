@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d2ksxu23auntg"]
+
+[ext_resource type="Script" uid="uid://2vfttdhfoi7p" path="res://Scenes/Components/Explosions/explosion.gd" id="1_potyv"]
+
+[node name="Explosion" type="Node2D" unique_id=2003825989 node_paths=PackedStringArray("cpu_particles_2d", "explosion_sound")]
+z_index = 20
+script = ExtResource("1_potyv")
+cpu_particles_2d = NodePath("CPUParticles2D")
+explosion_sound = NodePath("ExplosionSound")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=227717812]
+emitting = false
+one_shot = true
+
+[node name="ExplosionSound" type="AudioStreamPlayer" parent="." unique_id=640794043]
+volume_db = -15.0
+
+[connection signal="finished" from="ExplosionSound" to="." method="_on_explosion_sound_finished"]

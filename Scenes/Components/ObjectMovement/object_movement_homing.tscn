@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b0h1extcnyoap"]
+
+[ext_resource type="Script" uid="uid://bfl8l6bauyqwe" path="res://Scenes/Components/ObjectMovement/object_movement_homing.gd" id="1_l544f"]
+
+[node name="ObjectMovementHoming" type="Node" unique_id=649019985]
+script = ExtResource("1_l544f")

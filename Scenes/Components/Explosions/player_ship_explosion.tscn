@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://daektood2ourk"]
+
+[ext_resource type="PackedScene" uid="uid://d2ksxu23auntg" path="res://Scenes/Components/Explosions/explosion.tscn" id="1_2j13a"]
+[ext_resource type="Texture2D" uid="uid://cc735w82836jd" path="res://Assets/Particles/smoke_08.png" id="2_lcfpm"]
+[ext_resource type="AudioStream" uid="uid://c3kbqdpy8dqmp" path="res://Assets/Audio/SoundEfffects/wood-smash.mp3" id="3_hlcve"]
+
+[sub_resource type="Curve" id="Curve_73hck"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.12290503, 0.6014235), 0.0, 0.0, 0, 0, Vector2(0.20670392, 0.658363), -2.918667, -2.918667, 0, 0, Vector2(0.30353814, 0.9145907), 0.0, 0.0, 0, 0, Vector2(0.45251393, 0.83629894), 0.0, 0.0, 0, 0, Vector2(0.66294223, 0.9466192), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 7
+
+[sub_resource type="Gradient" id="Gradient_n8bcc"]
+offsets = PackedFloat32Array(0, 0.46802327, 1)
+colors = PackedColorArray(0.1749846, 0.17498463, 0.1749846, 1, 0.56078434, 0.56078434, 0.2627451, 0.6745098, 1, 1, 1, 1)
+
+[node name="PlayerShipExplosion" unique_id=2003825989 instance=ExtResource("1_2j13a")]
+
+[node name="CPUParticles2D" parent="." index="0" unique_id=227717812]
+amount = 48
+texture = ExtResource("2_lcfpm")
+lifetime = 1.2
+explosiveness = 0.64
+randomness = 0.23
+emission_shape = 2
+emission_sphere_radius = 3.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 30.0
+initial_velocity_max = 40.0
+angle_max = 360.0
+scale_amount_min = 0.08
+scale_amount_max = 0.16
+scale_amount_curve = SubResource("Curve_73hck")
+color_initial_ramp = SubResource("Gradient_n8bcc")
+
+[node name="ExplosionSound" parent="." index="1" unique_id=640794043]
+stream = ExtResource("3_hlcve")
+volume_db = 0.0
