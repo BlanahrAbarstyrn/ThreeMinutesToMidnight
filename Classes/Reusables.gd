@@ -8,9 +8,11 @@ func _enter_tree() -> void:
 	set_disabled()
 
 func set_enabled() -> void:
+	#print("set_enabled")
 	set_deferred("process_mode", Node.PROCESS_MODE_INHERIT)
 	show()
 
 func set_disabled() -> void:
+	#print("set_disabled")
 	set_deferred("process_mode", Node.PROCESS_MODE_DISABLED)
 	hide()

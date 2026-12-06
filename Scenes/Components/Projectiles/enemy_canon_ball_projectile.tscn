@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ct38tngfjxlp6"]
+
+[ext_resource type="PackedScene" uid="uid://bphwtfn6lvc40" path="res://Scenes/Components/Projectiles/projectile.tscn" id="1_fb630"]
+[ext_resource type="Texture2D" uid="uid://be75q7f5libjg" path="res://Assets/Projectiles/cannonBall.png" id="2_ps3io"]
+[ext_resource type="PackedScene" uid="uid://b74l0jquxkjef" path="res://Scenes/Components/ObjectMovement/object_movement.tscn" id="3_ps3io"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rroyj"]
+radius = 7.0
+
+[node name="EnemyCanonBallProjectile" unique_id=400920510 instance=ExtResource("1_fb630")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1590158588]
+modulate = Color(1.1132317, 0.2707934, 0.29250577, 1)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_ps3io")
+
+[node name="VisibleOnScreenNotifier2D" parent="." index="1" unique_id=1629196140]
+rect = Rect2(-8, -8, 16, 16)
+
+[node name="HitBox" parent="." index="3" unique_id=1350447267]
+collision_shape = SubResource("CircleShape2D_rroyj")
+
+[node name="ObjectMovement" parent="." index="4" unique_id=563266187 instance=ExtResource("3_ps3io")]
+speed = 175.0
+direction = Vector2(0, 1)

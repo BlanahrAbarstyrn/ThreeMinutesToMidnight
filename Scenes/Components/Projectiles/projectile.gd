@@ -14,7 +14,7 @@ func _ready() -> void:
 		if child is ObjectMovement:
 			_object_movement = child
 			break
-	assert(_object_movement, "No object_movement for projectile")
+	assert(_object_movement, "No object_movement_targeted for projectile")
 
 func set_enabled() -> void:
 	super()

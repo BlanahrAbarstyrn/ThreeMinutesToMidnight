@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://g08gxw3f6scv"]
+
+[ext_resource type="PackedScene" uid="uid://bphwtfn6lvc40" path="res://Scenes/Components/Projectiles/projectile.tscn" id="1_uoaft"]
+[ext_resource type="Texture2D" uid="uid://ccthtr1j3bj1n" path="res://Assets/Projectiles/Seagull_scaled.png" id="2_gyhid"]
+[ext_resource type="Script" uid="uid://bfl8l6bauyqwe" path="res://Scenes/Components/ObjectMovement/object_movement_homing.gd" id="3_gyhid"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ps3io"]
+radius = 12.0
+height = 90.0
+
+[node name="HomingBirdProjectile" unique_id=400920510 instance=ExtResource("1_uoaft")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1590158588]
+rotation = 1.5707964
+texture = ExtResource("2_gyhid")
+flip_h = true
+
+[node name="VisibleOnScreenNotifier2D" parent="." index="1" unique_id=1629196140]
+rect = Rect2(-25, -51, 50, 102)
+
+[node name="HitBox" parent="." index="3" unique_id=1350447267]
+position = Vector2(3, 0)
+collision_shape = SubResource("CapsuleShape2D_ps3io")
+
+[node name="ObjectMovementHoming" type="Node" parent="." index="4" unique_id=1849801286]
+script = ExtResource("3_gyhid")
+speed = 150.0
+rotation_speed_degrees = 100.0
+metadata/_custom_type_script = "uid://bfl8l6bauyqwe"

@@ -2,11 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://7qy65g83spgb" path="res://Scenes/Player/rescue_boat.tscn" id="1_o8bfy"]
 [ext_resource type="PackedScene" uid="uid://2goe17dkds5k" path="res://Scenes/Components/RiverCurrent/river_current.tscn" id="1_wha8p"]
-[ext_resource type="PackedScene" uid="uid://daektood2ourk" path="res://Scenes/Components/Explosions/player_ship_explosion.tscn" id="4_73hck"]
+[ext_resource type="PackedScene" uid="uid://cwck4fk8px4yt" path="res://Scenes/Components/Projectiles/bomb_projectile.tscn" id="4_rskl4"]
 [ext_resource type="PackedScene" uid="uid://cxtjjarvbus3h" path="res://Scenes/ReusablesBasket/reusables_basket.tscn" id="4_yye6t"]
 [ext_resource type="PackedScene" uid="uid://b0h1extcnyoap" path="res://Scenes/Components/ObjectMovement/object_movement_homing.tscn" id="5_8xx4y"]
 [ext_resource type="Texture2D" uid="uid://ccthtr1j3bj1n" path="res://Assets/Projectiles/Seagull_scaled.png" id="5_73hck"]
 [ext_resource type="AudioStream" uid="uid://7yc2qffoiqtp" path="res://Assets/Audio/SoundEfffects/wooden-ship-interior-ambience.mp3" id="7_rmgsm"]
+[ext_resource type="AudioStream" uid="uid://bgw2tb4ie31nx" path="res://Assets/Audio/MusicTracks/ticking-soundtrack.mp3" id="8_rskl4"]
 
 [node name="River" type="Node2D" unique_id=354897737]
 
@@ -16,7 +17,7 @@
 position = Vector2(596, 698)
 
 [node name="ReusablesBasket" parent="." unique_id=881319694 instance=ExtResource("4_yye6t")]
-test_scene = ExtResource("4_73hck")
+test_scene = ExtResource("4_rskl4")
 
 [node name="Node2D" type="Node2D" parent="." unique_id=704951549]
 position = Vector2(486, 180)
@@ -32,4 +33,9 @@ rotation_speed_degrees = 100.0
 
 [node name="BackgroundSound" type="AudioStreamPlayer" parent="." unique_id=619406]
 stream = ExtResource("7_rmgsm")
+autoplay = true
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1452226088]
+stream = ExtResource("8_rskl4")
+volume_db = -15.0
 autoplay = true
