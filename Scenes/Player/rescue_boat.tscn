@@ -27,14 +27,14 @@ color_initial_ramp = SubResource("Gradient_qsdye")
 
 [node name="BowWake" parent="." unique_id=860082053 instance=ExtResource("4_4luxy")]
 position = Vector2(0, -52.000004)
-scale = Vector2(0.99999994, 0.99999994)
+scale = Vector2(0.9999999, 0.9999999)
 
 [node name="BowWakeMirrored" parent="." unique_id=1706013601 instance=ExtResource("5_r8lud")]
 position = Vector2(1.9073486e-06, -52.000004)
-scale = Vector2(0.99999994, 0.99999994)
+scale = Vector2(0.9999999, 0.9999999)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2035299841]
-rotation = 3.1415927
+rotation = -3.1415925
 texture = ExtResource("1_4561c")
 
 [node name="RescueBoatMovement" parent="." unique_id=1550223728 instance=ExtResource("3_dj21t")]

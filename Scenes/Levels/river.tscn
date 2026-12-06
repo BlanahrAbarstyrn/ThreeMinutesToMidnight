@@ -8,10 +8,13 @@
 [ext_resource type="Texture2D" uid="uid://ccthtr1j3bj1n" path="res://Assets/Projectiles/Seagull_scaled.png" id="5_73hck"]
 [ext_resource type="AudioStream" uid="uid://7yc2qffoiqtp" path="res://Assets/Audio/SoundEfffects/wooden-ship-interior-ambience.mp3" id="7_rmgsm"]
 [ext_resource type="AudioStream" uid="uid://bgw2tb4ie31nx" path="res://Assets/Audio/MusicTracks/ticking-soundtrack.mp3" id="8_rskl4"]
+[ext_resource type="PackedScene" uid="uid://lsot3ry487m" path="res://Scenes/Levels/auto_scrolling_shore_line.tscn" id="9_6tie3"]
 
 [node name="River" type="Node2D" unique_id=354897737]
 
 [node name="RiverCurrent" parent="." unique_id=57084110 instance=ExtResource("1_wha8p")]
+
+[node name="AutoScrollingShoreLine" parent="." unique_id=696101243 instance=ExtResource("9_6tie3")]
 
 [node name="RescueBoat" parent="." unique_id=1676714829 instance=ExtResource("1_o8bfy")]
 position = Vector2(596, 698)

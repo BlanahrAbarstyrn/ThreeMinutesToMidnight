@@ -70,6 +70,18 @@ test={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="player"
+2d_physics/layer_2="enemy_boat"
+2d_physics/layer_3="enemy_cannonball"
+2d_physics/layer_4="player_cannonball"
+2d_physics/layer_5="enemy_targeted_bomb"
+2d_physics/layer_6="enemy_homing_bird"
+2d_physics/layer_7="shoreline"
+2d_physics/layer_8="pickups"
+2d_physics/layer_9="debris"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
