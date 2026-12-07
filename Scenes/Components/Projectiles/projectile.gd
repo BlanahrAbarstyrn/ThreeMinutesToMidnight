@@ -2,7 +2,7 @@ class_name Projectile
 extends Reusables
 
 @export var explosion_scene: PackedScene
-@export var explosion_margin: float = 40.0
+@export var explosion_margin: float = 10.0
 @export var life_timer: Timer
 @export var hit_box: HitBox
 

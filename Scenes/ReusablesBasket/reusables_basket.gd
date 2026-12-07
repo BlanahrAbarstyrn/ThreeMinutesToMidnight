@@ -18,6 +18,9 @@ func _unhandled_input(event: InputEvent) -> void:
 			test_scene
 		)
 
+func _ready() -> void:
+	SignalHub.spawn_reusable.connect(spawn_reusable)
+
 func spawn_reusable(position: Vector2, scene: PackedScene) -> void:
 	call_deferred("spawn_deferred", position, scene)
 

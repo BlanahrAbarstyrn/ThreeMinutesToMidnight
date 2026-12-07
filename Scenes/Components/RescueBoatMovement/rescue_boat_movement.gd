@@ -1,12 +1,5 @@
 extends Node
 
-# Composition:
-# Component Node meant to be used as a child of Node2D nodes (or
-# nodes that inherit from Node2D)
-# Designed to move the parent Node2D node
-# Detects input
-# Exports speed
-
 @export var speed: float = 250
 @export var input_up: String = "up"
 @export var input_down: String = "down"
@@ -25,7 +18,6 @@ func _ready() -> void:
 		queue_free()
 	else:
 		_movement_rect = _parent.get_viewport_rect().grow(-margin)
-
 
 func _physics_process(delta: float) -> void:
 	var input: Vector2 = Vector2(

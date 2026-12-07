@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://djgy6k2yriebx"]
+
+[ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_ej3wa"]
+[ext_resource type="Texture2D" uid="uid://c8tfcfax6kvhe" path="res://Assets/Enemies/ship_blue.png" id="2_7tbkt"]
+[ext_resource type="PackedScene" uid="uid://ct38tngfjxlp6" path="res://Scenes/Components/Projectiles/enemy_canon_ball_projectile.tscn" id="3_7tbkt"]
+[ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="4_pjjqs"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_02wqt"]
+radius = 25.0
+height = 90.0
+
+[node name="EnemyBluePathFollow" unique_id=790899944 instance=ExtResource("1_ej3wa")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1572007486]
+texture = ExtResource("2_7tbkt")
+
+[node name="Shooter" parent="." index="1" unique_id=227008559]
+shoot_wait = 2.0
+shoot_variance = 0.5
+projectileScene = ExtResource("3_7tbkt")
+launch_effect = ExtResource("4_pjjqs")
+
+[node name="HitBox" parent="." index="2" unique_id=1350447267]
+collision_shape = SubResource("CapsuleShape2D_02wqt")

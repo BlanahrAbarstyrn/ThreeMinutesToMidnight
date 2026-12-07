@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ir386n25m01"]
+
+[ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_a74nn"]
+[ext_resource type="Texture2D" uid="uid://isnyx5dj3neu" path="res://Assets/Enemies/ship_green.png" id="2_gvbic"]
+[ext_resource type="PackedScene" uid="uid://cwck4fk8px4yt" path="res://Scenes/Components/Projectiles/bomb_projectile.tscn" id="3_km1ib"]
+[ext_resource type="AudioStream" uid="uid://cogrd2rkxg0lu" path="res://Assets/Audio/SoundEfffects/685916_whoosh.wav" id="4_km1ib"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pjjqs"]
+radius = 25.0
+height = 90.0
+
+[node name="EnemyGreenPathFollow" unique_id=790899944 instance=ExtResource("1_a74nn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1572007486]
+texture = ExtResource("2_gvbic")
+
+[node name="Shooter" parent="." index="1" unique_id=227008559]
+projectileScene = ExtResource("3_km1ib")
+launch_effect = ExtResource("4_km1ib")
+
+[node name="HitBox" parent="." index="2" unique_id=1350447267]
+collision_shape = SubResource("CapsuleShape2D_pjjqs")

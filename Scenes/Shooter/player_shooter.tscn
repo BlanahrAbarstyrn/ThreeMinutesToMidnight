@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bkyclw7eqhusm"]
+
+[ext_resource type="Script" uid="uid://cgwfmhprr3i07" path="res://Scenes/Shooter/player_shooter.gd" id="1_tigow"]
+
+[node name="PlayerShooter" type="Node2D" unique_id=102950750]
+script = ExtResource("1_tigow")
+
+[node name="CoolDownTimer" type="Timer" parent="." unique_id=357170915]
+wait_time = 0.5
+
+[connection signal="timeout" from="CoolDownTimer" to="." method="_on_cool_down_timer_timeout"]

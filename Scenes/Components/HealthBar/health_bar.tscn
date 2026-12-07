@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bnqu3lmnreuqh"]
+
+[node name="HealthBar" type="TextureProgressBar" unique_id=1972697081]
+offset_right = 40.0
+offset_bottom = 40.0

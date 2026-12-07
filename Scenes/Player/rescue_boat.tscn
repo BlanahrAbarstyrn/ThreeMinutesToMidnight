@@ -7,12 +7,19 @@
 [ext_resource type="Texture2D" uid="uid://b0lae8dg1tmvh" path="res://Assets/Particles/spark_04_vertmirror.png" id="3_xl2bl"]
 [ext_resource type="PackedScene" uid="uid://cpg1754tdh62w" path="res://Scenes/Components/BoatWake/bow_wake.tscn" id="4_4luxy"]
 [ext_resource type="PackedScene" uid="uid://bdftmbqvd4dk4" path="res://Scenes/Components/BoatWake/bow_wake_mirrored.tscn" id="5_r8lud"]
+[ext_resource type="PackedScene" uid="uid://bkyclw7eqhusm" path="res://Scenes/Shooter/player_shooter.tscn" id="8_ticxm"]
+[ext_resource type="PackedScene" uid="uid://55sxqtl8for3" path="res://Scenes/Components/Projectiles/rescue_boat_projectile.tscn" id="9_obfue"]
+[ext_resource type="PackedScene" uid="uid://cxwm48vat68t0" path="res://Scenes/Components/HitBox/hit_box.tscn" id="10_obfue"]
 
 [sub_resource type="Gradient" id="Gradient_qsdye"]
 offsets = PackedFloat32Array(0, 0.086904764, 1)
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0)
 
-[node name="RescueBoat" type="Node2D" unique_id=1676714829 groups=["player"]]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rroyj"]
+radius = 20.0
+height = 110.0
+
+[node name="RescueBoat" type="Node2D" unique_id=642593989 groups=["player"]]
 
 [node name="BoatWake" parent="." unique_id=950242659 instance=ExtResource("1_0d8so")]
 position = Vector2(32, 48)
@@ -38,3 +45,12 @@ rotation = -3.1415925
 texture = ExtResource("1_4561c")
 
 [node name="RescueBoatMovement" parent="." unique_id=1550223728 instance=ExtResource("3_dj21t")]
+speed = 175.0
+
+[node name="PlayerShooter" parent="." unique_id=102950750 instance=ExtResource("8_ticxm")]
+position = Vector2(0, -65)
+projectile_scene = ExtResource("9_obfue")
+
+[node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("10_obfue")]
+collision_mask = 6
+collision_shape = SubResource("CapsuleShape2D_rroyj")
