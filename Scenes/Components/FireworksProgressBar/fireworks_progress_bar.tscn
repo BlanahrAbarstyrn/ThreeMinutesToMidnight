@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bxrimmomuc3wj"]
+
+[ext_resource type="Texture2D" uid="uid://cfk708vgtg3r6" path="res://Assets/UI/SliderBar_ProgressBar.png" id="1_tcfgm"]
+[ext_resource type="Script" uid="uid://w3rkhwkpkfj8" path="res://Scenes/Components/FireworksProgressBar/fireworks_progress_bar.gd" id="2_b8pb2"]
+
+[node name="FireworksProgressBar" type="TextureProgressBar" unique_id=905081910]
+custom_minimum_size = Vector2(166, 30)
+offset_right = 166.0
+offset_bottom = 30.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+value = 50.0
+nine_patch_stretch = true
+texture_under = ExtResource("1_tcfgm")
+texture_progress_offset = Vector2(0, -3)
+script = ExtResource("2_b8pb2")

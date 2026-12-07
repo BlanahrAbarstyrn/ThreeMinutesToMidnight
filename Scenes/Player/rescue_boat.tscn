@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bdftmbqvd4dk4" path="res://Scenes/Components/BoatWake/bow_wake_mirrored.tscn" id="5_r8lud"]
 [ext_resource type="PackedScene" uid="uid://bkyclw7eqhusm" path="res://Scenes/Shooter/player_shooter.tscn" id="8_ticxm"]
 [ext_resource type="PackedScene" uid="uid://55sxqtl8for3" path="res://Scenes/Components/Projectiles/rescue_boat_projectile.tscn" id="9_obfue"]
+[ext_resource type="AudioStream" uid="uid://cnc5etr4h7o27" path="res://Assets/Audio/SoundEfffects/punch 5.wav" id="10_glikg"]
 [ext_resource type="PackedScene" uid="uid://cxwm48vat68t0" path="res://Scenes/Components/HitBox/hit_box.tscn" id="10_obfue"]
 
 [sub_resource type="Gradient" id="Gradient_qsdye"]
@@ -50,6 +51,7 @@ speed = 175.0
 [node name="PlayerShooter" parent="." unique_id=102950750 instance=ExtResource("8_ticxm")]
 position = Vector2(0, -65)
 projectile_scene = ExtResource("9_obfue")
+launch_effect = ExtResource("10_glikg")
 
 [node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("10_obfue")]
 collision_mask = 6

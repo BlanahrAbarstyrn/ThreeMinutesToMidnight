@@ -9,8 +9,8 @@ _data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.13035381, 0.77935946), -6.0061
 point_count = 6
 
 [sub_resource type="Gradient" id="Gradient_n8bcc"]
-offsets = PackedFloat32Array(0.52228683, 1)
-colors = PackedColorArray(2.844042, 0.88279074, 0.48407474, 1, 0.8352941, 0.23137255, 0.14509805, 1)
+offsets = PackedFloat32Array(0.49702382, 1)
+colors = PackedColorArray(4.2886553, 1.3500985, 0.75269955, 1, 0.8352941, 0.23137255, 0.14509805, 1)
 
 [node name="CannonBallExplosion" unique_id=2003825989 instance=ExtResource("1_vk3pb")]
 
@@ -35,4 +35,4 @@ color_initial_ramp = SubResource("Gradient_n8bcc")
 
 [node name="ExplosionSound" parent="." index="1" unique_id=640794043]
 stream = ExtResource("3_8sgoj")
-volume_db = 0.0
+volume_db = -10.0

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cdbnnqiswow23"]
+
+[ext_resource type="PackedScene" uid="uid://bxrimmomuc3wj" path="res://Scenes/Components/FireworksProgressBar/fireworks_progress_bar.tscn" id="1_d5p1g"]
+[ext_resource type="Texture2D" uid="uid://c3xfpehkwq2uk" path="res://Assets/UI/Progress02.png" id="2_q7vux"]
+
+[node name="PowderFireworksProgressBar" unique_id=905081910 instance=ExtResource("1_d5p1g")]
+texture_progress = ExtResource("2_q7vux")

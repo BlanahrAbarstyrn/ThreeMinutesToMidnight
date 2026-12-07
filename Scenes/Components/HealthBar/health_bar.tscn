@@ -1,5 +1,13 @@
 [gd_scene format=3 uid="uid://bnqu3lmnreuqh"]
 
+[ext_resource type="Texture2D" uid="uid://cfk708vgtg3r6" path="res://Assets/UI/SliderBar_ProgressBar.png" id="1_erq3v"]
+[ext_resource type="Texture2D" uid="uid://d2umif4oarb1y" path="res://Assets/UI/Progress04.png" id="2_dcrk5"]
+[ext_resource type="Script" uid="uid://djo884t3omvva" path="res://Scenes/Components/HealthBar/health_bar.gd" id="3_7nfv7"]
+
 [node name="HealthBar" type="TextureProgressBar" unique_id=1972697081]
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 246.0
+offset_bottom = 53.0
+nine_patch_stretch = true
+texture_under = ExtResource("1_erq3v")
+texture_progress = ExtResource("2_dcrk5")
+script = ExtResource("3_7nfv7")

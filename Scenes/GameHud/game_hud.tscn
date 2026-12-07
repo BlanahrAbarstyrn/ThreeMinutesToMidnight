@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://cvohur0bfdyqc"]
+
+[ext_resource type="PackedScene" uid="uid://ctltn2xirckvj" path="res://Scenes/Components/FireworksProgressBar/red_fireworks_progress_bar.tscn" id="1_4m6bw"]
+[ext_resource type="PackedScene" uid="uid://cua3dobrj0ntt" path="res://Scenes/Components/FireworksProgressBar/blue_fireworks_progress_bar.tscn" id="2_hnx28"]
+[ext_resource type="LabelSettings" uid="uid://b51hp1cn8dcfw" path="res://Resources/Labels/ui_label_settings.tres" id="3_11qb6"]
+[ext_resource type="Texture2D" uid="uid://b46ocn6pau32e" path="res://Assets/UI/CheckBox06.png" id="4_s4f2v"]
+[ext_resource type="PackedScene" uid="uid://c1w52r8yfeb78" path="res://Scenes/Components/FireworksProgressBar/green_fireworks_progress_bar.tscn" id="5_chrbn"]
+[ext_resource type="PackedScene" uid="uid://cdbnnqiswow23" path="res://Scenes/Components/FireworksProgressBar/powder_fireworks_progress_bar.tscn" id="5_hnx28"]
+[ext_resource type="PackedScene" uid="uid://de5c54ap0myfw" path="res://Scenes/Components/FireworksProgressBar/yellow_fireworks_progress_bar.tscn" id="6_yg7ov"]
+[ext_resource type="AudioStream" uid="uid://bgw2tb4ie31nx" path="res://Assets/Audio/MusicTracks/ticking-soundtrack.mp3" id="8_s4f2v"]
+[ext_resource type="AudioStream" uid="uid://7yc2qffoiqtp" path="res://Assets/Audio/SoundEfffects/wooden-ship-interior-ambience.mp3" id="9_chrbn"]
+
+[node name="GameHud" type="Control" unique_id=1758575208]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1007898831]
+
+[node name="MC" type="MarginContainer" parent="CanvasLayer" unique_id=1639725340]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VB" type="VBoxContainer" parent="CanvasLayer/MC" unique_id=1813807205]
+layout_mode = 2
+
+[node name="HBoxStats" type="HBoxContainer" parent="CanvasLayer/MC/VB" unique_id=174590734]
+layout_mode = 2
+size_flags_vertical = 4
+alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MC/VB/HBoxStats" unique_id=1305302409]
+layout_mode = 2
+size_flags_horizontal = 2
+
+[node name="BalanceBonusTextLabel" type="Label" parent="CanvasLayer/MC/VB/HBoxStats/HBoxContainer" unique_id=2111627710]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "BALANCE"
+label_settings = ExtResource("3_11qb6")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/MC/VB/HBoxStats" unique_id=2105679950]
+layout_mode = 2
+size_flags_horizontal = 10
+alignment = 2
+
+[node name="RawScoreTextLabel" type="Label" parent="CanvasLayer/MC/VB/HBoxStats/HBoxContainer2" unique_id=1415292182]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "SCORE"
+label_settings = ExtResource("3_11qb6")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="HBFireworks" type="HBoxContainer" parent="CanvasLayer/MC/VB" unique_id=895794025]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="BalanceBonusScoreButton" type="TextureButton" parent="CanvasLayer/MC/VB/HBFireworks" unique_id=678510669]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+disabled = true
+button_mask = 0
+texture_normal = ExtResource("4_s4f2v")
+
+[node name="BalanceBonusScoreNumber" type="Label" parent="CanvasLayer/MC/VB/HBFireworks/BalanceBonusScoreButton" unique_id=1200881932]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -22.5
+offset_top = -14.5
+offset_right = 22.5
+offset_bottom = 14.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "000"
+label_settings = ExtResource("3_11qb6")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RedFireworksProgressBar" parent="CanvasLayer/MC/VB/HBFireworks" unique_id=905081910 instance=ExtResource("1_4m6bw")]
+layout_mode = 2
+
+[node name="BlueFireworksProgressBar" parent="CanvasLayer/MC/VB/HBFireworks" unique_id=873827877 instance=ExtResource("2_hnx28")]
+layout_mode = 2
+
+[node name="GreenFireworksProgressBar" parent="CanvasLayer/MC/VB/HBFireworks" unique_id=1203133701 instance=ExtResource("5_chrbn")]
+layout_mode = 2
+
+[node name="YellowFireworksProgressBar" parent="CanvasLayer/MC/VB/HBFireworks" unique_id=1939329127 instance=ExtResource("6_yg7ov")]
+layout_mode = 2
+
+[node name="PowderFireworksProgressBar" parent="CanvasLayer/MC/VB/HBFireworks" unique_id=503421403 instance=ExtResource("5_hnx28")]
+layout_mode = 2
+
+[node name="RawScoreButton" type="TextureButton" parent="CanvasLayer/MC/VB/HBFireworks" unique_id=2047936516]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+disabled = true
+button_mask = 0
+texture_normal = ExtResource("4_s4f2v")
+
+[node name="RawScoreNumber" type="Label" parent="CanvasLayer/MC/VB/HBFireworks/RawScoreButton" unique_id=1692691083]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -22.5
+offset_top = -14.5
+offset_right = 22.5
+offset_bottom = 14.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "0000"
+label_settings = ExtResource("3_11qb6")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1472900327]
+stream = ExtResource("8_s4f2v")
+volume_db = -5.0
+autoplay = true
+
+[node name="BackgroundSound" type="AudioStreamPlayer" parent="." unique_id=1107722455]
+stream = ExtResource("9_chrbn")
+volume_db = 10.0
+autoplay = true

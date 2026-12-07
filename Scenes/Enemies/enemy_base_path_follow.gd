@@ -2,8 +2,42 @@ class_name EnemyBasePathFollow
 extends PathFollow2D
 
 @export var _speed: float = 100.0
+@export var explosion_scene: PackedScene
+
+@onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var health_bar: HealthBar = $HealthBar
+@onready var shooter: Node2D = $Shooter
+@onready var hit_box: HitBox = $HitBox
+
+
+var _can_collide: bool = true
+
+func _ready() -> void:
+	_set_collision(true)
 
 func _physics_process(delta: float) -> void:
 	progress += _speed * delta
 	if progress_ratio > 0.99:
 		queue_free()
+
+func _set_collision(can_collide) -> void:
+	_can_collide = can_collide
+	if !can_collide:
+		hit_box.set_deferred("monitoring", false)
+		hit_box.set_deferred("monitorable", false)
+	else:
+		hit_box.set_deferred("monitoring", true)
+		hit_box.set_deferred("monitorable", true)
+
+func _on_hit_box_hit(damage: int) -> void:
+	health_bar.take_damage(damage)
+
+func _on_health_bar_died() -> void:
+	shooter.set_can_shoot(false)
+	_set_collision(false)
+	SignalHub.emit_spawn_reusable(
+		global_position, explosion_scene
+	)
+	var tween: Tween = create_tween()
+	tween.tween_property(sprite_2d, "modulate", Color("352e32"), 5.0)
+	tween.tween_callback(queue_free)

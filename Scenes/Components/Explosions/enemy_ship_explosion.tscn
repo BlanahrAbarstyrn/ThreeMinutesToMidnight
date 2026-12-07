@@ -29,8 +29,8 @@ initial_velocity_max = 20.0
 radial_accel_min = 20.0
 radial_accel_max = 30.0
 angle_max = 360.0
-scale_amount_min = 0.15
-scale_amount_max = 0.3
+scale_amount_min = 0.3
+scale_amount_max = 0.6
 scale_amount_curve = SubResource("Curve_8sgoj")
 color_initial_ramp = SubResource("Gradient_n8bcc")
 

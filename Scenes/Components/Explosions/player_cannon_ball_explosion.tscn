@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cpw3i5jhsp2vv"]
+
+[ext_resource type="PackedScene" uid="uid://0kngpdjvgwuk" path="res://Scenes/Components/Explosions/cannon_ball_explosion.tscn" id="1_fw0v7"]
+
+[sub_resource type="Gradient" id="Gradient_fw0v7"]
+offsets = PackedFloat32Array(0.52228683, 1)
+colors = PackedColorArray(1, 1, 0.105882354, 1, 0.26903114, 0.5578206, 0.2356863, 1)
+
+[node name="PlayerCannonBallExplosion" unique_id=2003825989 instance=ExtResource("1_fw0v7")]
+
+[node name="CPUParticles2D" parent="." index="0" unique_id=227717812]
+color_initial_ramp = SubResource("Gradient_fw0v7")

@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bphwtfn6lvc40" path="res://Scenes/Components/Projectiles/projectile.tscn" id="1_0m4fl"]
 [ext_resource type="Texture2D" uid="uid://be75q7f5libjg" path="res://Assets/Projectiles/cannonBall.png" id="2_lg81j"]
-[ext_resource type="PackedScene" uid="uid://0kngpdjvgwuk" path="res://Scenes/Components/Explosions/cannon_ball_explosion.tscn" id="2_m8qn0"]
+[ext_resource type="PackedScene" uid="uid://cpw3i5jhsp2vv" path="res://Scenes/Components/Explosions/player_cannon_ball_explosion.tscn" id="2_m8qn0"]
 [ext_resource type="PackedScene" uid="uid://b74l0jquxkjef" path="res://Scenes/Components/ObjectMovement/object_movement.tscn" id="3_rroyj"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_rroyj"]

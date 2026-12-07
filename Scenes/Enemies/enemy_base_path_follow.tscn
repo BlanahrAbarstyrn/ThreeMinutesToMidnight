@@ -2,12 +2,16 @@
 
 [ext_resource type="Script" uid="uid://iiybype4u5av" path="res://Scenes/Enemies/enemy_base_path_follow.gd" id="1_4s4id"]
 [ext_resource type="PackedScene" uid="uid://ca4f5uy55lh5x" path="res://Scenes/Shooter/shooter.tscn" id="2_1aajb"]
+[ext_resource type="PackedScene" uid="uid://c00i6hidymbh1" path="res://Scenes/Components/Explosions/enemy_ship_explosion.tscn" id="2_xvc5f"]
 [ext_resource type="PackedScene" uid="uid://cxwm48vat68t0" path="res://Scenes/Components/HitBox/hit_box.tscn" id="3_f5awi"]
+[ext_resource type="PackedScene" uid="uid://bnqu3lmnreuqh" path="res://Scenes/Components/HealthBar/health_bar.tscn" id="4_02wqt"]
 
 [node name="EnemyBasePathFollow" type="PathFollow2D" unique_id=790899944]
 rotates = false
 loop = false
 script = ExtResource("1_4s4id")
+_speed = 25.0
+explosion_scene = ExtResource("2_xvc5f")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1572007486]
 scale = Vector2(0.8, 0.8)
@@ -18,3 +22,12 @@ position = Vector2(0, 55)
 [node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("3_f5awi")]
 collision_layer = 2
 collision_mask = 9
+
+[node name="HealthBar" parent="." unique_id=1972697081 instance=ExtResource("4_02wqt")]
+offset_left = -35.0
+offset_top = -65.0
+offset_right = 35.0
+offset_bottom = -45.0
+
+[connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]
+[connection signal="died" from="HealthBar" to="." method="_on_health_bar_died"]
