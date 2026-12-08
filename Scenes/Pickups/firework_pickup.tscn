@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://subtpgu2kfv1"]
+
+[ext_resource type="Script" uid="uid://ddq65xld0b780" path="res://Scenes/Pickups/firework_pickup.gd" id="1_vqx5t"]
+[ext_resource type="PackedScene" uid="uid://b0h1extcnyoap" path="res://Scenes/Components/ObjectMovement/object_movement_homing.tscn" id="2_vqx5t"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n8bcc"]
+radius = 15.0
+height = 60.0
+
+[node name="FireworkPickup" type="Node2D" unique_id=1182159818]
+script = ExtResource("1_vqx5t")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1048408009]
+scale = Vector2(0.7, 0.7)
+
+[node name="ObjectMovementHoming" parent="." unique_id=649019985 instance=ExtResource("2_vqx5t")]
+speed = 50.0
+rotation_speed_degrees = 50.0
+
+[node name="LifeTimer" type="Timer" parent="." unique_id=163218635]
+wait_time = 10.0
+one_shot = true
+
+[node name="DetectPickedUp" type="Area2D" parent="." unique_id=1411102097]
+collision_layer = 128
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectPickedUp" unique_id=1229256726]
+shape = SubResource("CapsuleShape2D_n8bcc")
+
+[connection signal="timeout" from="LifeTimer" to="." method="_on_life_timer_timeout"]
+[connection signal="area_entered" from="DetectPickedUp" to="." method="_on_detect_picked_up_area_entered"]

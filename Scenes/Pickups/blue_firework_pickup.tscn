@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://chmvbtm3egh5b"]
+
+[ext_resource type="PackedScene" uid="uid://subtpgu2kfv1" path="res://Scenes/Pickups/firework_pickup.tscn" id="1_eshco"]
+[ext_resource type="Texture2D" uid="uid://bi8g3k0uncyto" path="res://Assets/Pickups/blue_rocket_scaled.png" id="2_eyf3r"]
+
+[node name="BlueFireworkPickup" unique_id=1182159818 instance=ExtResource("1_eshco")]
+boost = "blue"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1048408009]
+texture = ExtResource("2_eyf3r")

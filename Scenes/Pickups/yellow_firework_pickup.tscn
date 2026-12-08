@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dlnfl36owek"]
+
+[ext_resource type="PackedScene" uid="uid://subtpgu2kfv1" path="res://Scenes/Pickups/firework_pickup.tscn" id="1_an3io"]
+[ext_resource type="Texture2D" uid="uid://cko7no821v042" path="res://Assets/Pickups/yellow_rocket_scaled.png" id="2_fqfh2"]
+
+[node name="YellowFireworkPickup" unique_id=1182159818 instance=ExtResource("1_an3io")]
+boost = "yellow"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1048408009]
+texture = ExtResource("2_fqfh2")

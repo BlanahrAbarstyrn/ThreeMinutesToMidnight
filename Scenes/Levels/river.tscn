@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://7qy65g83spgb" path="res://Scenes/Player/rescue_boat.tscn" id="1_o8bfy"]
 [ext_resource type="PackedScene" uid="uid://2goe17dkds5k" path="res://Scenes/Components/RiverCurrent/river_current.tscn" id="1_wha8p"]
 [ext_resource type="PackedScene" uid="uid://cxtjjarvbus3h" path="res://Scenes/ReusablesBasket/reusables_basket.tscn" id="4_yye6t"]
-[ext_resource type="PackedScene" uid="uid://g08gxw3f6scv" path="res://Scenes/Components/Projectiles/homing_bird_projectile.tscn" id="5_rskl4"]
+[ext_resource type="PackedScene" uid="uid://dlnfl36owek" path="res://Scenes/Pickups/yellow_firework_pickup.tscn" id="5_fmpc0"]
 [ext_resource type="PackedScene" uid="uid://h2su6suukepv" path="res://Scenes/Enemies/enemy_red_path_follow.tscn" id="9_6tie3"]
 [ext_resource type="PackedScene" uid="uid://ir386n25m01" path="res://Scenes/Enemies/enemy_green_path_follow.tscn" id="9_fmpc0"]
 [ext_resource type="PackedScene" uid="uid://djgy6k2yriebx" path="res://Scenes/Enemies/enemy_blue_path_follow.tscn" id="10_o4224"]
@@ -28,7 +28,7 @@ autoscroll = Vector2(0, 50)
 [node name="RiverCurrent" parent="." unique_id=57084110 instance=ExtResource("1_wha8p")]
 
 [node name="ReusablesBasket" parent="." unique_id=881319694 instance=ExtResource("4_yye6t")]
-test_scene = ExtResource("5_rskl4")
+test_scene = ExtResource("5_fmpc0")
 
 [node name="RescueBoat" parent="." unique_id=1361342399 instance=ExtResource("1_o8bfy")]
 position = Vector2(599, 713)
