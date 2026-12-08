@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cbitoju1fp8f"]
+
+[ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="1_n5kkh"]
+[ext_resource type="Texture2D" uid="uid://cko7no821v042" path="res://Assets/Pickups/yellow_rocket_scaled.png" id="2_5sl15"]
+
+[node name="FloatingYellowFirework" unique_id=1182159818 instance=ExtResource("1_n5kkh")]
+boost = "yellow"
+
+[node name="Sprite2D" parent="." index="1" unique_id=1048408009]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_5sl15")
+
+[editable path="ObjectMovementHoming"]

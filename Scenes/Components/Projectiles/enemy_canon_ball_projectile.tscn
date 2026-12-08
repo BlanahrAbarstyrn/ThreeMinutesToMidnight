@@ -22,6 +22,7 @@ rect = Rect2(-8, -8, 16, 16)
 [node name="HitBox" parent="." index="3" unique_id=1350447267]
 collision_layer = 4
 collision_shape = SubResource("CircleShape2D_rroyj")
+damage_dealt = 8
 
 [node name="ObjectMovement" parent="." index="4" unique_id=563266187 instance=ExtResource("3_ps3io")]
 speed = 175.0

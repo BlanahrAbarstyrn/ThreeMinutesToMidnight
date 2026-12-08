@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://nh6235krs3iw"]
+
+[ext_resource type="PackedScene" uid="uid://subtpgu2kfv1" path="res://Scenes/Pickups/firework_pickup.tscn" id="1_dl232"]
+[ext_resource type="Texture2D" uid="uid://de6y8hf2px5hr" path="res://Assets/Pickups/crateWood_side.png" id="2_316ew"]
+[ext_resource type="Texture2D" uid="uid://cjwvevu07x6aq" path="res://Assets/Particles/smoke_09.png" id="2_w4k42"]
+[ext_resource type="PackedScene" uid="uid://cp56ebicfcv78" path="res://Scenes/Components/ObjectMovement/float_down_stream_movement.tscn" id="4_w4k42"]
+
+[sub_resource type="Gradient" id="Gradient_n8bcc"]
+colors = PackedColorArray(0.08536687, 0.37160838, 0.41497388, 0.6862745, 0.6313726, 0.9254902, 0.98039216, 0.42745098)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_w4k42"]
+radius = 25.0
+height = 50.0
+
+[node name="PowderFireworkPickup" unique_id=1182159818 instance=ExtResource("1_dl232")]
+boost = "powder"
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." index="0" unique_id=13592004]
+amount = 10
+texture = ExtResource("2_w4k42")
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+angle_min = -360.0
+angle_max = 360.0
+scale_amount_min = 0.05
+scale_amount_max = 0.2
+color_ramp = SubResource("Gradient_n8bcc")
+
+[node name="Sprite2D" parent="." index="1" unique_id=1048408009]
+rotation = 0.7853982
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_316ew")
+
+[node name="ObjectMovementHoming" parent="." index="2" unique_id=649019985]
+process_mode = 4
+
+[node name="LifeTimer" parent="." index="3" unique_id=163218635]
+wait_time = 60.0
+
+[node name="CollisionShape2D" parent="DetectPickedUp" parent_id_path=PackedInt32Array(1411102097) index="0" unique_id=1229256726]
+visible = false
+shape = SubResource("CapsuleShape2D_w4k42")
+
+[node name="FloatDownStreamMovement" parent="." index="5" unique_id=2099064797 instance=ExtResource("4_w4k42")]
+speed = 75.0
+rotation_speed_degrees = 50.0
+direction = Vector2(0, 1)
+
+[editable path="ObjectMovementHoming"]

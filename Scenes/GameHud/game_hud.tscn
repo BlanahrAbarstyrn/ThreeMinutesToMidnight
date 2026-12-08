@@ -13,6 +13,7 @@
 [ext_resource type="AudioStream" uid="uid://ejtbo5752qk8" path="res://Assets/Audio/SoundEfffects/pickup_sound_effect.mp3" id="10_chrbn"]
 
 [node name="GameHud" type="Control" unique_id=1758575208]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,6 +21,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yg7ov")
+red_boost = 8
+green_boost = 15
+yellow_boost = 20
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1007898831]
 

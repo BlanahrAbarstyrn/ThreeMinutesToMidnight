@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dwkwc1qsidugh"]
+
+[ext_resource type="Script" uid="uid://d2bjmfs7lw6d" path="res://Scenes/SpawnNode/spawn_node.gd" id="1_einns"]
+[ext_resource type="PackedScene" uid="uid://bsgennsoll3wn" path="res://Scenes/Pickups/floating_red_firework.tscn" id="2_sgqie"]
+[ext_resource type="PackedScene" uid="uid://b4qcovrvrkddr" path="res://Scenes/Pickups/floating_blue_firework.tscn" id="3_5y4gp"]
+[ext_resource type="PackedScene" uid="uid://dngjnivx3uo3" path="res://Scenes/Pickups/floating_green_firework.tscn" id="4_ac1b4"]
+[ext_resource type="PackedScene" uid="uid://cbitoju1fp8f" path="res://Scenes/Pickups/floating_yellow_firework.tscn" id="5_usyvr"]
+[ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="6_opis1"]
+
+[node name="SpawnNode" type="Node" unique_id=1604661385]
+script = ExtResource("1_einns")
+scenes = Array[PackedScene]([ExtResource("2_sgqie"), ExtResource("3_5y4gp"), ExtResource("4_ac1b4"), ExtResource("5_usyvr"), ExtResource("6_opis1")])
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1836356611]
+
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_spawn_timer_timeout"]

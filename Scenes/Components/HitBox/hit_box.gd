@@ -34,7 +34,7 @@ func _ready() -> void:
 	reset()
 
 func reset() -> void:
-	print(get_parent().name, " hitbox reset")
+	#print(get_parent().name, " hitbox reset")
 	_collisions_left = max_collisions
 	invincible_timer.start(invincible_duration)
 	_invincible = true
@@ -44,7 +44,7 @@ func _on_area_entered(area: Area2D) -> void:
 	if area is HitBox: hit.emit(area.damage_dealt)
 	_collisions_left -= 1
 	if _collisions_left <= 0:
-		print(get_parent().name, " hitbox died")
+		#print(get_parent().name, " hitbox died")
 		died.emit(area)
 
 

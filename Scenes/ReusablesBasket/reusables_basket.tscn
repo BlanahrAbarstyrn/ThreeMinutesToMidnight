@@ -4,5 +4,3 @@
 
 [node name="ReusablesBasket" type="Node" unique_id=881319694]
 script = ExtResource("1_w3hys")
-start_x_range = 100.0
-start_y_range = 100.0

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cp56ebicfcv78"]
+
+[ext_resource type="Script" uid="uid://durrv1etvufec" path="res://Scenes/Components/ObjectMovement/float_down_stream_movement.gd" id="1_fwdlo"]
+
+[node name="FloatDownStreamMovement" type="Node" unique_id=2099064797]
+script = ExtResource("1_fwdlo")

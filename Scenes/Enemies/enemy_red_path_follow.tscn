@@ -24,3 +24,4 @@ launch_effect = ExtResource("4_npbwp")
 
 [node name="HitBox" parent="." index="2" unique_id=1350447267]
 collision_shape = SubResource("CapsuleShape2D_km1ib")
+damage_dealt = 8

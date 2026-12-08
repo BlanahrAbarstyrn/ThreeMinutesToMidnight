@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bsgennsoll3wn"]
+
+[ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="1_6e0ei"]
+[ext_resource type="Texture2D" uid="uid://dmhtpf5vvq0ku" path="res://Assets/Pickups/red_rocket_scaled.png" id="2_6h17o"]
+
+[node name="FloatingRedFirework" unique_id=1182159818 instance=ExtResource("1_6e0ei")]
+boost = "red"
+
+[node name="Sprite2D" parent="." index="1" unique_id=1048408009]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_6h17o")
+
+[node name="CollisionShape2D" parent="DetectPickedUp" parent_id_path=PackedInt32Array(1411102097) index="0" unique_id=1229256726]
+visible = true
+
+[editable path="ObjectMovementHoming"]

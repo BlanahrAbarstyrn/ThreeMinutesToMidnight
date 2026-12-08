@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b4qcovrvrkddr"]
+
+[ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="1_hgs00"]
+[ext_resource type="Texture2D" uid="uid://bi8g3k0uncyto" path="res://Assets/Pickups/blue_rocket_scaled.png" id="2_t75t3"]
+
+[node name="FloatingBlueFirework" unique_id=1182159818 instance=ExtResource("1_hgs00")]
+boost = "blue"
+
+[node name="Sprite2D" parent="." index="1" unique_id=1048408009]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_t75t3")
+
+[editable path="ObjectMovementHoming"]

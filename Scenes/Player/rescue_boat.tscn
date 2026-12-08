@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://d6qta27m1465" path="res://Scenes/Components/BoatWake/boat_wake.tscn" id="1_0d8so"]
 [ext_resource type="Texture2D" uid="uid://bf87i27n83p6y" path="res://Assets/ship (1).png" id="1_4561c"]
+[ext_resource type="Script" uid="uid://v5ydo76viaas" path="res://Scenes/Player/rescue_boat.gd" id="1_ssat0"]
 [ext_resource type="PackedScene" uid="uid://b8eyo7yjw323c" path="res://Scenes/Components/BoatWake/boat_wake_mirrored.tscn" id="2_ftrc2"]
 [ext_resource type="PackedScene" uid="uid://otbwudtp64ag" path="res://Scenes/Components/RescueBoatMovement/rescue_boat_movement.tscn" id="3_dj21t"]
 [ext_resource type="Texture2D" uid="uid://b0lae8dg1tmvh" path="res://Assets/Particles/spark_04_vertmirror.png" id="3_xl2bl"]
@@ -21,6 +22,7 @@ radius = 20.0
 height = 110.0
 
 [node name="RescueBoat" type="Node2D" unique_id=642593989 groups=["player"]]
+script = ExtResource("1_ssat0")
 
 [node name="BoatWake" parent="." unique_id=950242659 instance=ExtResource("1_0d8so")]
 position = Vector2(32, 48)
@@ -56,3 +58,6 @@ launch_effect = ExtResource("10_glikg")
 [node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("10_obfue")]
 collision_mask = 6
 collision_shape = SubResource("CapsuleShape2D_rroyj")
+damage_dealt = 0
+
+[connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]
