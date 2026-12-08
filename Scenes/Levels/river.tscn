@@ -7,9 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://cxtjjarvbus3h" path="res://Scenes/ReusablesBasket/reusables_basket.tscn" id="4_yye6t"]
 [ext_resource type="PackedScene" uid="uid://dlnfl36owek" path="res://Scenes/Pickups/yellow_firework_pickup.tscn" id="5_fmpc0"]
 [ext_resource type="PackedScene" uid="uid://h2su6suukepv" path="res://Scenes/Enemies/enemy_red_path_follow.tscn" id="9_6tie3"]
-[ext_resource type="PackedScene" uid="uid://ir386n25m01" path="res://Scenes/Enemies/enemy_green_path_follow.tscn" id="9_fmpc0"]
-[ext_resource type="PackedScene" uid="uid://djgy6k2yriebx" path="res://Scenes/Enemies/enemy_blue_path_follow.tscn" id="10_o4224"]
-[ext_resource type="PackedScene" uid="uid://b6agbhpsi1xax" path="res://Scenes/Enemies/enemy_yellow_path_follow.tscn" id="11_o4224"]
 
 [sub_resource type="Curve2D" id="Curve2D_rskl4"]
 _data = {
@@ -38,15 +35,3 @@ curve = SubResource("Curve2D_rskl4")
 
 [node name="EnemyRedPathFollow" parent="Path2D" unique_id=790899944 instance=ExtResource("9_6tie3")]
 position = Vector2(106, 312)
-
-[node name="EnemyYellowPathFollow" parent="Path2D" unique_id=1491356141 instance=ExtResource("11_o4224")]
-position = Vector2(205.98744, 313.2059)
-progress = 100.0
-
-[node name="EnemyGreenPathFollow" parent="Path2D" unique_id=1586593733 instance=ExtResource("9_fmpc0")]
-position = Vector2(355.9809, 315.0148)
-progress = 250.0
-
-[node name="EnemyBluePathFollow" parent="Path2D" unique_id=1677271118 instance=ExtResource("10_o4224")]
-position = Vector2(280.98233, 314.1103)
-progress = 175.0

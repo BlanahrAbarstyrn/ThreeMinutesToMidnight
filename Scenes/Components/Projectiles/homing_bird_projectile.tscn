@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ccthtr1j3bj1n" path="res://Assets/Projectiles/Seagull_scaled.png" id="2_gyhid"]
 [ext_resource type="PackedScene" uid="uid://0kngpdjvgwuk" path="res://Scenes/Components/Explosions/cannon_ball_explosion.tscn" id="2_w4w3k"]
 [ext_resource type="Script" uid="uid://bfl8l6bauyqwe" path="res://Scenes/Components/ObjectMovement/object_movement_homing.gd" id="3_gyhid"]
+[ext_resource type="AudioStream" uid="uid://cb7xvp5eij7hi" path="res://Assets/Audio/SoundEfffects/seagull-sound-effect.mp3" id="5_2eye8"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ps3io"]
 radius = 12.0
@@ -18,6 +19,7 @@ texture = ExtResource("2_gyhid")
 flip_h = true
 
 [node name="VisibleOnScreenNotifier2D" parent="." index="1" unique_id=1629196140]
+visible = false
 rect = Rect2(-25, -51, 50, 102)
 
 [node name="HitBox" parent="." index="3" unique_id=1350447267]
@@ -29,6 +31,11 @@ invincible_duration = 1.0
 
 [node name="ObjectMovementHoming" type="Node" parent="." index="4" unique_id=1849801286]
 script = ExtResource("3_gyhid")
-speed = 150.0
-rotation_speed_degrees = 100.0
+speed = 200.0
+rotation_speed_degrees = 30.0
 metadata/_custom_type_script = "uid://bfl8l6bauyqwe"
+
+[node name="SeagullCry" type="AudioStreamPlayer2D" parent="." index="5" unique_id=2090849213]
+stream = ExtResource("5_2eye8")
+volume_db = 15.0
+autoplay = true

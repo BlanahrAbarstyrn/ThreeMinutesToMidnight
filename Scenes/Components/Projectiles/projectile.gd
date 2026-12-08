@@ -31,6 +31,8 @@ func explode(collider_position: Vector2) -> void:
 	)
 
 func _on_visible_on_screen_notifier_2d_screen_exited() -> void:
+	## Toggle Visibility to Hide in HomingBirdProjectile to mute signal
+	## HomingBird to stay active until LifeTimer runs out or is shot
 	if visible:
 		set_disabled()
 
