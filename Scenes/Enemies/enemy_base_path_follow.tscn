@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://ca4f5uy55lh5x" path="res://Scenes/Shooter/shooter.tscn" id="2_1aajb"]
 [ext_resource type="PackedScene" uid="uid://c00i6hidymbh1" path="res://Scenes/Components/Explosions/enemy_ship_explosion.tscn" id="2_xvc5f"]
 [ext_resource type="PackedScene" uid="uid://cxwm48vat68t0" path="res://Scenes/Components/HitBox/hit_box.tscn" id="3_f5awi"]
+[ext_resource type="PackedScene" uid="uid://g08gxw3f6scv" path="res://Scenes/Components/Projectiles/homing_bird_projectile.tscn" id="3_wtbgd"]
 [ext_resource type="PackedScene" uid="uid://bnqu3lmnreuqh" path="res://Scenes/Components/HealthBar/health_bar.tscn" id="4_02wqt"]
 
 [node name="EnemyBasePathFollow" type="PathFollow2D" unique_id=790899944]
@@ -12,6 +13,7 @@ loop = false
 script = ExtResource("1_4s4id")
 _speed = 25.0
 explosion_scene = ExtResource("2_xvc5f")
+spawn_homingbird_scene = ExtResource("3_wtbgd")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1572007486]
 scale = Vector2(0.8, 0.8)

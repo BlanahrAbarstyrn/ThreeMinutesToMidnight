@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://h2su6suukepv"]
 
 [ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_a5gkt"]
+[ext_resource type="PackedScene" uid="uid://c2c3l2tlv8cb4" path="res://Scenes/Pickups/red_firework_pickup.tscn" id="2_npbwp"]
 [ext_resource type="Texture2D" uid="uid://3iqn25jbikep" path="res://Assets/Enemies/ship_red.png" id="2_oa2p2"]
 [ext_resource type="PackedScene" uid="uid://ct38tngfjxlp6" path="res://Scenes/Components/Projectiles/enemy_canon_ball_projectile.tscn" id="3_hpm7x"]
 [ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="4_npbwp"]
@@ -10,6 +11,7 @@ radius = 25.0
 height = 90.0
 
 [node name="EnemyRedPathFollow" unique_id=790899944 instance=ExtResource("1_a5gkt")]
+spawn_firework_pickup = ExtResource("2_npbwp")
 
 [node name="Sprite2D" parent="." index="0" unique_id=1572007486]
 texture = ExtResource("2_oa2p2")

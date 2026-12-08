@@ -3,6 +3,9 @@ extends PathFollow2D
 
 @export var _speed: float = 100.0
 @export var explosion_scene: PackedScene
+@export var spawn_homingbird_scene: PackedScene
+@export var spawn_homingbird_chance: float = 15.0
+@export var spawn_firework_pickup: PackedScene
 
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var health_bar: HealthBar = $HealthBar
@@ -29,6 +32,14 @@ func _set_collision(can_collide) -> void:
 		hit_box.set_deferred("monitoring", true)
 		hit_box.set_deferred("monitorable", true)
 
+func create_scene_chance(scene: PackedScene, chance: float) -> void:
+	if scene and randf() < chance:
+		SignalHub.emit_spawn_reusable(global_position, scene)
+
+func create_firework_scene(scene: PackedScene) -> void:
+	if scene:
+		SignalHub.emit_spawn_reusable(global_position, scene)
+
 func _on_hit_box_hit(damage: int) -> void:
 	health_bar.take_damage(damage)
 
@@ -38,6 +49,8 @@ func _on_health_bar_died() -> void:
 	SignalHub.emit_spawn_reusable(
 		global_position, explosion_scene
 	)
+	create_scene_chance(spawn_homingbird_scene, spawn_homingbird_chance)
+	create_firework_scene(spawn_firework_pickup)
 	var tween: Tween = create_tween()
 	tween.tween_property(sprite_2d, "modulate", Color("352e32"), 5.0)
 	tween.tween_callback(queue_free)
