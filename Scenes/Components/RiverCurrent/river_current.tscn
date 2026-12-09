@@ -7,6 +7,7 @@
 colors = PackedColorArray(1, 1, 1, 0.85882354, 0, 0.8614189, 0.86560094, 0)
 
 [node name="RiverCurrent" type="Node2D" unique_id=57084110]
+z_index = -10
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=2129397452]
 position = Vector2(630, -278)

@@ -18,7 +18,6 @@ signal hit(damage: int)
 @export var max_collisions: int = 1
 @export var damage_dealt: int = 15
 @export var invincible_duration: float = 0.05
-@export var rocket_color: String = "set color"
 
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var invincible_timer: Timer = $InvincibleTimer

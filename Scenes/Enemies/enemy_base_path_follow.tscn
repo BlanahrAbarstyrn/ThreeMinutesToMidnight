@@ -24,9 +24,9 @@ scale = Vector2(0.8, 0.8)
 position = Vector2(0, 55)
 
 [node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("3_f5awi")]
+z_index = 5
 collision_layer = 2
 collision_mask = 9
-invincible_duration = 0.01
 
 [node name="HealthBar" parent="." unique_id=1972697081 instance=ExtResource("4_02wqt")]
 offset_left = -35.0

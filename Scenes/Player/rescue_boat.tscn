@@ -56,6 +56,7 @@ projectile_scene = ExtResource("9_obfue")
 launch_effect = ExtResource("10_glikg")
 
 [node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("10_obfue")]
+z_index = 10
 collision_mask = 6
 collision_shape = SubResource("CapsuleShape2D_rroyj")
 damage_dealt = 0
