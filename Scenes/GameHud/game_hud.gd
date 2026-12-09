@@ -28,7 +28,6 @@ func _process(_delta: float) -> void:
 	calc_raw_score_value()
 	calc_balance_score_value()
 
-
 func on_player_take_loss(loss: int) -> void:
 	if loss <= red_boost:
 		red_fireworks_progress_bar.value = set_progress_bar_value(red_fireworks_progress_bar, red_boost, -1)
@@ -45,7 +44,8 @@ func on_player_take_loss(loss: int) -> void:
 
 
 func on_firework_pickup(boost: String, plus_or_minus: int) -> void:
-	boost_sound.play()
+	if plus_or_minus > 0:
+		boost_sound.play()
 	
 	match boost:
 		"red":
@@ -107,7 +107,7 @@ func calc_balance_score_value() -> void:
 	
 	# Dividing the sum of squares by 4 gives the average squared deviation (the variance),
 	# and sqrt turns that back into the spread (the standard deviation) on the same 0 to 100 scale.
-		
+	
 	var sum_of_squares: float = 0.0
 	for i in range(4):
 		sum_of_squares += pow(float(progress_bars[i]) - fireworks_mean, 2)

@@ -11,6 +11,7 @@ radius = 25.0
 height = 90.0
 
 [node name="EnemyGreenPathFollow" unique_id=790899944 instance=ExtResource("1_a74nn")]
+_speed = 125.0
 spawn_firework_pickup = ExtResource("2_8yt50")
 
 [node name="Sprite2D" parent="." index="0" unique_id=1572007486]

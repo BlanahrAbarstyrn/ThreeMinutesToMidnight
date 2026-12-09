@@ -6,7 +6,7 @@
 script = ExtResource("1_tigow")
 
 [node name="CoolDownTimer" type="Timer" parent="." unique_id=357170915]
-wait_time = 0.5
+wait_time = 0.1
 
 [node name="LaunchSound" type="AudioStreamPlayer2D" parent="." unique_id=1292844295]
 

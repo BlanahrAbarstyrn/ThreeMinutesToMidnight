@@ -4,8 +4,10 @@ extends PathFollow2D
 @export var _speed: float = 100.0
 @export var explosion_scene: PackedScene
 @export var spawn_homingbird_scene: PackedScene
-@export var spawn_homingbird_chance: float = 15.0
+@export var spawn_homingbird_chance: float = 0.3
 @export var spawn_firework_pickup: PackedScene
+@export var spawn_powder_scene: PackedScene
+@export var spawn_powder_chance: float = 0.6
 
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var health_bar: HealthBar = $HealthBar
@@ -50,6 +52,7 @@ func _on_health_bar_died() -> void:
 		global_position, explosion_scene
 	)
 	create_scene_chance(spawn_homingbird_scene, spawn_homingbird_chance)
+	create_scene_chance(spawn_powder_scene, spawn_powder_chance)
 	create_firework_scene(spawn_firework_pickup)
 	var tween: Tween = create_tween()
 	tween.tween_property(sprite_2d, "modulate", Color("352e32"), 5.0)

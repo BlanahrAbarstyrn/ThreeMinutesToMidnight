@@ -17,7 +17,8 @@ signal hit(damage: int)
 			apply_shape()
 @export var max_collisions: int = 1
 @export var damage_dealt: int = 15
-@export var invincible_duration: float = 0.01
+@export var invincible_duration: float = 0.05
+@export var rocket_color: String = "set color"
 
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var invincible_timer: Timer = $InvincibleTimer
@@ -41,7 +42,8 @@ func reset() -> void:
 
 func _on_area_entered(area: Area2D) -> void:
 	if _invincible: return
-	if area is HitBox: hit.emit(area.damage_dealt)
+	if area is HitBox:
+		hit.emit(area.damage_dealt)
 	_collisions_left -= 1
 	if _collisions_left <= 0:
 		#print(get_parent().name, " hitbox died")

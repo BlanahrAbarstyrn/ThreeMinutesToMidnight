@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://xkp7ijxk0wmn"]
+
+[ext_resource type="PackedScene" uid="uid://cwck4fk8px4yt" path="res://Scenes/Components/Projectiles/bomb_projectile.tscn" id="1_edb4r"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_edb4r"]
+load_path = "res://.godot/imported/Bomb.png-7269b2367e606dad4ab071c59b16a46c.ctex"
+
+[node name="YellowBombProjectile" unique_id=400920510 instance=ExtResource("1_edb4r")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1590158588]
+modulate = Color(0.654902, 0.7490196, 0.29411766, 0.6)
+texture = SubResource("CompressedTexture2D_edb4r")
+
+[node name="HitBox" parent="." index="3" unique_id=1350447267]
+damage_dealt = 20
+rocket_color = "yellow"

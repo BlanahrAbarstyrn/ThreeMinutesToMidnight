@@ -47,6 +47,7 @@ collision_mask = 9
 collision_shape = SubResource("CircleShape2D_4db16")
 damage_dealt = 10
 invincible_duration = 0.5
+rocket_color = "blue"
 
 [node name="ObjectMovement" parent="." index="5" unique_id=563266187 instance=ExtResource("7_21cpa")]
 speed = 200.0

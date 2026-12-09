@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cxwm48vat68t0" path="res://Scenes/Components/HitBox/hit_box.tscn" id="3_f5awi"]
 [ext_resource type="PackedScene" uid="uid://g08gxw3f6scv" path="res://Scenes/Components/Projectiles/homing_bird_projectile.tscn" id="3_wtbgd"]
 [ext_resource type="PackedScene" uid="uid://bnqu3lmnreuqh" path="res://Scenes/Components/HealthBar/health_bar.tscn" id="4_02wqt"]
+[ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="4_iglbf"]
 
 [node name="EnemyBasePathFollow" type="PathFollow2D" unique_id=790899944]
 rotates = false
@@ -14,7 +15,7 @@ script = ExtResource("1_4s4id")
 _speed = 25.0
 explosion_scene = ExtResource("2_xvc5f")
 spawn_homingbird_scene = ExtResource("3_wtbgd")
-spawn_homingbird_chance = 0.3
+spawn_powder_scene = ExtResource("4_iglbf")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1572007486]
 scale = Vector2(0.8, 0.8)
@@ -25,6 +26,7 @@ position = Vector2(0, 55)
 [node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("3_f5awi")]
 collision_layer = 2
 collision_mask = 9
+invincible_duration = 0.01
 
 [node name="HealthBar" parent="." unique_id=1972697081 instance=ExtResource("4_02wqt")]
 offset_left = -35.0

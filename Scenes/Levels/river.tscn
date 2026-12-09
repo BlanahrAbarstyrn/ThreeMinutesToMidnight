@@ -6,17 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://2goe17dkds5k" path="res://Scenes/Components/RiverCurrent/river_current.tscn" id="1_wha8p"]
 [ext_resource type="PackedScene" uid="uid://cxtjjarvbus3h" path="res://Scenes/ReusablesBasket/reusables_basket.tscn" id="4_yye6t"]
 [ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="5_fmpc0"]
-[ext_resource type="PackedScene" uid="uid://djgy6k2yriebx" path="res://Scenes/Enemies/enemy_blue_path_follow.tscn" id="8_fmpc0"]
-[ext_resource type="PackedScene" uid="uid://h2su6suukepv" path="res://Scenes/Enemies/enemy_red_path_follow.tscn" id="9_6tie3"]
-[ext_resource type="PackedScene" uid="uid://ir386n25m01" path="res://Scenes/Enemies/enemy_green_path_follow.tscn" id="9_o4224"]
-[ext_resource type="PackedScene" uid="uid://b6agbhpsi1xax" path="res://Scenes/Enemies/enemy_yellow_path_follow.tscn" id="10_ibl52"]
+[ext_resource type="PackedScene" uid="uid://do13qx13epwh0" path="res://Scenes/EnemySpawnWaveManager/enemy_spawn_wave_manager.tscn" id="8_rskl4"]
 [ext_resource type="PackedScene" uid="uid://dwkwc1qsidugh" path="res://Scenes/SpawnNode/spawn_node.tscn" id="11_o4224"]
-
-[sub_resource type="Curve2D" id="Curve2D_rskl4"]
-_data = {
-"points": PackedVector2Array(0, 0, 0, 0, 106, 312, 0, 0, 0, 0, 1101, 324)
-}
-point_count = 2
 
 [node name="River" type="Node2D" unique_id=354897737]
 
@@ -31,29 +22,9 @@ autoscroll = Vector2(0, 50)
 [node name="RescueBoat" parent="." unique_id=1361342399 instance=ExtResource("1_o8bfy")]
 position = Vector2(599, 713)
 
-[node name="Path2D" type="Path2D" parent="." unique_id=605804374]
-curve = SubResource("Curve2D_rskl4")
-
-[node name="EnemyRedPathFollow" parent="Path2D" unique_id=790899944 instance=ExtResource("9_6tie3")]
-position = Vector2(106, 312)
-_speed = 5.0
-
-[node name="EnemyBluePathFollow" parent="Path2D" unique_id=1023286142 instance=ExtResource("8_fmpc0")]
-position = Vector2(180.99275, 312.90445)
-progress = 75.0
-_speed = 5.0
-
-[node name="EnemyGreenPathFollow" parent="Path2D" unique_id=1401502603 instance=ExtResource("9_o4224")]
-position = Vector2(255.98459, 313.8088)
-progress = 150.0
-_speed = 5.0
-
-[node name="EnemyYellowPathFollow" parent="Path2D" unique_id=1393301879 instance=ExtResource("10_ibl52")]
-position = Vector2(330.98126, 314.7133)
-progress = 225.0
-_speed = 5.0
-
 [node name="SpawnNode" parent="." unique_id=1604661385 instance=ExtResource("11_o4224")]
 
 [node name="ReusablesBasket" parent="." unique_id=881319694 instance=ExtResource("4_yye6t")]
 test_scene = ExtResource("5_fmpc0")
+
+[node name="EnemySpawnWaveManager" parent="." unique_id=1972743130 instance=ExtResource("8_rskl4")]
