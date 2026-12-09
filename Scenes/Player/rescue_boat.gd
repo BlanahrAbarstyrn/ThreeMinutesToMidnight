@@ -3,3 +3,4 @@ extends Node2D
 
 func _on_hit_box_hit(loss: int) -> void:
 	SignalHub.emit_player_take_loss(loss)
+	Input.start_joy_vibration(0, 1.0, 1.0, 0.25)

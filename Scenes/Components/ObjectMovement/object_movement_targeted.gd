@@ -2,6 +2,7 @@ class_name ObjectMovementTargeted
 extends ObjectMovement
 
 @export var target_group: String = "player"
+@onready var sprite_2d: Sprite2D = $"../Sprite2D"
 
 var _target: Node2D
 

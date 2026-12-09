@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://x1qdgw2hjwpg"]
+
+[ext_resource type="PackedScene" uid="uid://bphwtfn6lvc40" path="res://Scenes/Components/Projectiles/projectile.tscn" id="1_m5gq5"]
+[ext_resource type="PackedScene" uid="uid://0kngpdjvgwuk" path="res://Scenes/Components/Explosions/cannon_ball_explosion.tscn" id="2_4db16"]
+[ext_resource type="Texture2D" uid="uid://bclaxxgcl481a" path="res://Assets/Projectiles/projectile_rocket_d.png" id="2_by6ar"]
+[ext_resource type="Texture2D" uid="uid://b0x37300wecqa" path="res://Assets/Particles/star_05.png" id="2_m5gq5"]
+[ext_resource type="PackedScene" uid="uid://b74l0jquxkjef" path="res://Scenes/Components/ObjectMovement/object_movement.tscn" id="7_21cpa"]
+
+[sub_resource type="Gradient" id="Gradient_n8bcc"]
+offsets = PackedFloat32Array(0, 0.2375)
+colors = PackedColorArray(7.369502, 8.108167, 0, 1, 0.0627451, 0.22745098, 1, 0.26666668)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4db16"]
+radius = 15.0
+
+[node name="MissileProjectile" unique_id=400920510 instance=ExtResource("1_m5gq5")]
+explosion_scene = ExtResource("2_4db16")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." index="0" unique_id=1971368446]
+position = Vector2(0, -18)
+amount = 7
+texture = ExtResource("2_m5gq5")
+lifetime = 0.7
+randomness = 0.4
+local_coords = true
+direction = Vector2(0, -1)
+spread = 10.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 40.0
+initial_velocity_max = 50.0
+scale_amount_min = 0.05
+scale_amount_max = 0.1
+color_initial_ramp = SubResource("Gradient_n8bcc")
+
+[node name="Sprite2D" parent="." index="1" unique_id=1590158588]
+modulate = Color(0.3019608, 0.4627451, 0.8, 0.2)
+rotation = 3.1415927
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_by6ar")
+
+[node name="VisibleOnScreenNotifier2D" parent="." index="2" unique_id=1629196140]
+rect = Rect2(-17, -12, 35, 24)
+
+[node name="HitBox" parent="." index="4" unique_id=1350447267]
+collision_layer = 20
+collision_mask = 9
+collision_shape = SubResource("CircleShape2D_4db16")
+damage_dealt = 10
+invincible_duration = 0.5
+
+[node name="ObjectMovement" parent="." index="5" unique_id=563266187 instance=ExtResource("7_21cpa")]
+speed = 200.0
+direction = Vector2(0, 1)

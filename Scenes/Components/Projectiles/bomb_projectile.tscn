@@ -24,6 +24,7 @@ collision_layer = 20
 collision_mask = 9
 collision_shape = SubResource("CircleShape2D_n8bcc")
 damage_dealt = 10
+invincible_duration = 0.5
 
 [node name="ObjectMovementTargeted" type="Node" parent="." index="4" unique_id=285293589]
 script = ExtResource("3_y67ny")
