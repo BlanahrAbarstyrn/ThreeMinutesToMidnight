@@ -7,6 +7,7 @@ extends Control
 @export var yellow_boost: int = 25
 @export var powder_boost: int = 25
 
+@onready var balance_bonus_score_number: Label = $CanvasLayer/MC/VB/HBFireworks/BalanceBonusScoreButton/BalanceBonusScoreNumber
 @onready var raw_score_number: Label = $CanvasLayer/MC/VB/HBFireworks/RawScoreButton/RawScoreNumber
 @onready var boost_sound: AudioStreamPlayer = $BoostSound
 @onready var red_fireworks_progress_bar: FireworksProgressBar = $CanvasLayer/MC/VB/HBFireworks/RedFireworksProgressBar
@@ -14,6 +15,8 @@ extends Control
 @onready var green_fireworks_progress_bar: FireworksProgressBar = $CanvasLayer/MC/VB/HBFireworks/GreenFireworksProgressBar
 @onready var yellow_fireworks_progress_bar: FireworksProgressBar = $CanvasLayer/MC/VB/HBFireworks/YellowFireworksProgressBar
 @onready var powder_fireworks_progress_bar: FireworksProgressBar = $CanvasLayer/MC/VB/HBFireworks/PowderFireworksProgressBar
+
+var show_score: int = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -23,6 +26,7 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	calc_raw_score_value()
+	calc_balance_score_value()
 
 
 func on_player_take_loss(loss: int) -> void:
@@ -75,6 +79,45 @@ func calc_raw_score_value() -> void:
 		blue_fireworks_progress_bar.value +
 		green_fireworks_progress_bar.value +
 		yellow_fireworks_progress_bar.value +
-		powder_fireworks_progress_bar.value
+		powder_fireworks_progress_bar.value +
+		(show_score * 100)
 	)
-	raw_score_number.text = "%04d" % raw_score
+	raw_score_number.text = "%05d" % raw_score
+
+
+func calc_balance_score_value() -> void:
+	# progress bars: [red, blue, green, yellow, powder]
+	# Returns a 0 to 100 show score
+	# normalization step not needed since progress bars already
+	# converted to a 0 to 100 scale to display fullness
+	
+	var progress_bars: Array = [red_fireworks_progress_bar.value, blue_fireworks_progress_bar.value, green_fireworks_progress_bar.value, yellow_fireworks_progress_bar.value, powder_fireworks_progress_bar.value]
+	var fireworks_mean: float = (progress_bars[0] + progress_bars[1] + progress_bars[2] + progress_bars[3]) / 4.0
+	var powder: float = powder_fireworks_progress_bar.value
+	
+	# No powder, no show
+	if powder <= 0.0:
+		show_score = int(0.0)
+	
+	# Tier 1: balance across the four fireworks colors (100 = identical)
+	
+	# For each of the four colors, the code takes how far the gauge sits from the mean,
+	# squares that difference so above and below average values both count as positive,
+	# and adds the results together.
+	
+	# Dividing the sum of squares by 4 gives the average squared deviation (the variance),
+	# and sqrt turns that back into the spread (the standard deviation) on the same 0 to 100 scale.
+		
+	var sum_of_squares: float = 0.0
+	for i in range(4):
+		sum_of_squares += pow(float(progress_bars[i]) - fireworks_mean, 2)
+		# pow(base, exponent) ... pow(x, 2) means (x * x) or (x squared)
+	
+	const MAX_SPREAD: float = 100.0 # 50.0 felt punishing for slight imbalances - tune this number until it feels right
+	var spread: float = sqrt(sum_of_squares / 4.0)
+	var balance: float = maxf(100.0 - (spread / MAX_SPREAD) * 100.0, 0.0)
+	
+	# Tier 2: launchable fill, limited by whichever is lower
+	var launchable: float = minf(fireworks_mean, powder)
+	show_score = roundi(balance * launchable / 100.0)
+	balance_bonus_score_number.text = "%03d" % show_score
