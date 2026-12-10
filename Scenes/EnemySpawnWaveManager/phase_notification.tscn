@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://b5p7jnvcoduqf"]
+
+[ext_resource type="Script" uid="uid://bh7dmguveqymn" path="res://Scenes/EnemySpawnWaveManager/phase_notification.gd" id="1_l8we5"]
+[ext_resource type="LabelSettings" uid="uid://bgubcd0nierc5" path="res://Resources/Labels/96_title_label.tres" id="2_l8we5"]
+[ext_resource type="AudioStream" uid="uid://bv1db58n1firn" path="res://Assets/Audio/SoundEfffects/cargo-ship-horn.mp3" id="3_vheec"]
+
+[node name="PhaseNotification" type="Control" unique_id=1742946211]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l8we5")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1031021601]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6745098, 0.7764706, 1, 0.1254902)
+
+[node name="PhaseOneLabel" type="Label" parent="." unique_id=1516562966]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "PHASE ONE"
+label_settings = ExtResource("2_l8we5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PhaseTwoLabel" type="Label" parent="." unique_id=559674144]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "PHASE TWO"
+label_settings = ExtResource("2_l8we5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PhaseThreeLabel" type="Label" parent="." unique_id=1665117585]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "PHASE THREE"
+label_settings = ExtResource("2_l8we5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BossPhaseLabel" type="Label" parent="." unique_id=1796534906]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "BOSS PHASE"
+label_settings = ExtResource("2_l8we5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NotificationSound" type="AudioStreamPlayer" parent="." unique_id=1166000121]
+stream = ExtResource("3_vheec")
+volume_db = -10.0

@@ -14,6 +14,8 @@ extends Node
 @onready var phase_timer: Timer = $PhaseTimer
 @onready var spawn_node: Node = $SpawnNode
 @onready var phase_cool_down_timer: Timer = $PhaseCoolDownTimer
+@onready var notification_timer: Timer = $NotificationTimer
+@onready var phase_notification: Control = $PhaseNotification
 
 var _current_phase: int = 0
 var _current_wave_index: int = -1
@@ -27,11 +29,11 @@ func _ready() -> void:
 	if !enabled: return
 	start_next_phase()
 
-
 func start_next_phase() -> void:
 	if _current_phase >= 3:
 		_current_phase = 0
 	_current_phase += 1
+	display_notification(_current_phase)
 	phase_timer.start()
 	start_next_wave()
 
@@ -58,6 +60,22 @@ func start_next_wave() -> void:
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 			
 
+func display_notification(phase: int) -> void:
+	notification_timer.start()
+	phase_notification.notification_sound.play()
+	match phase:
+		1:
+			phase_notification.color_rect.show()
+			phase_notification.phase_one_label.show()
+		2:
+			phase_notification.color_rect.show()
+			phase_notification.phase_two_label.show()
+		3:
+			phase_notification.color_rect.show()
+			phase_notification.phase_three_label.show()
+		_:
+			phase_notification.color_rect.show()
+			phase_notification.boss_phase_label.show()
 
 func _on_wave_timer_timeout() -> void:
 	if _awaiting_next_phase == false:
@@ -83,3 +101,7 @@ func _on_phase_cool_down_timer_timeout() -> void:
 	_awaiting_next_phase = false
 	spawn_node.process_mode = Node.PROCESS_MODE_INHERIT
 	start_next_phase()
+
+
+func _on_notification_timer_timeout() -> void:
+	phase_notification.reset()

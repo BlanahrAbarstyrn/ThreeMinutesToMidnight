@@ -1,10 +1,6 @@
 [gd_resource type="LabelSettings" format=3 uid="uid://b51hp1cn8dcfw"]
 
-[ext_resource type="FontFile" uid="uid://boas52s4o4eqo" path="res://Assets/Fonts/FuturaHand.ttf" id="1_nesl5"]
-
 [resource]
-font = ExtResource("1_nesl5")
-font_size = 18
 outline_size = 5
 outline_color = Color(0, 0.09803922, 0.27450982, 1)
 shadow_size = 3

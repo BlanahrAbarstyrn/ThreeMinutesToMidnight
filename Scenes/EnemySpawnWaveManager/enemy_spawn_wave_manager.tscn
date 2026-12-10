@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://ir386n25m01" path="res://Scenes/Enemies/enemy_green_path_follow.tscn" id="5_e8q7j"]
 [ext_resource type="PackedScene" uid="uid://b6agbhpsi1xax" path="res://Scenes/Enemies/enemy_yellow_path_follow.tscn" id="6_pq1q2"]
 [ext_resource type="PackedScene" uid="uid://dwkwc1qsidugh" path="res://Scenes/SpawnNode/spawn_node.tscn" id="7_j0nb5"]
+[ext_resource type="PackedScene" uid="uid://b5p7jnvcoduqf" path="res://Scenes/EnemySpawnWaveManager/phase_notification.tscn" id="8_4gaiy"]
 
 [sub_resource type="Resource" id="Resource_ofl6g"]
 script = ExtResource("2_j0nb5")
@@ -243,7 +244,14 @@ curve = SubResource("Curve2D_o00uo")
 
 [node name="SpawnNode" parent="." unique_id=1604661385 instance=ExtResource("7_j0nb5")]
 
+[node name="PhaseNotification" parent="." unique_id=1742946211 instance=ExtResource("8_4gaiy")]
+
+[node name="NotificationTimer" type="Timer" parent="." unique_id=121457544]
+wait_time = 3.0
+one_shot = true
+
 [connection signal="timeout" from="PhaseTimer" to="." method="_on_phase_timer_timeout"]
 [connection signal="timeout" from="PhaseCoolDownTimer" to="." method="_on_phase_cool_down_timer_timeout"]
 [connection signal="timeout" from="WaveTimer" to="." method="_on_wave_timer_timeout"]
 [connection signal="timeout" from="EnemyShipTimer" to="." method="_on_enemy_ship_timer_timeout"]
+[connection signal="timeout" from="NotificationTimer" to="." method="_on_notification_timer_timeout"]
