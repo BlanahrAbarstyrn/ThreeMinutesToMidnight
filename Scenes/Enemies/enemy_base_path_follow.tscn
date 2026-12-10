@@ -9,30 +9,34 @@
 [ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="4_iglbf"]
 
 [node name="EnemyBasePathFollow" type="PathFollow2D" unique_id=790899944]
-rotates = false
+z_index = 1
 loop = false
 script = ExtResource("1_4s4id")
 _speed = 25.0
 explosion_scene = ExtResource("2_xvc5f")
 spawn_homingbird_scene = ExtResource("3_wtbgd")
+spawn_homingbird_chance = 0.1
 spawn_powder_scene = ExtResource("4_iglbf")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1572007486]
-scale = Vector2(0.8, 0.8)
+spawn_powder_chance = 0.2
 
 [node name="Shooter" parent="." unique_id=227008559 instance=ExtResource("2_1aajb")]
-position = Vector2(0, 55)
 
 [node name="HitBox" parent="." unique_id=1350447267 instance=ExtResource("3_f5awi")]
 z_index = 5
 collision_layer = 2
 collision_mask = 9
+invincible_duration = 0.0
 
 [node name="HealthBar" parent="." unique_id=1972697081 instance=ExtResource("4_02wqt")]
-offset_left = -35.0
-offset_top = -65.0
-offset_right = 35.0
-offset_bottom = -45.0
+offset_left = -62.0
+offset_top = 35.0
+offset_right = 8.0
+offset_bottom = 55.0
+rotation = -1.5707964
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1572007486]
+rotation = -1.5707964
+scale = Vector2(0.8, 0.8)
 
 [connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]
 [connection signal="died" from="HealthBar" to="." method="_on_health_bar_died"]

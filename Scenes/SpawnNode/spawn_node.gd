@@ -1,7 +1,7 @@
 extends Node
 
 @export var scenes: Array[PackedScene] = []
-@export var chance_spawn: Array[int] = [90, 70, 50, 30, 20]
+@export var chance_spawn: Array[int] = [90, 70, 50, 30, 20, 40]
 @export var enabled: bool = true
 @export var wait_time: float = 5.0
 
@@ -20,6 +20,6 @@ func _on_spawn_timer_timeout() -> void:
 	var rng = RandomNumberGenerator.new()
 	var rand_x: float = randf_range(100.0,1100.0)
 	SignalHub.emit_spawn_reusable(
-		Vector2(rand_x, -10), 
+		Vector2(rand_x, -200), 
 		scenes[rng.rand_weighted(chance_spawn)]
 		)

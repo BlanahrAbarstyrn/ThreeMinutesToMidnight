@@ -9,7 +9,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		spawn_reusable(
 			Vector2(
 				randf_range(100, 1100),
-				randf_range(10, 20),
+				-200,
 			),
 			test_scene
 		)

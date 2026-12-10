@@ -1,3 +1,5 @@
 [gd_scene format=3 uid="uid://byyhx2lv3a3sw"]
 
 [node name="FireworksDisplay" type="Node2D" unique_id=1130120905]
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=937825582]

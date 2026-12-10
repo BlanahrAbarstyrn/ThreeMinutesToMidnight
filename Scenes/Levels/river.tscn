@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://7qy65g83spgb" path="res://Scenes/Player/rescue_boat.tscn" id="1_o8bfy"]
 [ext_resource type="PackedScene" uid="uid://2goe17dkds5k" path="res://Scenes/Components/RiverCurrent/river_current.tscn" id="1_wha8p"]
 [ext_resource type="PackedScene" uid="uid://cxtjjarvbus3h" path="res://Scenes/ReusablesBasket/reusables_basket.tscn" id="4_yye6t"]
-[ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="5_fmpc0"]
+[ext_resource type="PackedScene" uid="uid://b8ij02vc3nne0" path="res://Scenes/Components/Projectiles/mud_slide_projectile.tscn" id="6_rmgsm"]
 [ext_resource type="PackedScene" uid="uid://do13qx13epwh0" path="res://Scenes/EnemySpawnWaveManager/enemy_spawn_wave_manager.tscn" id="8_rskl4"]
 
 [node name="River" type="Node2D" unique_id=354897737]
@@ -22,6 +22,6 @@ autoscroll = Vector2(0, 50)
 position = Vector2(599, 713)
 
 [node name="ReusablesBasket" parent="." unique_id=881319694 instance=ExtResource("4_yye6t")]
-test_scene = ExtResource("5_fmpc0")
+test_scene = ExtResource("6_rmgsm")
 
 [node name="EnemySpawnWaveManager" parent="." unique_id=1972743130 instance=ExtResource("8_rskl4")]

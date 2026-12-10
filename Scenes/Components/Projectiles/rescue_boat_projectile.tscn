@@ -23,6 +23,7 @@ rect = Rect2(-9, -9, 18, 18)
 collision_layer = 8
 collision_mask = 50
 collision_shape = SubResource("CircleShape2D_rroyj")
+invincible_duration = 0.0
 
 [node name="ObjectMovement" parent="." index="4" unique_id=563266187 instance=ExtResource("3_rroyj")]
 speed = 350.0

@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b8ij02vc3nne0"]
+
+[ext_resource type="PackedScene" uid="uid://bphwtfn6lvc40" path="res://Scenes/Components/Projectiles/projectile.tscn" id="1_sjmna"]
+[ext_resource type="Script" uid="uid://bu7l1jeb5guix" path="res://Scenes/Components/Projectiles/mud_slide_projectile.gd" id="2_1sjr5"]
+[ext_resource type="Texture2D" uid="uid://blh6j67tsrxgb" path="res://Assets/Projectiles/Asteroid1.png" id="3_b8dja"]
+[ext_resource type="Texture2D" uid="uid://nxpgrhfohvfn" path="res://Assets/Projectiles/Asteroid2.png" id="4_bull3"]
+[ext_resource type="Texture2D" uid="uid://ca40lgepha75l" path="res://Assets/Projectiles/Asteroid3.png" id="5_iqj6a"]
+[ext_resource type="PackedScene" uid="uid://kbfl2dpt6cra" path="res://Scenes/Components/Explosions/MudSlideExplosion/mud_slide_explosion.tscn" id="6_2ilxo"]
+[ext_resource type="PackedScene" uid="uid://cp56ebicfcv78" path="res://Scenes/Components/ObjectMovement/float_down_stream_movement.tscn" id="6_bull3"]
+[ext_resource type="Texture2D" uid="uid://b5jaw84tsr044" path="res://Assets/Particles/dirt_03.png" id="7_iqj6a"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_b8dja"]
+radius = 125.0
+
+[node name="MudSlideProjectile" unique_id=400920510 instance=ExtResource("1_sjmna")]
+z_index = -15
+script = ExtResource("2_1sjr5")
+textures = Array[Texture2D]([ExtResource("3_b8dja"), ExtResource("4_bull3"), ExtResource("5_iqj6a")])
+explosion_scene = ExtResource("6_2ilxo")
+explosion_margin = 0.0
+
+[node name="VisibleOnScreenNotifier2D" parent="." index="1" unique_id=1629196140]
+rect = Rect2(-133, -137, 265, 275)
+
+[node name="LifeTimer" parent="." index="2" unique_id=1213640748]
+wait_time = 120.0
+
+[node name="HitBox" parent="." index="3" unique_id=1350447267]
+collision_layer = 20
+collision_mask = 8
+collision_shape = SubResource("CircleShape2D_b8dja")
+max_collisions = 5
+invincible_duration = 15.0
+
+[node name="FloatDownStreamMovement" parent="." index="4" unique_id=2099064797 instance=ExtResource("6_bull3")]
+speed = 25.0
+rotation_speed_degrees = 5.0
+direction = Vector2(0, 1)
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." index="5" unique_id=1019780782]
+modulate = Color(0.2784314, 0.2784314, 0.21960784, 0.78039217)
+amount = 20
+texture = ExtResource("7_iqj6a")
+lifetime = 3.0
+preprocess = 10.0
+speed_scale = 0.2
+local_coords = true
+emission_shape = 2
+emission_sphere_radius = 100.0
+direction = Vector2(0, 1)
+gravity = Vector2(0, 0)
+initial_velocity_min = 30.0
+initial_velocity_max = 50.0
+angle_min = -360.0
+angle_max = 360.0
+scale_amount_min = 0.3
+scale_amount_max = 0.8

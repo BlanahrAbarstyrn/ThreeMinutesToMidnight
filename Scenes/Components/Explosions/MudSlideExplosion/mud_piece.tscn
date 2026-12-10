@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://476u8bpqhmtu"]
+
+[ext_resource type="Script" uid="uid://bkcrqwrakuqdw" path="res://Scenes/Components/Explosions/MudSlideExplosion/mud_piece.gd" id="1_vt4ig"]
+[ext_resource type="Texture2D" uid="uid://byuv4una31yr6" path="res://Assets/Projectiles/AsteroidPiece2.png" id="2_6e1vu"]
+[ext_resource type="Texture2D" uid="uid://chx13mim8oqdt" path="res://Assets/Projectiles/AsteroidPiece3.png" id="3_oej3s"]
+[ext_resource type="Texture2D" uid="uid://o2uecimureia" path="res://Assets/Projectiles/AsteroidPiece4.png" id="4_j3dhb"]
+[ext_resource type="Texture2D" uid="uid://cki4ra8vjg7v1" path="res://Assets/Projectiles/AsteroidPiece5.png" id="5_0tdon"]
+[ext_resource type="Texture2D" uid="uid://bebdm0ftlt5vl" path="res://Assets/Particles/dirt_02.png" id="6_6e1vu"]
+
+[node name="MudPiece" type="Node2D" unique_id=1875333696]
+script = ExtResource("1_vt4ig")
+speed = 600.0
+rotation_speed_degrees = 720.0
+textures = Array[Texture2D]([ExtResource("2_6e1vu"), ExtResource("3_oej3s"), ExtResource("4_j3dhb"), ExtResource("5_0tdon")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=432606726]
+scale = Vector2(0.4, 0.4)
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=307328149]
+amount = 30
+texture = ExtResource("6_6e1vu")
+lifetime = 0.5
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 25.0
+direction = Vector2(0, 0)
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 0.2
+initial_velocity_max = 0.8
+scale_amount_min = 0.05
+scale_amount_max = 0.1
+color = Color(0.2784314, 0.2784314, 0.21960784, 0.78039217)

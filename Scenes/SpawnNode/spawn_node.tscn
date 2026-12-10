@@ -6,10 +6,11 @@
 [ext_resource type="PackedScene" uid="uid://dngjnivx3uo3" path="res://Scenes/Pickups/floating_green_firework.tscn" id="4_ac1b4"]
 [ext_resource type="PackedScene" uid="uid://cbitoju1fp8f" path="res://Scenes/Pickups/floating_yellow_firework.tscn" id="5_usyvr"]
 [ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="6_opis1"]
+[ext_resource type="PackedScene" uid="uid://b8ij02vc3nne0" path="res://Scenes/Components/Projectiles/mud_slide_projectile.tscn" id="7_5y4gp"]
 
 [node name="SpawnNode" type="Node" unique_id=1604661385]
 script = ExtResource("1_einns")
-scenes = Array[PackedScene]([ExtResource("2_sgqie"), ExtResource("3_5y4gp"), ExtResource("4_ac1b4"), ExtResource("5_usyvr"), ExtResource("6_opis1")])
+scenes = Array[PackedScene]([ExtResource("2_sgqie"), ExtResource("3_5y4gp"), ExtResource("4_ac1b4"), ExtResource("5_usyvr"), ExtResource("6_opis1"), ExtResource("7_5y4gp")])
 
 [node name="SpawnTimer" type="Timer" parent="." unique_id=1836356611]
 

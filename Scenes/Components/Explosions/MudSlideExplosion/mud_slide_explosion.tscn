@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://kbfl2dpt6cra"]
+
+[ext_resource type="Script" uid="uid://j4t5v26b86mq" path="res://Scenes/Components/Explosions/MudSlideExplosion/mud_slide_explosion.gd" id="1_nnos1"]
+[ext_resource type="AudioStream" uid="uid://e3c641843bi1" path="res://Assets/Audio/SoundEfffects/large-underwater-explosion.mp3" id="3_58gi2"]
+[ext_resource type="PackedScene" uid="uid://476u8bpqhmtu" path="res://Scenes/Components/Explosions/MudSlideExplosion/mud_piece.tscn" id="3_yx0ll"]
+
+[node name="MudSlideExplosion" type="Node2D" unique_id=244933110]
+script = ExtResource("1_nnos1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=710166776]
+
+[node name="Pieces" type="Node2D" parent="." unique_id=1436370348]
+
+[node name="MudPiece" parent="Pieces" unique_id=1875333696 instance=ExtResource("3_yx0ll")]
+position = Vector2(-34, -6)
+
+[node name="MudPiece6" parent="Pieces" unique_id=1872371908 instance=ExtResource("3_yx0ll")]
+position = Vector2(-43, 27)
+
+[node name="MudPiece7" parent="Pieces" unique_id=248826554 instance=ExtResource("3_yx0ll")]
+position = Vector2(8, -14)
+
+[node name="MudPiece2" parent="Pieces" unique_id=239561747 instance=ExtResource("3_yx0ll")]
+position = Vector2(-4, 22)
+
+[node name="MudPiece3" parent="Pieces" unique_id=797360212 instance=ExtResource("3_yx0ll")]
+position = Vector2(49, 10)
+
+[node name="MudPiece4" parent="Pieces" unique_id=1837193943 instance=ExtResource("3_yx0ll")]
+position = Vector2(3, -53)
+
+[node name="MudPiece5" parent="Pieces" unique_id=527822169 instance=ExtResource("3_yx0ll")]
+position = Vector2(42, -32)
+
+[node name="MudSlideExplosionSound" type="AudioStreamPlayer" parent="." unique_id=25630581]
+stream = ExtResource("3_58gi2")
+
+[node name="Timer" type="Timer" parent="." unique_id=1982519210]
+wait_time = 10.0
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

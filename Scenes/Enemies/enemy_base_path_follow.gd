@@ -55,5 +55,11 @@ func _on_health_bar_died() -> void:
 	create_scene_chance(spawn_powder_scene, spawn_powder_chance)
 	create_firework_scene(spawn_firework_pickup)
 	var tween: Tween = create_tween()
-	tween.tween_property(sprite_2d, "modulate", Color("352e32"), 5.0)
+	tween.tween_property(sprite_2d, "modulate", Color("352e32"), 0.5)
+	tween.tween_property(sprite_2d, "self_modulate:a", 0.0, 1.0)
+	
+	# :a (in "self_modulate:a") selects the alpa channel of the self_modulate color, so the tween
+	# changes only transparency and leaves red, green and blue values unchanged
+	# since 0.0 is a number, not using :a would result in a type mismatch
+	
 	tween.tween_callback(queue_free)

@@ -7,22 +7,22 @@
 [ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="4_npbwp"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_km1ib"]
-radius = 25.0
+radius = 45.0
 height = 90.0
 
 [node name="EnemyRedPathFollow" unique_id=790899944 instance=ExtResource("1_a5gkt")]
 _speed = 150.0
 spawn_firework_pickup = ExtResource("2_npbwp")
 
-[node name="Sprite2D" parent="." index="0" unique_id=1572007486]
-texture = ExtResource("2_oa2p2")
-
-[node name="Shooter" parent="." index="1" unique_id=227008559]
+[node name="Shooter" parent="." index="0" unique_id=227008559]
 shoot_wait = 1.5
 shoot_variance = 0.75
 projectileScene = ExtResource("3_hpm7x")
 launch_effect = ExtResource("4_npbwp")
 
-[node name="HitBox" parent="." index="2" unique_id=1350447267]
+[node name="HitBox" parent="." index="1" unique_id=1350447267]
 collision_shape = SubResource("CapsuleShape2D_km1ib")
 damage_dealt = 8
+
+[node name="Sprite2D" parent="." index="3" unique_id=1572007486]
+texture = ExtResource("2_oa2p2")

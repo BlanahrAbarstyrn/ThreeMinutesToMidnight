@@ -4,8 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://cxwm48vat68t0" path="res://Scenes/Components/HitBox/hit_box.tscn" id="2_dbi5g"]
 
 [node name="Projectile" type="Node2D" unique_id=400920510 node_paths=PackedStringArray("life_timer", "hit_box")]
-z_index = 1
 script = ExtResource("1_oq1vj")
+explosion_margin = 40.0
 life_timer = NodePath("LifeTimer")
 hit_box = NodePath("HitBox")
 
