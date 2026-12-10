@@ -6,37 +6,102 @@
 [ext_resource type="PackedScene" uid="uid://djgy6k2yriebx" path="res://Scenes/Enemies/enemy_blue_path_follow.tscn" id="4_onb84"]
 [ext_resource type="PackedScene" uid="uid://ir386n25m01" path="res://Scenes/Enemies/enemy_green_path_follow.tscn" id="5_e8q7j"]
 [ext_resource type="PackedScene" uid="uid://b6agbhpsi1xax" path="res://Scenes/Enemies/enemy_yellow_path_follow.tscn" id="6_pq1q2"]
+[ext_resource type="PackedScene" uid="uid://dwkwc1qsidugh" path="res://Scenes/SpawnNode/spawn_node.tscn" id="7_j0nb5"]
 
-[sub_resource type="Resource" id="Resource_n8bcc"]
+[sub_resource type="Resource" id="Resource_ofl6g"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("3_4gaiy")
 enemy_count = 2
-spawn_interval = 3.0
-wave_interval = 5.0
+spawn_interval = 2.0
+wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
-[sub_resource type="Resource" id="Resource_pnfj2"]
+[sub_resource type="Resource" id="Resource_wrx8h"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("4_onb84")
 enemy_count = 2
-spawn_interval = 4.0
-wave_interval = 5.0
+spawn_interval = 2.5
+wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
-[sub_resource type="Resource" id="Resource_kqrle"]
+[sub_resource type="Resource" id="Resource_y3yvh"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("5_e8q7j")
 enemy_count = 2
-spawn_interval = 5.0
-wave_interval = 5.0
+spawn_interval = 2.5
+wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
-[sub_resource type="Resource" id="Resource_qsdye"]
+[sub_resource type="Resource" id="Resource_jbi1a"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("6_pq1q2")
 enemy_count = 2
-spawn_interval = 6.0
-wave_interval = 10.0
+spawn_interval = 2.5
+wave_interval = 4.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_j0nb5"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("3_4gaiy")
+enemy_count = 4
+spawn_interval = 2.0
+wave_interval = 6.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_4gaiy"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("4_onb84")
+enemy_count = 3
+spawn_interval = 2.0
+wave_interval = 6.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_onb84"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("5_e8q7j")
+enemy_count = 2
+spawn_interval = 2.5
+wave_interval = 6.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_e8q7j"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("6_pq1q2")
+enemy_count = 2
+spawn_interval = 1.5
+wave_interval = 6.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_pq1q2"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("3_4gaiy")
+enemy_count = 5
+spawn_interval = 1.0
+wave_interval = 6.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_8xq31"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("4_onb84")
+enemy_count = 4
+spawn_interval = 1.5
+wave_interval = 6.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_o00uo"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("5_e8q7j")
+enemy_count = 3
+spawn_interval = 1.5
+wave_interval = 6.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_w5u82"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("6_pq1q2")
+enemy_count = 3
+spawn_interval = 1.5
+wave_interval = 6.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Curve2D" id="Curve2D_rwkru"]
@@ -63,10 +128,70 @@ _data = {
 }
 point_count = 3
 
-[node name="EnemySpawnWaveManager" type="Node" unique_id=1972743130 node_paths=PackedStringArray("path_list")]
+[sub_resource type="Curve2D" id="Curve2D_l2cea"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 105, -82, 0, 0, 0, 0, 1124, 918)
+}
+point_count = 2
+
+[sub_resource type="Curve2D" id="Curve2D_g7r53"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1123, -115, 0, 0, 0, 0, 132, 871)
+}
+point_count = 2
+
+[sub_resource type="Curve2D" id="Curve2D_yf3hf"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -77, 71, 0, 0, 0, 0, 205, 81, 0, 0, 0, 0, 277, 217, 0, 0, 0, 0, 565, 217, 0, 0, 0, 0, 773, 309, 0, 0, 0, 0, 1034, 310, 0, 0, 0, 0, 565, 82, 0, 0, 0, 0, 137, 358, 0, 0, 0, 0, 514, 384, 0, 0, 0, 0, 515, 537, 0, 0, 0, 0, 1007, 537, 0, 0, 0, 0, 1005, 723, 0, 0, 0, 0, 121, 475, 0, 0, 0, 0, 611, 860)
+}
+point_count = 14
+
+[sub_resource type="Curve2D" id="Curve2D_5aeei"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1285, 79, 0, 0, 0, 0, 611, 66, 0, 0, 0, 0, 611, 465, 0, 0, 0, 0, 120, 445, 0, 0, 0, 0, 147, 219, 0, 0, 0, 0, 1055, 252, 0, 0, 0, 0, 1056, 541, 0, 0, 0, 0, 145, 603, 0, 0, 0, 0, 131, 857)
+}
+point_count = 9
+
+[sub_resource type="Curve2D" id="Curve2D_e8q7j"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1086, 864, 0, 0, 0, 0, 1069, 479, 0, 0, 0, 0, 113, 475, 0, 0, 0, 0, 111, 253, 0, 0, 0, 0, 1075, 226, 0, 0, 0, 0, 1075, -68)
+}
+point_count = 6
+
+[sub_resource type="Curve2D" id="Curve2D_pq1q2"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 576, -77, 0, 0, 0, 0, 580, 343, 0, 0, 0, 0, 141, 361, 0, 0, 0, 0, 1056, 338, 0, 0, 0, 0, 141, 392, 0, 0, 0, 0, 128, 888)
+}
+point_count = 6
+
+[sub_resource type="Curve2D" id="Curve2D_8xq31"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 577, 868, 0, 0, 0, 0, 577, 642, 0, 0, 0, 0, 1028, 625, 0, 0, 0, 0, 1061, 96, 0, 0, 0, 0, 300, 85, 0, 0, 0, 0, 300, 863)
+}
+point_count = 6
+
+[sub_resource type="Curve2D" id="Curve2D_o00uo"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1000, -67, 0, 0, 0, 0, 964, 143, 0, 0, 0, 0, 115, 58, 0, 0, 0, 0, 1000, 537, 0, 0, 0, 0, 467, 567, 0, 0, 0, 0, 441, 842)
+}
+point_count = 6
+
+[node name="EnemySpawnWaveManager" type="Node" unique_id=1972743130 node_paths=PackedStringArray("phase_one_paths_list", "phase_two_paths_list", "phase_three_paths_list")]
 script = ExtResource("1_rwkru")
-path_list = [NodePath("PhaseOnePaths/Path2D"), NodePath("PhaseOnePaths/Path2D2"), NodePath("PhaseOnePaths/Path2D3"), NodePath("PhaseOnePaths/Path2D4")]
-wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_n8bcc"), SubResource("Resource_pnfj2"), SubResource("Resource_kqrle"), SubResource("Resource_qsdye")])
+phase_one_paths_list = [NodePath("PhaseOnePaths/OnePath2D"), NodePath("PhaseOnePaths/OnePath2D2"), NodePath("PhaseOnePaths/OnePath2D3"), NodePath("PhaseOnePaths/OnePath2D4")]
+phase_one_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_ofl6g"), SubResource("Resource_wrx8h"), SubResource("Resource_y3yvh"), SubResource("Resource_jbi1a")])
+phase_two_paths_list = [NodePath("PhaseTwoPaths/TwoPath2D"), NodePath("PhaseTwoPaths/TwoPath2D2"), NodePath("PhaseTwoPaths/TwoPath2D3"), NodePath("PhaseTwoPaths/TwoPath2D4")]
+phase_two_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_j0nb5"), SubResource("Resource_4gaiy"), SubResource("Resource_onb84"), SubResource("Resource_e8q7j")])
+phase_three_paths_list = [NodePath("PhaseThreePaths/ThreePath2D"), NodePath("PhaseThreePaths/ThreePath2D2"), NodePath("PhaseThreePaths/ThreePath2D3"), NodePath("PhaseThreePaths/ThreePath2D4")]
+phase_three_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_pq1q2"), SubResource("Resource_8xq31"), SubResource("Resource_o00uo"), SubResource("Resource_w5u82")])
+
+[node name="PhaseTimer" type="Timer" parent="." unique_id=2033851746]
+wait_time = 60.0
+one_shot = true
+
+[node name="PhaseCoolDownTimer" type="Timer" parent="." unique_id=1001263000]
+wait_time = 15.0
+one_shot = true
 
 [node name="WaveTimer" type="Timer" parent="." unique_id=1015084846]
 one_shot = true
@@ -76,17 +201,49 @@ one_shot = true
 
 [node name="PhaseOnePaths" type="Node" parent="." unique_id=330242141]
 
-[node name="Path2D" type="Path2D" parent="PhaseOnePaths" unique_id=939396387]
+[node name="OnePath2D" type="Path2D" parent="PhaseOnePaths" unique_id=939396387]
 curve = SubResource("Curve2D_rwkru")
 
-[node name="Path2D2" type="Path2D" parent="PhaseOnePaths" unique_id=357849086]
+[node name="OnePath2D2" type="Path2D" parent="PhaseOnePaths" unique_id=357849086]
 curve = SubResource("Curve2D_j0nb5")
 
-[node name="Path2D3" type="Path2D" parent="PhaseOnePaths" unique_id=2058878717]
+[node name="OnePath2D3" type="Path2D" parent="PhaseOnePaths" unique_id=2058878717]
 curve = SubResource("Curve2D_4gaiy")
 
-[node name="Path2D4" type="Path2D" parent="PhaseOnePaths" unique_id=721708452]
+[node name="OnePath2D4" type="Path2D" parent="PhaseOnePaths" unique_id=721708452]
 curve = SubResource("Curve2D_onb84")
 
+[node name="PhaseTwoPaths" type="Node" parent="." unique_id=1643072676]
+
+[node name="TwoPath2D" type="Path2D" parent="PhaseTwoPaths" unique_id=542012941]
+curve = SubResource("Curve2D_l2cea")
+
+[node name="TwoPath2D2" type="Path2D" parent="PhaseTwoPaths" unique_id=1193698401]
+curve = SubResource("Curve2D_g7r53")
+
+[node name="TwoPath2D3" type="Path2D" parent="PhaseTwoPaths" unique_id=1850103714]
+curve = SubResource("Curve2D_yf3hf")
+
+[node name="TwoPath2D4" type="Path2D" parent="PhaseTwoPaths" unique_id=606452332]
+curve = SubResource("Curve2D_5aeei")
+
+[node name="PhaseThreePaths" type="Node" parent="." unique_id=1424725962]
+
+[node name="ThreePath2D" type="Path2D" parent="PhaseThreePaths" unique_id=1782385926]
+curve = SubResource("Curve2D_e8q7j")
+
+[node name="ThreePath2D2" type="Path2D" parent="PhaseThreePaths" unique_id=815467081]
+curve = SubResource("Curve2D_pq1q2")
+
+[node name="ThreePath2D3" type="Path2D" parent="PhaseThreePaths" unique_id=1676966555]
+curve = SubResource("Curve2D_8xq31")
+
+[node name="ThreePath2D4" type="Path2D" parent="PhaseThreePaths" unique_id=1326084538]
+curve = SubResource("Curve2D_o00uo")
+
+[node name="SpawnNode" parent="." unique_id=1604661385 instance=ExtResource("7_j0nb5")]
+
+[connection signal="timeout" from="PhaseTimer" to="." method="_on_phase_timer_timeout"]
+[connection signal="timeout" from="PhaseCoolDownTimer" to="." method="_on_phase_cool_down_timer_timeout"]
 [connection signal="timeout" from="WaveTimer" to="." method="_on_wave_timer_timeout"]
 [connection signal="timeout" from="EnemyShipTimer" to="." method="_on_enemy_ship_timer_timeout"]

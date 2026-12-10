@@ -18,7 +18,6 @@ spawn_firework_pickup = ExtResource("2_v4lih")
 texture = ExtResource("2_h6rhg")
 
 [node name="Shooter" parent="." index="1" unique_id=227008559]
-shoot_wait = 1.0
 shoot_variance = 0.1
 projectileScene = ExtResource("4_23uoo")
 launch_effect = ExtResource("4_v4lih")

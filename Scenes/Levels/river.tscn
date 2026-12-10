@@ -7,7 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://cxtjjarvbus3h" path="res://Scenes/ReusablesBasket/reusables_basket.tscn" id="4_yye6t"]
 [ext_resource type="PackedScene" uid="uid://nh6235krs3iw" path="res://Scenes/Pickups/powder_firework_pickup.tscn" id="5_fmpc0"]
 [ext_resource type="PackedScene" uid="uid://do13qx13epwh0" path="res://Scenes/EnemySpawnWaveManager/enemy_spawn_wave_manager.tscn" id="8_rskl4"]
-[ext_resource type="PackedScene" uid="uid://dwkwc1qsidugh" path="res://Scenes/SpawnNode/spawn_node.tscn" id="11_o4224"]
 
 [node name="River" type="Node2D" unique_id=354897737]
 
@@ -21,8 +20,6 @@ autoscroll = Vector2(0, 50)
 
 [node name="RescueBoat" parent="." unique_id=1361342399 instance=ExtResource("1_o8bfy")]
 position = Vector2(599, 713)
-
-[node name="SpawnNode" parent="." unique_id=1604661385 instance=ExtResource("11_o4224")]
 
 [node name="ReusablesBasket" parent="." unique_id=881319694 instance=ExtResource("4_yye6t")]
 test_scene = ExtResource("5_fmpc0")
