@@ -1,5 +1,227 @@
 [gd_scene format=3 uid="uid://byyhx2lv3a3sw"]
 
-[node name="FireworksDisplay" type="Node2D" unique_id=1130120905]
+[ext_resource type="Script" uid="uid://cjefsk44t7urq" path="res://Scenes/FireworksDisplay/fireworks_display.gd" id="1_3xhn8"]
+[ext_resource type="Texture2D" uid="uid://b0x37300wecqa" path="res://Assets/Particles/star_05.png" id="1_7ukit"]
+[ext_resource type="AudioStream" uid="uid://dcbodlhjsvyax" path="res://Assets/Audio/SoundEfffects/fireworks.mp3" id="2_0sovn"]
+[ext_resource type="FontFile" uid="uid://duu5pp68lfy8s" path="res://Assets/Fonts/Magiera Script.ttf" id="2_q7lmv"]
+[ext_resource type="AudioStream" uid="uid://ngkkm8sefaka" path="res://Assets/Audio/SoundEfffects/storegraphic-crowd-cheers-sound-493596.mp3" id="4_es8ie"]
+[ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="5_xl0hd"]
+[ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="6_3xhn8"]
+[ext_resource type="Texture2D" uid="uid://dgllcy4xxm804" path="res://Assets/Particles/flame_04.png" id="7_tq48m"]
+[ext_resource type="Gradient" uid="uid://byuivk4aplhd5" path="res://Resources/fog.tres" id="8_6mtgm"]
+[ext_resource type="Gradient" uid="uid://dmjvd7onl1ls6" path="res://Resources/color_ramp.tres" id="8_es8ie"]
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=937825582]
+[sub_resource type="LabelSettings" id="LabelSettings_n8bcc"]
+font = ExtResource("2_q7lmv")
+font_size = 96
+font_color = Color(1.2198138, 0.8475134, 0.4058008, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_6mtgm"]
+font = ExtResource("2_q7lmv")
+font_size = 48
+font_color = Color(1.2198138, 0.8475134, 0.4058008, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_607do"]
+load_path = "res://.godot/imported/star_05.png-e9c9f89c28f740451c2934c384bc64c5.ctex"
+
+[sub_resource type="Gradient" id="Gradient_tq48m"]
+offsets = PackedFloat32Array(0, 0.31650245, 1)
+colors = PackedColorArray(1.5857168, 1.5857168, 1.5857168, 0, 1, 0, 0.14117648, 0.39607844, 1.353256, 0, 0.20686418, 1)
+
+[sub_resource type="Gradient" id="Gradient_6mtgm"]
+offsets = PackedFloat32Array(0, 0.31650245, 1)
+colors = PackedColorArray(1.5857168, 1.5857168, 1.5857168, 0, 0, 0.7647059, 1, 0.37254903, 0, 1.039176, 1.353256, 1)
+
+[sub_resource type="Gradient" id="Gradient_es8ie"]
+offsets = PackedFloat32Array(0, 0.31650245, 1)
+colors = PackedColorArray(1.5857168, 1.5857168, 1.5857168, 0, 0, 1, 0, 0.23137255, 0, 1.353256, 0, 1)
+
+[sub_resource type="Gradient" id="Gradient_4w2mv"]
+offsets = PackedFloat32Array(0, 0.31650245, 1)
+colors = PackedColorArray(1.5857168, 1.5857168, 1.5857168, 0, 0.972549, 1, 0, 0.32156864, 0.972549, 1, 0, 1)
+
+[node name="FireworksDisplay" type="Node2D" unique_id=1130120905 node_paths=PackedStringArray("fireworks_particles")]
+z_index = 200
+script = ExtResource("1_3xhn8")
+fireworks_particles = [NodePath("RedFirework"), NodePath("BlueFirework"), NodePath("GreenFirework"), NodePath("YellowFirework")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=680128449]
+layer = -10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1467100397]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.011764706, 0, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=467368797]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="HappyNewYearLabel" type="Label" parent="CanvasLayer/MarginContainer" unique_id=1688583068]
+layout_mode = 2
+size_flags_vertical = 0
+text = "Happy New Year!!!"
+label_settings = SubResource("LabelSettings_n8bcc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ThanksLabel" type="Label" parent="CanvasLayer/MarginContainer" unique_id=365908982]
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+text = "...thanks for playing..."
+label_settings = SubResource("LabelSettings_6mtgm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ShowTimer" type="Timer" parent="." unique_id=1021495683]
+wait_time = 34.0
+one_shot = true
+
+[node name="LaunchTimer" type="Timer" parent="." unique_id=1255481695]
+one_shot = true
+
+[node name="FireworksSound" type="AudioStreamPlayer" parent="." unique_id=1924646140]
+stream = ExtResource("2_0sovn")
+volume_db = -20.0
+
+[node name="CrowdResponseSound" type="AudioStreamPlayer" parent="." unique_id=1415773961]
+stream = ExtResource("4_es8ie")
+volume_db = -20.0
+
+[node name="RedFirework" type="CPUParticles2D" parent="." unique_id=1097902618]
+emitting = false
+amount = 1000
+texture = SubResource("CompressedTexture2D_607do")
+one_shot = true
+speed_scale = 1.5
+explosiveness = 0.2
+randomness = 1.0
+lifetime_randomness = 0.2
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 100)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+scale_amount_min = 0.05
+scale_amount_max = 0.2
+color_initial_ramp = SubResource("Gradient_tq48m")
+
+[node name="BlueFirework" type="CPUParticles2D" parent="." unique_id=1110162872]
+emitting = false
+amount = 1000
+texture = ExtResource("1_7ukit")
+one_shot = true
+speed_scale = 1.5
+explosiveness = 0.2
+randomness = 1.0
+lifetime_randomness = 0.2
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 100)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+scale_amount_min = 0.05
+scale_amount_max = 0.2
+color_initial_ramp = SubResource("Gradient_6mtgm")
+
+[node name="GreenFirework" type="CPUParticles2D" parent="." unique_id=1138291179]
+emitting = false
+amount = 1000
+texture = ExtResource("1_7ukit")
+one_shot = true
+speed_scale = 1.5
+explosiveness = 0.2
+randomness = 1.0
+lifetime_randomness = 0.2
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 100)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+scale_amount_min = 0.05
+scale_amount_max = 0.2
+color_initial_ramp = SubResource("Gradient_es8ie")
+
+[node name="YellowFirework" type="CPUParticles2D" parent="." unique_id=648052233]
+emitting = false
+amount = 1000
+texture = ExtResource("1_7ukit")
+one_shot = true
+speed_scale = 1.5
+explosiveness = 0.2
+randomness = 1.0
+lifetime_randomness = 0.2
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 100)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+scale_amount_min = 0.05
+scale_amount_max = 0.2
+color_initial_ramp = SubResource("Gradient_4w2mv")
+
+[node name="BackgroundStars" type="CPUParticles2D" parent="." unique_id=118720609]
+position = Vector2(601, 368)
+amount = 150
+texture = ExtResource("5_xl0hd")
+lifetime = 40.0
+preprocess = 40.0
+emission_shape = 3
+emission_rect_extents = Vector2(700, 450)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.5
+initial_velocity_max = 5.0
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+color_ramp = ExtResource("6_3xhn8")
+
+[node name="ForegroundStars" type="CPUParticles2D" parent="." unique_id=1722985584]
+position = Vector2(591, 352)
+texture = ExtResource("5_xl0hd")
+emission_shape = 3
+emission_rect_extents = Vector2(720, 540)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 8.0
+initial_velocity_max = 12.0
+scale_amount_min = 0.8
+scale_amount_max = 1.2
+color_initial_ramp = ExtResource("6_3xhn8")
+
+[node name="Fog" type="CPUParticles2D" parent="." unique_id=1417091259]
+position = Vector2(602, 1075)
+amount = 10
+texture = ExtResource("7_tq48m")
+lifetime = 15.0
+preprocess = 90.0
+emission_shape = 3
+emission_rect_extents = Vector2(600, 1)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 20.0
+angular_velocity_min = 1.0
+angular_velocity_max = 2.0
+angle_min = -360.0
+angle_max = 360.0
+scale_amount_min = 2.0
+scale_amount_max = 3.0
+color_ramp = ExtResource("8_es8ie")
+color_initial_ramp = ExtResource("8_6mtgm")
+
+[connection signal="timeout" from="ShowTimer" to="." method="_on_show_timer_timeout"]
+[connection signal="timeout" from="LaunchTimer" to="." method="_on_launch_timer_timeout"]

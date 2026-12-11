@@ -1,0 +1,5 @@
+[gd_resource type="Gradient" format=3 uid="uid://dxrem84k2slwb"]
+
+[resource]
+offsets = PackedFloat32Array(0, 0.48029557, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.63457674, 0.8064425, 0.9954583, 1, 0.9490196, 0.8, 0, 1)

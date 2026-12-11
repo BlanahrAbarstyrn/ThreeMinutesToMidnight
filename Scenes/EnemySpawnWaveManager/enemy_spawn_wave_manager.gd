@@ -30,8 +30,6 @@ func _ready() -> void:
 	start_next_phase()
 
 func start_next_phase() -> void:
-	if _current_phase >= 3:
-		_current_phase = 0
 	_current_phase += 1
 	display_notification(_current_phase)
 	phase_timer.start()
@@ -58,7 +56,9 @@ func start_next_wave() -> void:
 			_current_path = phase_two_paths_list.pick_random()
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
-			
+		_:
+			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			## code for boss scene goes here
 
 func display_notification(phase: int) -> void:
 	notification_timer.start()
