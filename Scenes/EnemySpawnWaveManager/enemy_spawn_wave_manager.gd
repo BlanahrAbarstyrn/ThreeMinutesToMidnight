@@ -25,6 +25,21 @@ var _enemies_spawned: int = 0
 var _current_path: Path2D
 var _awaiting_next_phase: bool = false
 
+# LOOP:
+# start_next_phase() - phase timer starts
+# start_next_wave() - wave runs and enemy ship timer starts
+### recursion used witin enemy ship timer timeout signal until qty of enemies expected matches, then wave timer started
+# as long as awaiting next phase flag is false, start next wave and repeat above steps
+# when phase timer times out, awaiting next phase flag flips to true to stop new waves starting
+# floating pickups spawning disables
+# phase cool down timer started to allow on screen action to wrap up
+# when phase cool down timer times out, waves and spawning reactivated and repeat back to start_next_phase()
+# cycle repeats until phase count reaches the boss phase
+# still debating whether to handle boss fight here or make it its own scene with transition to that scene
+# for current game play testing, a very brief boss timer runs (no other activity other than boss phase notification)
+#      before transitioning scene to fireworks show (on boss timer time out)
+
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if !enabled: return
