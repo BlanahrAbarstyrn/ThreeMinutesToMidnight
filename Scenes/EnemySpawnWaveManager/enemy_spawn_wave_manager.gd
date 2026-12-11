@@ -16,6 +16,7 @@ extends Node
 @onready var phase_cool_down_timer: Timer = $PhaseCoolDownTimer
 @onready var notification_timer: Timer = $NotificationTimer
 @onready var phase_notification: Control = $PhaseNotification
+@onready var boss_phase_timer: Timer = $BossPhaseTimer
 
 var _current_phase: int = 0
 var _current_wave_index: int = -1
@@ -58,6 +59,7 @@ func start_next_wave() -> void:
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		_:
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			boss_phase_timer.start()
 			## code for boss scene goes here
 
 func display_notification(phase: int) -> void:
@@ -105,3 +107,7 @@ func _on_phase_cool_down_timer_timeout() -> void:
 
 func _on_notification_timer_timeout() -> void:
 	phase_notification.reset()
+
+
+func _on_boss_phase_timer_timeout() -> void:
+	SceneTransition.load_display_screen()

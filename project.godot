@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 SignalHub="*uid://dhnvue6ki1nek"
+SceneTransition="*uid://dq450npxtkkiq"
 
 [display]
 
