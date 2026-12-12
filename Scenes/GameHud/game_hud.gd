@@ -15,6 +15,7 @@ extends Control
 @onready var green_fireworks_progress_bar: FireworksProgressBar = $CanvasLayer/MC/VB/HBFireworks/GreenFireworksProgressBar
 @onready var yellow_fireworks_progress_bar: FireworksProgressBar = $CanvasLayer/MC/VB/HBFireworks/YellowFireworksProgressBar
 @onready var powder_fireworks_progress_bar: FireworksProgressBar = $CanvasLayer/MC/VB/HBFireworks/PowderFireworksProgressBar
+@onready var canvas_layer: CanvasLayer = $CanvasLayer
 
 var show_score: int = 0
 
@@ -121,3 +122,9 @@ func calc_balance_score_value() -> void:
 	var launchable: float = minf(fireworks_mean, powder)
 	show_score = roundi(balance * launchable / 100.0)
 	balance_bonus_score_number.text = "%03d" % show_score
+
+func hide_hud() -> void:
+	canvas_layer.hide()
+
+func show_hud() -> void:
+	canvas_layer.show()

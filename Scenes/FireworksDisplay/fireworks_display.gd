@@ -38,8 +38,4 @@ func _on_launch_timer_timeout() -> void:
 	var chosen_firework: CPUParticles2D = fireworks_particles[rng.rand_weighted(chance_spawn)]
 	chosen_firework.position = Vector2(rand_x, rand_y)
 	chosen_firework.restart()
-	chosen_firework.position = Vector2(rand_x, rand_y)
-	chosen_firework.restart()
-	chosen_firework.position = Vector2(rand_x, rand_y)
-	chosen_firework.restart()
 	launch_timer.start(randf_range(0.5,1.0))
