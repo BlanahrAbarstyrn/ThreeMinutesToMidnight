@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dm0mhwfumc4mk" path="res://Scenes/Levels/boss_scene.gd" id="1_3jtfr"]
 [ext_resource type="Texture2D" uid="uid://cspnx368ko4h0" path="res://Assets/Enemies/ship_boss.png" id="1_k1my7"]
+[ext_resource type="PackedScene" uid="uid://cvohur0bfdyqc" path="res://Scenes/GameHud/game_hud.tscn" id="3_o0pgo"]
 
 [node name="BossScene" type="Node2D" unique_id=717537819]
 script = ExtResource("1_3jtfr")
@@ -14,5 +15,7 @@ texture = ExtResource("1_k1my7")
 [node name="BossPhaseTimer" type="Timer" parent="." unique_id=725012440]
 wait_time = 10.0
 one_shot = true
+
+[node name="GameHud" parent="." unique_id=1758575208 instance=ExtResource("3_o0pgo")]
 
 [connection signal="timeout" from="BossPhaseTimer" to="." method="_on_boss_phase_timer_timeout"]

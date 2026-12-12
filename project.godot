@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 SignalHub="*uid://dhnvue6ki1nek"
 SceneTransition="*uid://dq450npxtkkiq"
+GameData="*uid://6qt7oyw70q5c"
 
 [display]
 

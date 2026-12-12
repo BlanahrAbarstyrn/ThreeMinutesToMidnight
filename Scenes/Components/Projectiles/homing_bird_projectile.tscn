@@ -19,6 +19,7 @@ texture = ExtResource("2_gyhid")
 flip_h = true
 
 [node name="VisibleOnScreenNotifier2D" parent="." index="1" unique_id=1629196140]
+visible = false
 rect = Rect2(-25, -51, 50, 102)
 
 [node name="HitBox" parent="." index="3" unique_id=1350447267]
