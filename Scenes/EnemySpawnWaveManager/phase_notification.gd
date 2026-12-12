@@ -7,6 +7,7 @@ extends Control
 @onready var phase_three_label: Label = $PhaseThreeLabel
 @onready var boss_phase_label: Label = $BossPhaseLabel
 @onready var notification_sound: AudioStreamPlayer = $NotificationSound
+@onready var end_phase_three_label: Label = $EndPhaseThreeLabel
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -17,5 +18,6 @@ func reset() -> void:
 	phase_one_label.hide()
 	phase_two_label.hide()
 	phase_three_label.hide()
+	end_phase_three_label.hide()
 	boss_phase_label.hide()
 	notification_sound.stop()

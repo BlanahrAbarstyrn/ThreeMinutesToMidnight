@@ -4,6 +4,14 @@
 [ext_resource type="LabelSettings" uid="uid://bgubcd0nierc5" path="res://Resources/Labels/96_title_label.tres" id="2_l8we5"]
 [ext_resource type="AudioStream" uid="uid://bv1db58n1firn" path="res://Assets/Audio/SoundEfffects/cargo-ship-horn.mp3" id="3_vheec"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_vheec"]
+font_size = 84
+outline_size = 20
+outline_color = Color(0, 0.09803922, 0.27450982, 1)
+shadow_size = 15
+shadow_color = Color(0.5661116, 0.5904773, 0.50529927, 1)
+shadow_offset = Vector2(5, 5)
+
 [node name="PhaseNotification" type="Control" unique_id=1742946211]
 layout_mode = 3
 anchors_preset = 15
@@ -96,6 +104,27 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "BOSS PHASE"
 label_settings = ExtResource("2_l8we5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndPhaseThreeLabel" type="Label" parent="." unique_id=393722727]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -504.5
+offset_top = -135.0
+offset_right = 504.5
+offset_bottom = 135.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "I see the launch site!
+
+oh no . . ."
+label_settings = SubResource("LabelSettings_vheec")
 horizontal_alignment = 1
 vertical_alignment = 1
 

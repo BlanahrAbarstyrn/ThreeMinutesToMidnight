@@ -34,19 +34,25 @@ var _awaiting_next_phase: bool = false
 # floating pickups spawning disables
 # phase cool down timer started to allow on screen action to wrap up
 # when phase cool down timer times out, waves and spawning reactivated and repeat back to start_next_phase()
-# cycle repeats until phase count reaches the boss phase
-# still debating whether to handle boss fight here or make it its own scene with transition to that scene
-# for current game play testing, a very brief boss timer runs (no other activity other than boss phase notification)
-#      before transitioning scene to fireworks show (on boss timer time out)
+# cycle repeats until phase count reaches 4
+#
+# GameData global set up to track phase number
+# on phase 4, transition to new boss scene, and phase count changed to 5
+# When manager reinitiates in new scene, phase 5 kicks in immediately
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	_current_phase = GameData.phase
 	if !enabled: return
 	start_next_phase()
 
-func start_next_phase() -> void:
+func phase_tracker() -> void:
 	_current_phase += 1
+	GameData.phase = _current_phase
+
+func start_next_phase() -> void:
+	phase_tracker()
 	display_notification(_current_phase)
 	phase_timer.start()
 	start_next_wave()
@@ -61,20 +67,25 @@ func start_next_wave() -> void:
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		2:
-			_current_wave_index = (_current_wave_index + 1) % phase_two_wave_list.size() # modulo by size wraps the array in a loop
+			_current_wave_index = (_current_wave_index + 1) % phase_two_wave_list.size()
 			_current_wave = phase_two_wave_list[_current_wave_index]
 			_current_path = phase_two_paths_list.pick_random()
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		3:
-			_current_wave_index = (_current_wave_index + 1) % phase_two_wave_list.size() # modulo by size wraps the array in a loop
+			_current_wave_index = (_current_wave_index + 1) % phase_two_wave_list.size()
 			_current_wave = phase_two_wave_list[_current_wave_index]
 			_current_path = phase_two_paths_list.pick_random()
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
-		_:
+		4:
+			phase_tracker()
+			# need to do enemy and reusable cleanup here to disable anything still on screen
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
 			SceneTransition.load_boss_screen()
+		_:
+			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			# set up boss waves, paths, etc. here
 
 func display_notification(phase: int) -> void:
 	notification_timer.start()
@@ -89,6 +100,9 @@ func display_notification(phase: int) -> void:
 		3:
 			phase_notification.color_rect.show()
 			phase_notification.phase_three_label.show()
+		4:
+			phase_notification.color_rect.show()
+			phase_notification.end_phase_three_label.show()
 		_:
 			phase_notification.color_rect.show()
 			phase_notification.boss_phase_label.show()

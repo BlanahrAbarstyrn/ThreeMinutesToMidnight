@@ -96,7 +96,7 @@ vertical_alignment = 1
 [node name="PowderTextLabel" type="Label" parent="CanvasLayer/MC/VB/HBoxStats/HBoxContainer" unique_id=1895377080]
 layout_mode = 2
 size_flags_horizontal = 3
-text = "POWDER   "
+text = "POWDER       "
 label_settings = ExtResource("3_11qb6")
 horizontal_alignment = 2
 vertical_alignment = 1
