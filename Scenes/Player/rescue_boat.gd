@@ -1,6 +1,11 @@
 class_name RescueBoat
 extends Node2D
 
+@onready var rescue_boat_movement: Node = $RescueBoatMovement
+
+func boss_scene_margin_change() -> void:
+	rescue_boat_movement.top_margin = 285.0
+
 func _on_hit_box_hit(loss: int) -> void:
 	SignalHub.emit_player_take_loss(loss)
 	Input.start_joy_vibration(0, 1.0, 1.0, 0.25)
