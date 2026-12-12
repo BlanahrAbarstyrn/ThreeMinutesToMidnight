@@ -8,6 +8,8 @@ extends Node
 @export var phase_two_wave_list: Array[EnemySpawnWaveResource] = []
 @export var phase_three_paths_list: Array[Path2D] = []
 @export var phase_three_wave_list: Array[EnemySpawnWaveResource] = []
+@export var phase_boss_paths_list: Array[Path2D] = []
+@export var phase_boss_wave_list: Array[EnemySpawnWaveResource] = []
 
 @onready var wave_timer: Timer = $WaveTimer
 @onready var enemy_ship_timer: Timer = $EnemyShipTimer
@@ -61,31 +63,44 @@ func start_next_wave() -> void:
 	
 	match _current_phase:
 		1:
+			print("Phase 1: ", _current_phase)
 			_current_wave_index = (_current_wave_index + 1) % phase_one_wave_list.size() # modulo by size wraps the array in a loop
 			_current_wave = phase_one_wave_list[_current_wave_index]
 			_current_path = phase_one_paths_list.pick_random()
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		2:
+			print("Phase 2: ", _current_phase)
 			_current_wave_index = (_current_wave_index + 1) % phase_two_wave_list.size()
 			_current_wave = phase_two_wave_list[_current_wave_index]
 			_current_path = phase_two_paths_list.pick_random()
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		3:
+			print("Phase 3: ", _current_phase)
 			_current_wave_index = (_current_wave_index + 1) % phase_two_wave_list.size()
 			_current_wave = phase_two_wave_list[_current_wave_index]
 			_current_path = phase_two_paths_list.pick_random()
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		4:
-			phase_tracker()
+			print("Phase 4: ", _current_phase)
 			# need to do enemy and reusable cleanup here to disable anything still on screen
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
 			SceneTransition.load_boss_screen()
-		_:
+		5:
+			print("Phase 5: ", _current_phase)
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
-			# set up boss waves, paths, etc. here
+			_current_wave_index = (_current_wave_index + 1) % phase_boss_wave_list.size()
+			_current_wave = phase_boss_wave_list[_current_wave_index]
+			_current_path = phase_boss_paths_list.pick_random()
+			_enemies_spawned = 0
+			enemy_ship_timer.start(_current_wave.spawn_interval)
+		6:
+			print("Phase _: ", _current_phase)
+			SceneTransition.load_display_screen()
+		_:
+			return
 
 func display_notification(phase: int) -> void:
 	notification_timer.start()
@@ -103,9 +118,11 @@ func display_notification(phase: int) -> void:
 		4:
 			phase_notification.color_rect.show()
 			phase_notification.end_phase_three_label.show()
-		_:
+		5:
 			phase_notification.color_rect.show()
 			phase_notification.boss_phase_label.show()
+		_:
+			return
 
 
 func _on_wave_timer_timeout() -> void:

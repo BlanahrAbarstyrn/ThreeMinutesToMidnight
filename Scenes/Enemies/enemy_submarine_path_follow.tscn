@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://is0fwd63p27w"]
+
+[ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_v628m"]
+[ext_resource type="PackedScene" uid="uid://ciy7t6vo6ejos" path="res://Scenes/Components/Projectiles/submarine_bomb_projectile.tscn" id="2_dkuyu"]
+[ext_resource type="Texture2D" uid="uid://ma1x1al5ocsa" path="res://Assets/Enemies/unit_submarine.png" id="2_h3as2"]
+[ext_resource type="Script" uid="uid://dfdietm1mq216" path="res://Scenes/Enemies/enemy_submarine_path_follow.gd" id="2_soy8r"]
+[ext_resource type="AudioStream" uid="uid://cogrd2rkxg0lu" path="res://Assets/Audio/SoundEfffects/685916_whoosh.wav" id="3_soy8r"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4gaiy"]
+radius = 20.0
+height = 110.0
+
+[node name="EnemySubmarinePathFollow" unique_id=790899944 instance=ExtResource("1_v628m")]
+script = ExtResource("2_soy8r")
+_speed = 150.0
+spawn_homingbird_chance = 0.0
+spawn_powder_chance = 0.0
+
+[node name="Shooter" parent="." index="0" unique_id=227008559]
+shoot_wait = 2.5
+projectileScene = ExtResource("2_dkuyu")
+launch_effect = ExtResource("3_soy8r")
+
+[node name="HitBox" parent="." index="1" unique_id=1350447267]
+rotation = 1.5707964
+collision_shape = SubResource("CapsuleShape2D_4gaiy")
+damage_dealt = 10
+
+[node name="HealthBar" parent="." index="2" unique_id=1972697081]
+offset_left = -67.0
+offset_right = 3.0
+
+[node name="Sprite2D" parent="." index="3" unique_id=1572007486]
+modulate = Color(0.3019608, 0.4627451, 0.8, 0.2)
+rotation = 1.5707964
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_h3as2")

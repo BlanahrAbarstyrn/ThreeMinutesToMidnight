@@ -3,7 +3,8 @@ extends Node2D
 @onready var boss_phase_timer: Timer = $BossPhaseTimer
 
 func _ready() -> void:
-	boss_phase_timer.start()
+	#boss_phase_timer.start()
+	pass
 
 
 func _on_boss_phase_timer_timeout() -> void:

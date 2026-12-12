@@ -11,7 +11,7 @@
 script = ExtResource("1_3jtfr")
 
 [node name="BossPhaseTimer" type="Timer" parent="." unique_id=725012440]
-wait_time = 10.0
+wait_time = 90.0
 one_shot = true
 
 [node name="GameHud" parent="." unique_id=1758575208 instance=ExtResource("3_o0pgo")]
