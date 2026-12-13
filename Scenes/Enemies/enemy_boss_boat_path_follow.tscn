@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bfxaaohnwtnak"]
+
+[ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_pjv47"]
+[ext_resource type="Script" uid="uid://damv0mmpgojw8" path="res://Scenes/Enemies/enemy_boss_boat_path_follow.gd" id="2_8seru"]
+[ext_resource type="PackedScene" uid="uid://cov1eei8wqsey" path="res://Scenes/Components/Projectiles/boss_canon_ball_projectile.tscn" id="2_wk3wc"]
+[ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="3_k2nxu"]
+[ext_resource type="Texture2D" uid="uid://dxd2op6bspb02" path="res://Assets/TileSheets/tile_0027_scale3.png" id="5_8seru"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ievau"]
+size = Vector2(48, 48)
+
+[node name="EnemyBossBoatPathFollow" unique_id=790899944 instance=ExtResource("1_pjv47")]
+script = ExtResource("2_8seru")
+_speed = 0.0
+spawn_homingbird_chance = 0.0
+spawn_powder_chance = 0.0
+
+[node name="Shooter" parent="." index="0" unique_id=227008559]
+shoot_wait = 20.0
+shoot_variance = 10.0
+projectileScene = ExtResource("2_wk3wc")
+launch_effect = ExtResource("3_k2nxu")
+
+[node name="HitBox" parent="." index="1" unique_id=1350447267]
+collision_shape = SubResource("RectangleShape2D_ievau")
+damage_dealt = 5
+
+[node name="HealthBar" parent="." index="2" unique_id=1972697081]
+visible = false
+start_health = 500
+max_health = 500
+
+[node name="Sprite2D" parent="." index="3" unique_id=1572007486]
+modulate = Color(0.8627451, 0.84313726, 0.6392157, 1)
+z_index = 600
+scale = Vector2(1, 1)
+texture = ExtResource("5_8seru")

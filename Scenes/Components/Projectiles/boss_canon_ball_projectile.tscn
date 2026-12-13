@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cov1eei8wqsey"]
+
+[ext_resource type="PackedScene" uid="uid://ct38tngfjxlp6" path="res://Scenes/Components/Projectiles/enemy_canon_ball_projectile.tscn" id="1_ge600"]
+[ext_resource type="Script" uid="uid://dbm56dgw7qjri" path="res://Scenes/Components/Projectiles/boss_canon_ball_projectile.gd" id="2_pjgl2"]
+
+[node name="BossCanonBallProjectile" unique_id=400920510 instance=ExtResource("1_ge600")]
+script = ExtResource("2_pjgl2")
