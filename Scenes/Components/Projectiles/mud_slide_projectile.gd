@@ -1,3 +1,4 @@
+## MudSlideProjectile
 extends Projectile
 
 @export var textures: Array[Texture2D] = []

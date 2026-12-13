@@ -1,3 +1,4 @@
+## SignalHub
 extends Node
 
 signal spawn_reusable(position: Vector2, scene: PackedScene)

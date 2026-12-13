@@ -1,3 +1,4 @@
+## RescueBoatMovement
 extends Node
 
 @export var speed: float = 250

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://diaod0cd0pwjy"]
+
+[ext_resource type="PackedScene" uid="uid://xkp7ijxk0wmn" path="res://Scenes/Components/Projectiles/yellow_bomb_projectile.tscn" id="1_vc022"]
+[ext_resource type="Script" uid="uid://blhv3emy7lptw" path="res://Scenes/Components/Projectiles/turret_bomb_projectile.gd" id="2_uthg6"]
+[ext_resource type="Texture2D" uid="uid://c875skhmu4ux5" path="res://Assets/Projectiles/TurretBomb.png" id="3_uthg6"]
+
+[node name="TurretBombProjectile" unique_id=400920510 instance=ExtResource("1_vc022")]
+z_index = -1
+script = ExtResource("2_uthg6")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1590158588]
+modulate = Color(1, 1, 1, 1)
+z_index = -1
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_uthg6")

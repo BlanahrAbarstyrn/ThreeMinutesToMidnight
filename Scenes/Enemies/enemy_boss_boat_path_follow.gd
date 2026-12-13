@@ -1,3 +1,4 @@
+## EnemyBossBoatPathFollow
 extends EnemyBasePathFollow
 
 func _ready() -> void:
@@ -11,3 +12,6 @@ func _on_health_bar_died() -> void:
 		global_position, explosion_scene
 	)
 	sprite_2d.show()
+	sprite_2d.self_modulate.a = 0.0
+	var tween: Tween = create_tween()
+	tween.tween_property(sprite_2d, "self_modulate:a", 1.0, 1.0)

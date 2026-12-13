@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://q6spldeno1m0"]
+
+[ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_1siur"]
+[ext_resource type="AudioStream" uid="uid://cogrd2rkxg0lu" path="res://Assets/Audio/SoundEfffects/685916_whoosh.wav" id="2_7say1"]
+[ext_resource type="PackedScene" uid="uid://diaod0cd0pwjy" path="res://Scenes/Components/Projectiles/turret_bomb_projectile.tscn" id="2_8blon"]
+[ext_resource type="Script" uid="uid://j7ucev3jcuun" path="res://Scenes/Enemies/enemy_turret_path_follow.gd" id="2_aed0l"]
+[ext_resource type="Texture2D" uid="uid://bfg75h74mheqe" path="res://Assets/Enemies/turret_large_cropped.png" id="3_8blon"]
+[ext_resource type="Texture2D" uid="uid://fp1v5pqvohdy" path="res://Assets/TileSheets/tile_0044_scale3.png" id="6_dg2h3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aed0l"]
+size = Vector2(40, 40)
+
+[node name="EnemyTurretPathFollow" unique_id=790899944 instance=ExtResource("1_1siur")]
+z_index = 0
+script = ExtResource("2_aed0l")
+target_group = "player"
+_speed = 0.0
+spawn_homingbird_chance = 0.0
+spawn_powder_chance = 0.0
+
+[node name="Shooter" parent="." index="0" unique_id=227008559]
+shoot_wait = 10.0
+shoot_variance = 3.0
+projectileScene = ExtResource("2_8blon")
+launch_effect = ExtResource("2_7say1")
+
+[node name="HitBox" parent="." index="1" unique_id=1350447267]
+collision_shape = SubResource("RectangleShape2D_aed0l")
+
+[node name="HealthBar" parent="." index="2" unique_id=1972697081]
+visible = false
+
+[node name="Sprite2D" parent="." index="3" unique_id=1572007486]
+modulate = Color(0.29954728, 0.29954752, 0.29954734, 1)
+rotation = 1.5707964
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("3_8blon")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." index="4" unique_id=870472023]
+visible = false
+modulate = Color(0.8627451, 0.84313726, 0.6392157, 1)
+z_index = -1
+texture = ExtResource("6_dg2h3")

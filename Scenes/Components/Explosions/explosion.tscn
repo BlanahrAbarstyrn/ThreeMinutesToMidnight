@@ -9,6 +9,7 @@ cpu_particles_2d = NodePath("CPUParticles2D")
 explosion_sound = NodePath("ExplosionSound")
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=227717812]
+z_index = 20
 emitting = false
 one_shot = true
 

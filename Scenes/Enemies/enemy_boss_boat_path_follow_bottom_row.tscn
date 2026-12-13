@@ -4,12 +4,13 @@
 [ext_resource type="Script" uid="uid://damv0mmpgojw8" path="res://Scenes/Enemies/enemy_boss_boat_path_follow.gd" id="2_8seru"]
 [ext_resource type="PackedScene" uid="uid://cov1eei8wqsey" path="res://Scenes/Components/Projectiles/boss_canon_ball_projectile.tscn" id="2_wk3wc"]
 [ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="3_k2nxu"]
-[ext_resource type="Texture2D" uid="uid://dxd2op6bspb02" path="res://Assets/TileSheets/tile_0027_scale3.png" id="5_8seru"]
+[ext_resource type="Texture2D" uid="uid://crrfhbhmtktcm" path="res://Assets/TileSheets/tile_0063_scale3.png" id="5_ij4nj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ievau"]
 size = Vector2(48, 48)
 
-[node name="EnemyBossBoatPathFollow" unique_id=790899944 instance=ExtResource("1_pjv47")]
+[node name="EnemyBossBoatPathFollowBottomRow" unique_id=790899944 instance=ExtResource("1_pjv47")]
+z_index = -1
 script = ExtResource("2_8seru")
 _speed = 0.0
 spawn_homingbird_chance = 0.0
@@ -32,6 +33,7 @@ max_health = 500
 
 [node name="Sprite2D" parent="." index="3" unique_id=1572007486]
 modulate = Color(0.8627451, 0.84313726, 0.6392157, 1)
-z_index = 600
+z_index = -1
+rotation = 0.0
 scale = Vector2(1, 1)
-texture = ExtResource("5_8seru")
+texture = ExtResource("5_ij4nj")

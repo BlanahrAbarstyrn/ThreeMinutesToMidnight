@@ -7,7 +7,10 @@
 [ext_resource type="PackedScene" uid="uid://do13qx13epwh0" path="res://Scenes/EnemySpawnWaveManager/enemy_spawn_wave_manager.tscn" id="5_v2g33"]
 [ext_resource type="PackedScene" uid="uid://cxtjjarvbus3h" path="res://Scenes/ReusablesBasket/reusables_basket.tscn" id="6_3fry1"]
 [ext_resource type="PackedScene" uid="uid://8un62py4x16q" path="res://Scenes/Levels/harbor.tscn" id="6_8j2mu"]
-[ext_resource type="PackedScene" uid="uid://bfxaaohnwtnak" path="res://Scenes/Enemies/enemy_boss_boat_path_follow.tscn" id="8_mkevx"]
+[ext_resource type="PackedScene" uid="uid://b8ij02vc3nne0" path="res://Scenes/Components/Projectiles/mud_slide_projectile.tscn" id="6_ievau"]
+[ext_resource type="PackedScene" uid="uid://bfxaaohnwtnak" path="res://Scenes/Enemies/enemy_boss_boat_path_follow_bottom_row.tscn" id="8_mkevx"]
+[ext_resource type="PackedScene" uid="uid://q6spldeno1m0" path="res://Scenes/Enemies/enemy_turret_path_follow.tscn" id="10_jtsur"]
+[ext_resource type="PackedScene" uid="uid://drgjery8sava3" path="res://Scenes/Enemies/enemy_boss_boat_path_follow_top_row.tscn" id="10_xovek"]
 
 [sub_resource type="Curve2D" id="Curve2D_8j2mu"]
 _data = {
@@ -21,6 +24,12 @@ _data = {
 }
 point_count = 2
 
+[sub_resource type="Curve2D" id="Curve2D_ievau"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 480, 160, 0, 0, 0, 0, 936, 160)
+}
+point_count = 2
+
 [node name="BossScene" type="Node2D" unique_id=86466086]
 script = ExtResource("1_8j2mu")
 
@@ -31,18 +40,15 @@ one_shot = true
 [node name="GameHud" parent="." unique_id=1758575208 instance=ExtResource("3_o0pgo")]
 
 [node name="RiverCurrent" parent="." unique_id=57084110 instance=ExtResource("3_ejrd7")]
-visible = false
 position = Vector2(-360, 184)
 rotation = -0.7853982
 
 [node name="RiverCurrent2" parent="." unique_id=498898296 instance=ExtResource("3_ejrd7")]
-visible = false
 position = Vector2(-352, 880)
 rotation = -1.5707964
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="RiverCurrent3" parent="." unique_id=2063185490 instance=ExtResource("3_ejrd7")]
-visible = false
 position = Vector2(847.0001, -712.00006)
 rotation = 0.7853982
 scale = Vector2(0.99999994, 0.99999994)
@@ -51,6 +57,7 @@ scale = Vector2(0.99999994, 0.99999994)
 position = Vector2(602, 701)
 
 [node name="ReusablesBasket" parent="." unique_id=881319694 instance=ExtResource("6_3fry1")]
+test_scene = ExtResource("6_ievau")
 
 [node name="EnemySpawnWaveManager" parent="." unique_id=1972743130 instance=ExtResource("5_v2g33")]
 
@@ -59,46 +66,64 @@ physics_interpolation_mode = 1
 position = Vector2(0, -104)
 use_kinematic_bodies = true
 
-[node name="BossBoatTopRowPath2D" type="Path2D" parent="." unique_id=2006296336]
+[node name="BossBoatBottomRowPath2D" type="Path2D" parent="." unique_id=2006296336]
 curve = SubResource("Curve2D_8j2mu")
 
-[node name="EnemyBossBoatPathFollow" parent="BossBoatTopRowPath2D" unique_id=790899944 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollow" parent="BossBoatBottomRowPath2D" unique_id=790899944 instance=ExtResource("8_mkevx")]
 position = Vector2(456, 208)
 
-[node name="EnemyBossBoatPathFollow2" parent="BossBoatTopRowPath2D" unique_id=112871273 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollow2" parent="BossBoatBottomRowPath2D" unique_id=112871273 instance=ExtResource("8_mkevx")]
 position = Vector2(503.9885, 208)
 progress = 48.0
 
-[node name="EnemyBossBoatPathFollow3" parent="BossBoatTopRowPath2D" unique_id=529885969 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollow3" parent="BossBoatBottomRowPath2D" unique_id=529885969 instance=ExtResource("8_mkevx")]
 position = Vector2(599.99554, 208)
 progress = 144.0
 
-[node name="EnemyBossBoatPathFollow4" parent="BossBoatTopRowPath2D" unique_id=1515711658 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollow4" parent="BossBoatBottomRowPath2D" unique_id=1515711658 instance=ExtResource("8_mkevx")]
 position = Vector2(647.99963, 208)
 progress = 192.0
 
-[node name="EnemyBossBoatPathFollow5" parent="BossBoatTopRowPath2D" unique_id=1816841887 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollow5" parent="BossBoatBottomRowPath2D" unique_id=1816841887 instance=ExtResource("8_mkevx")]
 position = Vector2(744.00446, 208)
 progress = 288.0
 
-[node name="EnemyBossBoatPathFollow6" parent="BossBoatTopRowPath2D" unique_id=362952853 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollow6" parent="BossBoatBottomRowPath2D" unique_id=362952853 instance=ExtResource("8_mkevx")]
 position = Vector2(792.0009, 208)
 progress = 336.0
 
-[node name="BossBoatBottomRowPath2D" type="Path2D" parent="." unique_id=1037122104]
+[node name="BossBoatTopRowPath2D" type="Path2D" parent="." unique_id=1037122104]
 curve = SubResource("Curve2D_mkevx")
 
-[node name="EnemyBossBoatPathFollow" parent="BossBoatBottomRowPath2D" unique_id=1600538139 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollowTopRow" parent="BossBoatTopRowPath2D" unique_id=1896416410 instance=ExtResource("10_xovek")]
 position = Vector2(408, 176)
 
-[node name="EnemyBossBoatPathFollow2" parent="BossBoatBottomRowPath2D" unique_id=1829227723 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollowTopRow2" parent="BossBoatTopRowPath2D" unique_id=300178279 instance=ExtResource("10_xovek")]
 position = Vector2(551.9985, 176)
 progress = 144.0
 
-[node name="EnemyBossBoatPathFollow3" parent="BossBoatBottomRowPath2D" unique_id=993335165 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollowTopRow3" parent="BossBoatTopRowPath2D" unique_id=1614885777 instance=ExtResource("10_xovek")]
 position = Vector2(696.00037, 176)
 progress = 288.0
 
-[node name="EnemyBossBoatPathFollow4" parent="BossBoatBottomRowPath2D" unique_id=427835253 instance=ExtResource("8_mkevx")]
+[node name="EnemyBossBoatPathFollowTopRow4" parent="BossBoatTopRowPath2D" unique_id=806216165 instance=ExtResource("10_xovek")]
 position = Vector2(840.01196, 176)
 progress = 432.0
+
+[node name="BossBoatTurretPath2D" type="Path2D" parent="." unique_id=1211348179]
+curve = SubResource("Curve2D_ievau")
+
+[node name="EnemyTurretPathFollow" parent="BossBoatTurretPath2D" unique_id=1033544257 instance=ExtResource("10_jtsur")]
+position = Vector2(480, 160)
+
+[node name="EnemyTurretPathFollow2" parent="BossBoatTurretPath2D" unique_id=1915434646 instance=ExtResource("10_jtsur")]
+position = Vector2(624.0622, 160)
+progress = 144.0
+
+[node name="EnemyTurretPathFollow3" parent="BossBoatTurretPath2D" unique_id=1930696540 instance=ExtResource("10_jtsur")]
+position = Vector2(768.0008, 160)
+progress = 288.0
+
+[node name="EnemyTurretPathFollow4" parent="BossBoatTurretPath2D" unique_id=111360656 instance=ExtResource("10_jtsur")]
+position = Vector2(896.0121, 160)
+progress = 416.0

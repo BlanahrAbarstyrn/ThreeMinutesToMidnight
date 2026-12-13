@@ -1,3 +1,4 @@
+## BossScene
 extends Node2D
 
 @onready var rescue_boat: RescueBoat = $RescueBoat

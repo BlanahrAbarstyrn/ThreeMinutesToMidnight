@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://drgjery8sava3"]
+
+[ext_resource type="PackedScene" uid="uid://bfxaaohnwtnak" path="res://Scenes/Enemies/enemy_boss_boat_path_follow_bottom_row.tscn" id="1_0366l"]
+[ext_resource type="Texture2D" uid="uid://b40amwu1dpto2" path="res://Assets/TileSheets/tile_boatside_wreck_merge_scale3.png" id="2_yeu0c"]
+
+[node name="EnemyBossBoatPathFollowTopRow" unique_id=790899944 instance=ExtResource("1_0366l")]
+z_index = 0
+
+[node name="Sprite2D" parent="." index="3" unique_id=1572007486]
+z_index = 0
+position = Vector2(0, -18)
+rotation = 0.0
+scale = Vector2(1, 1)
+texture = ExtResource("2_yeu0c")

@@ -1,3 +1,4 @@
+## Shooter
 extends Node2D
 
 @export var shoot_wait: float = 3.0

@@ -27,6 +27,7 @@ collision_shape = SubResource("CapsuleShape2D_4gaiy")
 damage_dealt = 10
 
 [node name="HealthBar" parent="." index="2" unique_id=1972697081]
+visible = false
 offset_left = -67.0
 offset_right = 3.0
 

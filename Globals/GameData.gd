@@ -1,4 +1,4 @@
-#GameData
+## GameData
 extends Node
 
 # trackers for GameHud
