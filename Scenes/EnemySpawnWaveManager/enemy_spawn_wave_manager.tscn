@@ -210,7 +210,7 @@ phase_boss_paths_list = [NodePath("PhaseBossPaths/BossPath2D"), NodePath("PhaseB
 phase_boss_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_dkuyu")])
 
 [node name="PhaseTimer" type="Timer" parent="." unique_id=2033851746]
-wait_time = 20.0
+wait_time = 60.0
 one_shot = true
 
 [node name="PhaseCoolDownTimer" type="Timer" parent="." unique_id=1001263000]
@@ -218,6 +218,7 @@ wait_time = 15.0
 one_shot = true
 
 [node name="WaveTimer" type="Timer" parent="." unique_id=1015084846]
+wait_time = 20.0
 one_shot = true
 
 [node name="EnemyShipTimer" type="Timer" parent="." unique_id=518155675]

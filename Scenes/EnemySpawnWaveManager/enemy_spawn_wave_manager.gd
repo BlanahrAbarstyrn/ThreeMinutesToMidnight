@@ -19,7 +19,6 @@ extends Node
 @onready var notification_timer: Timer = $NotificationTimer
 @onready var phase_notification: Control = $PhaseNotification
 
-
 var _current_phase: int = 0
 var _current_wave_index: int = -1
 var _current_wave: EnemySpawnWaveResource
@@ -46,11 +45,15 @@ var _awaiting_next_phase: bool = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	_current_phase = GameData.phase
+	phase_timer.wait_time = GameData.phase_timer_wait_time
 	if !enabled: return
 	start_next_phase()
 
 func phase_tracker() -> void:
 	_current_phase += 1
+	if _current_phase == 6:
+		pass
+		#game_hud.add_boss_bonus()
 	GameData.phase = _current_phase
 
 func start_next_phase() -> void:
@@ -87,6 +90,7 @@ func start_next_wave() -> void:
 			print("Phase 4: ", _current_phase)
 			# need to do enemy and reusable cleanup here to disable anything still on screen
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			GameData.phase_timer_wait_time = 100.0
 			SceneTransition.load_boss_screen()
 		5:
 			print("Phase 5: ", _current_phase)
@@ -98,6 +102,7 @@ func start_next_wave() -> void:
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		6:
 			print("Phase _: ", _current_phase)
+			# need to do enemy and reusable cleanup here to disable anything still on screen
 			SceneTransition.load_display_screen()
 		_:
 			return
@@ -148,6 +153,7 @@ func _on_phase_timer_timeout() -> void:
 func _on_phase_cool_down_timer_timeout() -> void:
 	_awaiting_next_phase = false
 	spawn_node.process_mode = Node.PROCESS_MODE_INHERIT
+	SignalHub.emit_boss_defeated()
 	start_next_phase()
 
 

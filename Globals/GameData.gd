@@ -12,3 +12,7 @@ var balance_score: int = 0
 
 # tracker for EnemySpawnWaveManager
 var phase: int = 0
+var boss_count: int = 0
+
+# setings for timers
+var phase_timer_wait_time = 20.0

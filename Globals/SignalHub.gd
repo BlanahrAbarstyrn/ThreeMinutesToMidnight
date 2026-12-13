@@ -12,3 +12,11 @@ func emit_firework_pickup(boost: String, plus_or_minus: int) -> void:
 signal on_player_take_loss(loss: int)
 func emit_player_take_loss(loss: int) -> void:
 	on_player_take_loss.emit(loss)
+
+signal on_boss_boat_gun_died()
+func emit_boss_boat_gun_died() -> void:
+	on_boss_boat_gun_died.emit()
+
+signal boss_defeated()
+func emit_boss_defeated() -> void:
+	boss_defeated.emit()

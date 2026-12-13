@@ -19,17 +19,22 @@ extends Control
 
 var show_score: int = 0
 var raw_score: int = 0
+var boss_boat_gun_died_count: int = 0
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	update_hud_data()
 	SignalHub.on_firework_pickup.connect(on_firework_pickup)
 	SignalHub.on_player_take_loss.connect(on_player_take_loss)
+	SignalHub.on_boss_boat_gun_died.connect(on_boss_boat_gun_died)
+	SignalHub.boss_defeated.connect(add_boss_bonus)
 
 
 func _process(_delta: float) -> void:
 	calc_raw_score_value()
 	calc_balance_score_value()
+
 
 func update_hud_data() -> void:
 	red_fireworks_progress_bar.value = GameData.red_progress_bar
@@ -148,3 +153,23 @@ func calc_balance_score_value() -> void:
 	show_score = roundi(balance * launchable / 100.0)
 	GameData.balance_score = show_score
 	balance_bonus_score_number.text = "%03d" % show_score
+
+
+func add_boss_bonus() -> void:
+	if GameData.boss_count >= 14:
+		red_fireworks_progress_bar.value = set_progress_bar_value(red_fireworks_progress_bar, 25, 1)
+		GameData.red_progress_bar = red_fireworks_progress_bar.value
+		blue_fireworks_progress_bar.value = set_progress_bar_value(blue_fireworks_progress_bar, 25, 1)
+		GameData.blue_progress_bar = blue_fireworks_progress_bar.value
+		green_fireworks_progress_bar.value = set_progress_bar_value(green_fireworks_progress_bar, 25, 1)
+		GameData.green_progress_bar = green_fireworks_progress_bar.value
+		yellow_fireworks_progress_bar.value = set_progress_bar_value(yellow_fireworks_progress_bar, 25, 1)
+		GameData.yellow_progress_bar = yellow_fireworks_progress_bar.value
+		powder_fireworks_progress_bar.value = set_progress_bar_value(powder_fireworks_progress_bar, 75, 1)
+		GameData.powder_progress_bar = powder_fireworks_progress_bar.value
+
+
+func on_boss_boat_gun_died() -> void:
+	boss_boat_gun_died_count += 1
+	GameData.boss_count = boss_boat_gun_died_count
+	print("Boss Gun Count: ", boss_boat_gun_died_count)

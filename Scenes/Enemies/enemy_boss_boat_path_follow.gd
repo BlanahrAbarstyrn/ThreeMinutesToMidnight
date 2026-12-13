@@ -6,6 +6,7 @@ func _ready() -> void:
 	sprite_2d.hide()
 
 func _on_health_bar_died() -> void:
+	SignalHub.emit_boss_boat_gun_died()
 	shooter.set_can_shoot(false)
 	_set_collision(false)
 	SignalHub.emit_spawn_reusable(
