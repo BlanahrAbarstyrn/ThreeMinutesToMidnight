@@ -227,52 +227,66 @@ one_shot = true
 [node name="PhaseOnePaths" type="Node" parent="." unique_id=330242141]
 
 [node name="OnePath2D" type="Path2D" parent="PhaseOnePaths" unique_id=939396387]
+visible = false
 curve = SubResource("Curve2D_rwkru")
 
 [node name="OnePath2D2" type="Path2D" parent="PhaseOnePaths" unique_id=357849086]
+visible = false
 curve = SubResource("Curve2D_j0nb5")
 
 [node name="OnePath2D3" type="Path2D" parent="PhaseOnePaths" unique_id=2058878717]
+visible = false
 curve = SubResource("Curve2D_4gaiy")
 
 [node name="OnePath2D4" type="Path2D" parent="PhaseOnePaths" unique_id=721708452]
+visible = false
 curve = SubResource("Curve2D_onb84")
 
 [node name="PhaseTwoPaths" type="Node" parent="." unique_id=1643072676]
 
 [node name="TwoPath2D" type="Path2D" parent="PhaseTwoPaths" unique_id=542012941]
+visible = false
 curve = SubResource("Curve2D_l2cea")
 
 [node name="TwoPath2D2" type="Path2D" parent="PhaseTwoPaths" unique_id=1193698401]
+visible = false
 curve = SubResource("Curve2D_g7r53")
 
 [node name="TwoPath2D3" type="Path2D" parent="PhaseTwoPaths" unique_id=1850103714]
+visible = false
 curve = SubResource("Curve2D_yf3hf")
 
 [node name="TwoPath2D4" type="Path2D" parent="PhaseTwoPaths" unique_id=606452332]
+visible = false
 curve = SubResource("Curve2D_5aeei")
 
 [node name="PhaseThreePaths" type="Node" parent="." unique_id=1424725962]
 
 [node name="ThreePath2D" type="Path2D" parent="PhaseThreePaths" unique_id=1782385926]
+visible = false
 curve = SubResource("Curve2D_e8q7j")
 
 [node name="ThreePath2D2" type="Path2D" parent="PhaseThreePaths" unique_id=815467081]
+visible = false
 curve = SubResource("Curve2D_pq1q2")
 
 [node name="ThreePath2D3" type="Path2D" parent="PhaseThreePaths" unique_id=1676966555]
+visible = false
 curve = SubResource("Curve2D_8xq31")
 
 [node name="ThreePath2D4" type="Path2D" parent="PhaseThreePaths" unique_id=1326084538]
+visible = false
 curve = SubResource("Curve2D_o00uo")
 
 [node name="PhaseBossPaths" type="Node" parent="." unique_id=322124512]
 
 [node name="BossPath2D" type="Path2D" parent="PhaseBossPaths" unique_id=1666059105]
+visible = false
 position = Vector2(0, 10)
 curve = SubResource("Curve2D_ofl6g")
 
 [node name="BossPath2D2" type="Path2D" parent="PhaseBossPaths" unique_id=1930137489]
+visible = false
 curve = SubResource("Curve2D_wrx8h")
 
 [node name="SpawnNode" parent="." unique_id=1604661385 instance=ExtResource("7_j0nb5")]

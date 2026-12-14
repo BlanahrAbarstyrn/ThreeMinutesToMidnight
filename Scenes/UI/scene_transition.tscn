@@ -4,6 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://fg7imlcukvjk" path="res://Scenes/Levels/river.tscn" id="2_fbbep"]
 [ext_resource type="PackedScene" uid="uid://byyhx2lv3a3sw" path="res://Scenes/FireworksDisplay/fireworks_display.tscn" id="3_ticgi"]
 [ext_resource type="PackedScene" uid="uid://b06b0jdlfr3n8" path="res://Scenes/Levels/boss_scene.tscn" id="4_o1veb"]
+[ext_resource type="PackedScene" uid="uid://bnu2umkrby1o" path="res://Scenes/FinalScore/present_final_score.tscn" id="5_o1veb"]
+[ext_resource type="AudioStream" uid="uid://bgw2tb4ie31nx" path="res://Assets/Audio/MusicTracks/ticking-soundtrack.mp3" id="6_5tnui"]
+[ext_resource type="AudioStream" uid="uid://7yc2qffoiqtp" path="res://Assets/Audio/SoundEfffects/wooden-ship-interior-ambience.mp3" id="7_5qleb"]
+[ext_resource type="AudioStream" uid="uid://d35pjbjaa434v" path="res://Assets/Audio/MusicTracks/audiobay_bgm-auld-lang-syne-ultimate-year-end-nhac-giang-sinh-2024-257349.mp3" id="8_5qleb"]
 
 [sub_resource type="Animation" id="Animation_fdu45"]
 length = 0.001
@@ -62,6 +66,7 @@ script = ExtResource("1_w4kej")
 river = ExtResource("2_fbbep")
 fw_display = ExtResource("3_ticgi")
 boss = ExtResource("4_o1veb")
+final_score = ExtResource("5_o1veb")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=990368154]
 z_index = 500
@@ -74,3 +79,17 @@ color = Color(0, 0, 0, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=532815844]
 libraries/ = SubResource("AnimationLibrary_lxr7h")
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1454915356]
+stream = ExtResource("6_5tnui")
+volume_db = -5.0
+autoplay = true
+
+[node name="BackgroundSound" type="AudioStreamPlayer" parent="." unique_id=1884367663]
+stream = ExtResource("7_5qleb")
+volume_db = 10.0
+autoplay = true
+
+[node name="AuldLangSyne" type="AudioStreamPlayer" parent="." unique_id=1533991703]
+stream = ExtResource("8_5qleb")
+volume_db = -10.0

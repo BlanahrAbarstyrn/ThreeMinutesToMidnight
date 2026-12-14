@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dh1l1e83o8rjh"]
+
+[ext_resource type="Texture2D" uid="uid://bf87i27n83p6y" path="res://Assets/ship (1).png" id="1_8m0ff"]
+[ext_resource type="Script" uid="uid://bmf4iaid8j0fh" path="res://Scenes/FinalScore/rescue_boat_animation.gd" id="1_rkky3"]
+
+[node name="RescueBoatAnimation" type="PathFollow2D" unique_id=1343388172]
+modulate = Color(0.3832183, 0.38321835, 0.38321826, 1)
+loop = false
+script = ExtResource("1_rkky3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=840354345]
+rotation = -1.5707964
+texture = ExtResource("1_8m0ff")

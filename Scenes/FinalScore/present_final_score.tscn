@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bnu2umkrby1o"]
+
+[ext_resource type="PackedScene" uid="uid://cvohur0bfdyqc" path="res://Scenes/GameHud/game_hud.tscn" id="1_yqtnj"]
+[ext_resource type="PackedScene" uid="uid://2goe17dkds5k" path="res://Scenes/Components/RiverCurrent/river_current.tscn" id="2_51nyr"]
+[ext_resource type="PackedScene" uid="uid://do13qx13epwh0" path="res://Scenes/EnemySpawnWaveManager/enemy_spawn_wave_manager.tscn" id="3_swyyp"]
+[ext_resource type="PackedScene" uid="uid://iistfmdbxot5" path="res://Scenes/FinalScore/launch_site.tscn" id="4_ayp2q"]
+[ext_resource type="PackedScene" uid="uid://dh1l1e83o8rjh" path="res://Scenes/FinalScore/rescue_boat_animation.tscn" id="5_3tede"]
+
+[sub_resource type="Curve2D" id="Curve2D_ayp2q"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -80, 200, -72.83233, -97.10977, 72.83233, 97.10977, 136, 224, -55.050167, -72.61937, 55.050167, 72.61937, 112, 576, -53.452965, 92.95705, 53.452965, -92.95705, 392, 592, -4.8980865, 91.040405, 4.8980865, -91.040405, 304, 232, -87.73953, -87.31361, 87.73953, 87.31361, 552, 184, -167.416, -48.700592, 167.416, 48.700592, 648, 656, 0, 0, 0, 0, 936, 688)
+}
+point_count = 8
+
+[node name="PresentFinalScore" type="Node2D" unique_id=436930327]
+
+[node name="GameHud" parent="." unique_id=1758575208 instance=ExtResource("1_yqtnj")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="RiverCurrent" parent="." unique_id=57084110 instance=ExtResource("2_51nyr")]
+position = Vector2(-360, 184)
+rotation = -0.7853982
+
+[node name="RiverCurrent2" parent="." unique_id=597840218 instance=ExtResource("2_51nyr")]
+position = Vector2(-352, 880)
+rotation = -1.5707964
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="RiverCurrent3" parent="." unique_id=972967268 instance=ExtResource("2_51nyr")]
+position = Vector2(847.0001, -712.00006)
+rotation = 0.7853982
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="EnemySpawnWaveManager" parent="." unique_id=1972743130 instance=ExtResource("3_swyyp")]
+
+[node name="LaunchSite" parent="." unique_id=1734623198 instance=ExtResource("4_ayp2q")]
+
+[node name="Path2D" type="Path2D" parent="." unique_id=987417698]
+curve = SubResource("Curve2D_ayp2q")
+
+[node name="RescueBoatAnimation" parent="Path2D" unique_id=1343388172 instance=ExtResource("5_3tede")]
+position = Vector2(-80, 200)
+rotation = -0.47213793
+speed = 100.0

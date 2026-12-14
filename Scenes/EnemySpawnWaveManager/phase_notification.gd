@@ -8,6 +8,8 @@ extends Control
 @onready var boss_phase_label: Label = $BossPhaseLabel
 @onready var notification_sound: AudioStreamPlayer = $NotificationSound
 @onready var end_phase_three_label: Label = $EndPhaseThreeLabel
+@onready var final_score_label: Label = $VBFinalScore/FinalScoreLabel
+@onready var with_bonus_label: Label = $VBFinalScore/WithBonusLabel
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -20,4 +22,6 @@ func reset() -> void:
 	phase_three_label.hide()
 	end_phase_three_label.hide()
 	boss_phase_label.hide()
+	final_score_label.hide()
+	with_bonus_label.hide()
 	notification_sound.stop()

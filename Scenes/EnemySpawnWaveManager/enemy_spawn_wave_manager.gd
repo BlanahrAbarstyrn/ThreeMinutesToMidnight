@@ -51,9 +51,6 @@ func _ready() -> void:
 
 func phase_tracker() -> void:
 	_current_phase += 1
-	if _current_phase == 6:
-		pass
-		#game_hud.add_boss_bonus()
 	GameData.phase = _current_phase
 
 func start_next_phase() -> void:
@@ -101,11 +98,21 @@ func start_next_wave() -> void:
 			_enemies_spawned = 0
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		6:
-			print("Phase _: ", _current_phase)
+			print("Phase 6: ", _current_phase)
+			SceneTransition.stop_river_battle_music()
+			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			GameData.phase_timer_wait_time = 22.0
 			# need to do enemy and reusable cleanup here to disable anything still on screen
+			SceneTransition.load_final_score_screen()
+		7:
+			print("Phase 7: ", _current_phase)
+			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			SceneTransition.play_auld_lang_syne()
+		8:
+			print("Phase _: ", _current_phase)
+			SceneTransition.stop_auld_lang_syne()
+			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
 			SceneTransition.load_display_screen()
-		_:
-			return
 
 func display_notification(phase: int) -> void:
 	notification_timer.start()
@@ -126,6 +133,14 @@ func display_notification(phase: int) -> void:
 		5:
 			phase_notification.color_rect.show()
 			phase_notification.boss_phase_label.show()
+		6:
+			return
+		7:
+			SignalHub.emit_boss_defeated()
+			phase_notification.color_rect.show()
+			phase_notification.final_score_label.show()
+			if GameData.boss_count >= 14:
+				phase_notification.with_bonus_label.show()
 		_:
 			return
 
@@ -153,7 +168,6 @@ func _on_phase_timer_timeout() -> void:
 func _on_phase_cool_down_timer_timeout() -> void:
 	_awaiting_next_phase = false
 	spawn_node.process_mode = Node.PROCESS_MODE_INHERIT
-	SignalHub.emit_boss_defeated()
 	start_next_phase()
 
 

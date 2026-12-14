@@ -12,6 +12,20 @@ shadow_size = 15
 shadow_color = Color(0.5661116, 0.5904773, 0.50529927, 1)
 shadow_offset = Vector2(5, 5)
 
+[sub_resource type="LabelSettings" id="LabelSettings_fq5s8"]
+font_size = 72
+font_color = Color(0.8, 0.8, 0.8, 1)
+outline_size = 18
+outline_color = Color(0, 0.09803922, 0.27450982, 1)
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="LabelSettings" id="LabelSettings_d4k48"]
+font_size = 48
+font_color = Color(0.7987912, 0.7987912, 0.79879117, 1)
+outline_size = 15
+outline_color = Color(0, 0.09803922, 0.27450982, 1)
+shadow_offset = Vector2(3, 3)
+
 [node name="PhaseNotification" type="Control" unique_id=1742946211]
 layout_mode = 3
 anchors_preset = 15
@@ -88,6 +102,27 @@ label_settings = ExtResource("2_l8we5")
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="EndPhaseThreeLabel" type="Label" parent="." unique_id=393722727]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -504.5
+offset_top = -175.5
+offset_right = 504.5
+offset_bottom = 175.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "I see the launch site!
+
+oh no . . ."
+label_settings = SubResource("LabelSettings_vheec")
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="BossPhaseLabel" type="Label" parent="." unique_id=1796534906]
 visible = false
 layout_mode = 1
@@ -107,24 +142,29 @@ label_settings = ExtResource("2_l8we5")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="EndPhaseThreeLabel" type="Label" parent="." unique_id=393722727]
-visible = false
+[node name="VBFinalScore" type="VBoxContainer" parent="." unique_id=1950222951]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -504.5
-offset_top = -135.0
-offset_right = 504.5
-offset_bottom = 135.0
-grow_horizontal = 2
-grow_vertical = 2
-text = "I see the launch site!
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -224.0
+offset_right = 792.0
+grow_vertical = 0
+alignment = 1
 
-oh no . . ."
-label_settings = SubResource("LabelSettings_vheec")
+[node name="FinalScoreLabel" type="Label" parent="VBFinalScore" unique_id=771442742]
+visible = false
+layout_mode = 2
+text = "FINAL SCORE"
+label_settings = SubResource("LabelSettings_fq5s8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WithBonusLabel" type="Label" parent="VBFinalScore" unique_id=1693986239]
+visible = false
+layout_mode = 2
+text = "You earned a boss bonus!"
+label_settings = SubResource("LabelSettings_d4k48")
 horizontal_alignment = 1
 vertical_alignment = 1
 
