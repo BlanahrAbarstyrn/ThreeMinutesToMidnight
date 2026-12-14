@@ -109,7 +109,7 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 [sub_resource type="Resource" id="Resource_dkuyu"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("7_onb84")
-enemy_count = 3
+enemy_count = 1
 spawn_interval = 2.0
 wave_interval = 2.5
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"

@@ -167,6 +167,9 @@ func add_boss_bonus() -> void:
 		GameData.yellow_progress_bar = yellow_fireworks_progress_bar.value
 		powder_fireworks_progress_bar.value = set_progress_bar_value(powder_fireworks_progress_bar, 75, 1)
 		GameData.powder_progress_bar = powder_fireworks_progress_bar.value
+		calc_raw_score_value()
+		calc_balance_score_value()
+	print("balance score after addding boss bonus", GameData.balance_score)
 
 
 func on_boss_boat_gun_died() -> void:

@@ -7,8 +7,8 @@ var its_available: bool:
 func _enter_tree() -> void:
 	set_disabled()
 
-func _ready() -> void:
-	add_to_group("phase_cleanup")
+#func _ready() -> void:
+	#add_to_group("phase_cleanup")
 
 func set_enabled() -> void:
 	#print("set_enabled")

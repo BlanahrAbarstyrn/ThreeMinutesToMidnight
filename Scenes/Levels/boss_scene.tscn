@@ -33,10 +33,6 @@ point_count = 2
 [node name="BossScene" type="Node2D" unique_id=86466086]
 script = ExtResource("1_8j2mu")
 
-[node name="BossPhaseTimer" type="Timer" parent="." unique_id=725012440]
-wait_time = 90.0
-one_shot = true
-
 [node name="GameHud" parent="." unique_id=1758575208 instance=ExtResource("3_o0pgo")]
 
 [node name="RiverCurrent" parent="." unique_id=57084110 instance=ExtResource("3_ejrd7")]

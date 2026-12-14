@@ -49,6 +49,10 @@ func _ready() -> void:
 	if !enabled: return
 	start_next_phase()
 
+func _process(_delta: float) -> void:
+	if GameData.boss_count >= 14:
+		SignalHub.emit_boss_broken()
+
 func phase_tracker() -> void:
 	_current_phase += 1
 	GameData.phase = _current_phase

@@ -37,22 +37,27 @@ func show_setup() -> void:
 
 
 func set_variables_based_on_balance_score() -> void:
+	print("score coming into variable setup", GameData.balance_score)
 	if GameData.balance_score >= 75.0:
 		show_time = 32.0
 		enabled = true
 		crowd_index = 0
+		return
 	elif GameData.balance_score >= 50.0:
 		show_time = 16.0
 		enabled = true
 		crowd_index = 1
+		return
 	elif GameData.balance_score >= 25.0:
 		show_time = 8.0
 		enabled = true
 		crowd_index = 2
+		return
 	if GameData.balance_score > 0:
 		show_time = 4.0
 		enabled = true
 		crowd_index = 3
+		return
 	else:
 		show_time = 0.05
 		enabled = false

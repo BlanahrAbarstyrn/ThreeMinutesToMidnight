@@ -19,8 +19,10 @@ texture = ExtResource("2_gyhid")
 flip_h = true
 
 [node name="VisibleOnScreenNotifier2D" parent="." index="1" unique_id=1629196140]
-visible = false
 rect = Rect2(-25, -51, 50, 102)
+
+[node name="LifeTimer" parent="." index="2" unique_id=1213640748]
+wait_time = 120.0
 
 [node name="HitBox" parent="." index="3" unique_id=1350447267]
 position = Vector2(3, 0)
@@ -32,7 +34,7 @@ invincible_duration = 1.0
 
 [node name="ObjectMovementHoming" type="Node" parent="." index="4" unique_id=1849801286]
 script = ExtResource("3_gyhid")
-speed = 200.0
+speed = 100.0
 rotation_speed_degrees = 30.0
 metadata/_custom_type_script = "uid://bfl8l6bauyqwe"
 

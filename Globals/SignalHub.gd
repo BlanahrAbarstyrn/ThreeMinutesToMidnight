@@ -20,3 +20,7 @@ func emit_boss_boat_gun_died() -> void:
 signal boss_defeated()
 func emit_boss_defeated() -> void:
 	boss_defeated.emit()
+
+signal on_boss_broken()
+func emit_boss_broken() -> void:
+	on_boss_broken.emit()
