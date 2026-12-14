@@ -19,6 +19,7 @@ var _can_collide: bool = true
 
 func _ready() -> void:
 	_set_collision(true)
+	add_to_group("phase_cleanup")
 
 func _physics_process(delta: float) -> void:
 	progress += _speed * delta

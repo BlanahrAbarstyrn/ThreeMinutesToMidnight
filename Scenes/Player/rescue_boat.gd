@@ -3,6 +3,9 @@ extends Node2D
 
 @onready var rescue_boat_movement: Node = $RescueBoatMovement
 
+func _ready() -> void:
+	add_to_group("phase_cleanup")
+
 func boss_scene_margin_change() -> void:
 	rescue_boat_movement.top_margin = 285.0
 

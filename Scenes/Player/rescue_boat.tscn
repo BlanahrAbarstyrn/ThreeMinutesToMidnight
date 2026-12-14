@@ -61,4 +61,7 @@ collision_mask = 70
 collision_shape = SubResource("CapsuleShape2D_rroyj")
 damage_dealt = 0
 
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1519034259]
+rect = Rect2(-36, -60, 71, 121)
+
 [connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]

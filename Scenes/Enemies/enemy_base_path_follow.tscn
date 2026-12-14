@@ -37,5 +37,8 @@ rotation = -1.5707964
 rotation = -1.5707964
 scale = Vector2(0.8, 0.8)
 
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=338780595]
+rect = Rect2(-68, -54, 136, 102)
+
 [connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]
 [connection signal="died" from="HealthBar" to="." method="_on_health_bar_died"]

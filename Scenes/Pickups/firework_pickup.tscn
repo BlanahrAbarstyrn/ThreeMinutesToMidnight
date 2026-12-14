@@ -27,5 +27,8 @@ collision_layer = 128
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DetectPickedUp" unique_id=1229256726]
 shape = SubResource("CapsuleShape2D_n8bcc")
 
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=612675562]
+rect = Rect2(-18, -32, 36, 64)
+
 [connection signal="timeout" from="LifeTimer" to="." method="_on_life_timer_timeout"]
 [connection signal="area_entered" from="DetectPickedUp" to="." method="_on_detect_picked_up_area_entered"]

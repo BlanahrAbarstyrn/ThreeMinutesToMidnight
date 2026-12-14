@@ -85,8 +85,8 @@ func start_next_wave() -> void:
 			enemy_ship_timer.start(_current_wave.spawn_interval)
 		4:
 			print("Phase 4: ", _current_phase)
-			# need to do enemy and reusable cleanup here to disable anything still on screen
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			clean_up_phase()
 			GameData.phase_timer_wait_time = 100.0
 			SceneTransition.load_boss_screen()
 		5:
@@ -101,8 +101,8 @@ func start_next_wave() -> void:
 			print("Phase 6: ", _current_phase)
 			SceneTransition.stop_river_battle_music()
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
+			clean_up_phase()
 			GameData.phase_timer_wait_time = 22.0
-			# need to do enemy and reusable cleanup here to disable anything still on screen
 			SceneTransition.load_final_score_screen()
 		7:
 			print("Phase 7: ", _current_phase)
@@ -143,6 +143,15 @@ func display_notification(phase: int) -> void:
 				phase_notification.with_bonus_label.show()
 		_:
 			return
+
+
+func clean_up_phase() -> void:
+	for node in get_tree().get_nodes_in_group("phase_cleanup"):
+		var notifier = node.get_node_or_null("VisibleOnScreenNotifier2D")
+		if notifier and notifier.is_on_screen():
+			var tween = node.create_tween()
+			tween.tween_property(node, "modulate:a", 0.0, 0.4)
+			tween.finished.connect(node.queue_free)
 
 
 func _on_wave_timer_timeout() -> void:
