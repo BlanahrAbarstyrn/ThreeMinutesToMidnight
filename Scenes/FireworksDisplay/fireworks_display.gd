@@ -4,7 +4,7 @@ extends Node2D
 @export var fireworks_particles: Array[CPUParticles2D] = []
 @export var chance_spawn: Array[int] = [60, 50, 40, 30]
 @export var wait_time: float = 1.0
-@export var show_time: float = 34.0
+@export var show_time: float = 32.0
 @export var enabled: bool = true
 
 @onready var show_timer: Timer = $ShowTimer
@@ -13,12 +13,56 @@ extends Node2D
 @onready var crowd_response_sound: AudioStreamPlayer = $CrowdResponseSound
 @onready var thanks_label: Label = $CanvasLayer/MarginContainer/ThanksLabel
 
+var crowd_sounds: Array[AudioStream] = [
+	preload("uid://bohthnka1pemb"), # best, index 0
+	preload("uid://byucqigaai3jn"), # mid, index 1
+	preload("uid://beljxdqayjuk4"), # low, index 2
+	preload("uid://cp7wa746gy1fy"), # poor, index 3
+	preload("uid://0434uxf7kjqx") # crickets, index 4
+]
+
+var crowd_index: int = 0
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if !enabled: return
+	set_variables_based_on_balance_score()
+	show_setup()
+
+
+func show_setup() -> void:
 	launch_timer.start(randf_range(0.5,1.0))
 	show_timer.start(show_time)
 	fireworks_sound.play()
+
+
+func set_variables_based_on_balance_score() -> void:
+	if GameData.balance_score >= 75.0:
+		show_time = 32.0
+		enabled = true
+		crowd_index = 0
+	elif GameData.balance_score >= 50.0:
+		show_time = 16.0
+		enabled = true
+		crowd_index = 1
+	elif GameData.balance_score >= 25.0:
+		show_time = 8.0
+		enabled = true
+		crowd_index = 2
+	if GameData.balance_score > 0:
+		show_time = 4.0
+		enabled = true
+		crowd_index = 3
+	else:
+		show_time = 0.05
+		enabled = false
+		crowd_index = 4
+
+
+func play_crowd_response(index: int) -> void:
+	if index >= 0 and index < crowd_sounds.size():
+		crowd_response_sound.stream = crowd_sounds[index]
+		crowd_response_sound.play()
 
 
 func _on_show_timer_timeout() -> void:
@@ -26,7 +70,7 @@ func _on_show_timer_timeout() -> void:
 	fireworks_sound.stop()
 	launch_timer.stop()
 	thanks_label.show()
-	crowd_response_sound.play()
+	play_crowd_response(crowd_index)
 
 
 func _on_launch_timer_timeout() -> void:

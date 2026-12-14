@@ -4,7 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://b0x37300wecqa" path="res://Assets/Particles/star_05.png" id="1_7ukit"]
 [ext_resource type="AudioStream" uid="uid://dcbodlhjsvyax" path="res://Assets/Audio/SoundEfffects/fireworks.mp3" id="2_0sovn"]
 [ext_resource type="FontFile" uid="uid://duu5pp68lfy8s" path="res://Assets/Fonts/Magiera Script.ttf" id="2_q7lmv"]
-[ext_resource type="AudioStream" uid="uid://ngkkm8sefaka" path="res://Assets/Audio/SoundEfffects/storegraphic-crowd-cheers-sound-493596.mp3" id="4_es8ie"]
 [ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="5_xl0hd"]
 [ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="6_3xhn8"]
 [ext_resource type="Texture2D" uid="uid://dgllcy4xxm804" path="res://Assets/Particles/flame_04.png" id="7_tq48m"]
@@ -95,8 +94,6 @@ stream = ExtResource("2_0sovn")
 volume_db = -20.0
 
 [node name="CrowdResponseSound" type="AudioStreamPlayer" parent="." unique_id=1415773961]
-stream = ExtResource("4_es8ie")
-volume_db = -20.0
 
 [node name="RedFirework" type="CPUParticles2D" parent="." unique_id=1097902618]
 emitting = false
