@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://0kngpdjvgwuk" path="res://Scenes/Components/Explosions/cannon_ball_explosion.tscn" id="2_w4w3k"]
 [ext_resource type="Script" uid="uid://bfl8l6bauyqwe" path="res://Scenes/Components/ObjectMovement/object_movement_homing.gd" id="3_gyhid"]
 [ext_resource type="AudioStream" uid="uid://cb7xvp5eij7hi" path="res://Assets/Audio/SoundEfffects/seagull-sound-effect.mp3" id="5_2eye8"]
+[ext_resource type="Script" uid="uid://biqt2ctj751en" path="res://Scenes/Components/Projectiles/seagull_cry.gd" id="6_dxad5"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ps3io"]
 radius = 12.0
@@ -42,3 +43,4 @@ metadata/_custom_type_script = "uid://bfl8l6bauyqwe"
 stream = ExtResource("5_2eye8")
 volume_db = 15.0
 autoplay = true
+script = ExtResource("6_dxad5")
