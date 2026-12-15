@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bh7dmguveqymn" path="res://Scenes/EnemySpawnWaveManager/phase_notification.gd" id="1_l8we5"]
 [ext_resource type="LabelSettings" uid="uid://bgubcd0nierc5" path="res://Resources/Labels/96_title_label.tres" id="2_l8we5"]
-[ext_resource type="AudioStream" uid="uid://bv1db58n1firn" path="res://Assets/Audio/SoundEfffects/cargo-ship-horn.mp3" id="3_vheec"]
+[ext_resource type="AudioStream" uid="uid://cv4br4atv2hqf" path="res://Assets/Audio/SoundEfffects/cargo-ship-horn.ogg" id="3_vheec"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vheec"]
 font_size = 84

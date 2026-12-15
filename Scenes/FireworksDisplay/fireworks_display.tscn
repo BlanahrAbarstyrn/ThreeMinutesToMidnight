@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cjefsk44t7urq" path="res://Scenes/FireworksDisplay/fireworks_display.gd" id="1_3xhn8"]
 [ext_resource type="Texture2D" uid="uid://b0x37300wecqa" path="res://Assets/Particles/star_05.png" id="1_7ukit"]
-[ext_resource type="AudioStream" uid="uid://dcbodlhjsvyax" path="res://Assets/Audio/SoundEfffects/fireworks.mp3" id="2_0sovn"]
+[ext_resource type="AudioStream" uid="uid://60ceqab5b7ns" path="res://Assets/Audio/SoundEfffects/fireworks.ogg" id="2_es8ie"]
 [ext_resource type="FontFile" uid="uid://duu5pp68lfy8s" path="res://Assets/Fonts/Magiera Script.ttf" id="2_q7lmv"]
 [ext_resource type="PackedScene" uid="uid://cix52tewgjv00" path="res://Scenes/UI/main_menu_button.tscn" id="3_es8ie"]
 [ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="5_xl0hd"]
@@ -53,10 +53,12 @@ one_shot = true
 one_shot = true
 
 [node name="FireworksSound" type="AudioStreamPlayer" parent="." unique_id=1924646140]
-stream = ExtResource("2_0sovn")
+stream = ExtResource("2_es8ie")
 volume_db = -20.0
+bus = &"BGM"
 
 [node name="CrowdResponseSound" type="AudioStreamPlayer" parent="." unique_id=1415773961]
+bus = &"BGM"
 
 [node name="RedFirework" type="CPUParticles2D" parent="." unique_id=1097902618]
 emitting = false
@@ -223,7 +225,6 @@ vertical_alignment = 1
 [node name="MainMenuButton" parent="CanvasLayer/MarginContainer" unique_id=525668219 instance=ExtResource("3_es8ie")]
 visible = false
 layout_mode = 2
-theme_override_colors/font_color = Color(1, 0.84705883, 0.40392157, 1)
 
 [connection signal="timeout" from="ShowTimer" to="." method="_on_show_timer_timeout"]
 [connection signal="timeout" from="LaunchTimer" to="." method="_on_launch_timer_timeout"]

@@ -14,6 +14,6 @@ emitting = false
 one_shot = true
 
 [node name="ExplosionSound" type="AudioStreamPlayer" parent="." unique_id=640794043]
-volume_db = -15.0
+bus = &"SFX"
 
 [connection signal="finished" from="ExplosionSound" to="." method="_on_explosion_sound_finished"]

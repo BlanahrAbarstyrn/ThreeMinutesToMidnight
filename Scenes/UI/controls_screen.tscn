@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://jmysni324t4t"]
+
+[ext_resource type="FontFile" uid="uid://boas52s4o4eqo" path="res://Assets/Fonts/FuturaHand.ttf" id="1_23wjk"]
+[ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="1_w6ran"]
+[ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="2_k1ijd"]
+[ext_resource type="PackedScene" uid="uid://cix52tewgjv00" path="res://Scenes/UI/main_menu_button.tscn" id="2_snb4d"]
+[ext_resource type="PackedScene" uid="uid://x4ifxs3lxit4" path="res://Scenes/UI/settings_button.tscn" id="4_k1ijd"]
+[ext_resource type="PackedScene" uid="uid://bkndtbkm270bn" path="res://Scenes/UI/how_to_play_screen_button.tscn" id="5_w6ran"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rxvrl"]
+font_size = 96
+font_color = Color(1, 0.84705883, 0.40392157, 1)
+outline_size = 25
+outline_color = Color(0, 0.09803922, 0.27450982, 1)
+shadow_size = 15
+shadow_color = Color(0.5661116, 0.5904773, 0.50529927, 1)
+shadow_offset = Vector2(5, 5)
+
+[node name="ControlsScreen" type="Control" unique_id=820950282]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ForegroundStars" type="CPUParticles2D" parent="." unique_id=591342725]
+position = Vector2(591, 352)
+texture = ExtResource("1_w6ran")
+emission_shape = 3
+emission_rect_extents = Vector2(720, 540)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 8.0
+initial_velocity_max = 12.0
+scale_amount_min = 0.8
+scale_amount_max = 1.2
+color_initial_ramp = ExtResource("2_k1ijd")
+
+[node name="BackgroundStars" type="CPUParticles2D" parent="." unique_id=1031232815]
+position = Vector2(601, 368)
+amount = 150
+texture = ExtResource("1_w6ran")
+lifetime = 40.0
+preprocess = 40.0
+emission_shape = 3
+emission_rect_extents = Vector2(700, 450)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.5
+initial_velocity_max = 5.0
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+color_ramp = ExtResource("2_k1ijd")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=30068973]
+layer = -10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1633354629]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.011764706, 0, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1180068140]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 310
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 310
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=822083178]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Label" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1657288053]
+layout_mode = 2
+text = "Controls"
+label_settings = SubResource("LabelSettings_rxvrl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextEdit" type="TextEdit" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1792690548]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_placeholder_color = Color(1, 0.84705883, 0.40392157, 1)
+theme_override_fonts/font = ExtResource("1_23wjk")
+theme_override_font_sizes/font_size = 32
+placeholder_text = "Up, Left, Down, Right:
+    WASD
+    D-pad
+    Left Stick
+
+Shoot:
+    Spacebar
+    Right Trigger
+    Sony Cross, Xbox A, Nintendo B "
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+wrap_mode = 1
+tab_input_mode = false
+
+[node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer" unique_id=1920103394]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_bottom = 50
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer2" unique_id=1908392253]
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="SettingsButton" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=1280780642 instance=ExtResource("4_k1ijd")]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="MainMenuButton" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=525668219 instance=ExtResource("2_snb4d")]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="HowToPlayScreenButton" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=2056525373 instance=ExtResource("5_w6ran")]
+layout_mode = 2
+size_flags_horizontal = 6

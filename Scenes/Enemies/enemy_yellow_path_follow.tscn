@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://w1itwom1tpej" path="res://Assets/Enemies/ship_yellow.png" id="2_h6rhg"]
 [ext_resource type="PackedScene" uid="uid://dlnfl36owek" path="res://Scenes/Pickups/yellow_firework_pickup.tscn" id="2_v4lih"]
 [ext_resource type="PackedScene" uid="uid://xkp7ijxk0wmn" path="res://Scenes/Components/Projectiles/yellow_bomb_projectile.tscn" id="4_23uoo"]
-[ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="4_v4lih"]
+[ext_resource type="AudioStream" uid="uid://xy01p3ihd2fc" path="res://Assets/Audio/SoundEfffects/cannon-shot.ogg" id="4_v4lih"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hpm7x"]
 radius = 45.0

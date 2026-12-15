@@ -1,10 +1,21 @@
 [gd_scene format=3 uid="uid://o4f0m5xhvdc1"]
 
-[ext_resource type="LabelSettings" uid="uid://bgubcd0nierc5" path="res://Resources/Labels/96_title_label.tres" id="1_tg6gk"]
 [ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="1_xw5ij"]
 [ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="2_063bj"]
-[ext_resource type="FontFile" uid="uid://boas52s4o4eqo" path="res://Assets/Fonts/FuturaHand.ttf" id="4_e2iei"]
-[ext_resource type="Script" uid="uid://cgbx3w8fb2u4c" path="res://Scenes/TitleScreen/play_button.gd" id="5_xw5ij"]
+[ext_resource type="PackedScene" uid="uid://damrvp2iusger" path="res://Scenes/UI/play_button.tscn" id="3_063bj"]
+[ext_resource type="PackedScene" uid="uid://dbcclp8jwtoif" path="res://Scenes/UI/controls_screen_button.tscn" id="5_063bj"]
+[ext_resource type="PackedScene" uid="uid://x4ifxs3lxit4" path="res://Scenes/UI/settings_button.tscn" id="5_w03pj"]
+[ext_resource type="PackedScene" uid="uid://bkndtbkm270bn" path="res://Scenes/UI/how_to_play_screen_button.tscn" id="6_063bj"]
+[ext_resource type="Texture2D" uid="uid://hsufll6kjrtj" path="res://Assets/UI/faded_clock_face.png" id="7_w03pj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_e2iei"]
+font_size = 96
+font_color = Color(1, 0.84705883, 0.40392157, 1)
+outline_size = 25
+outline_color = Color(0, 0.09803922, 0.27450982, 1)
+shadow_size = 15
+shadow_color = Color(0.5661116, 0.5904773, 0.50529927, 1)
+shadow_offset = Vector2(5, 5)
 
 [node name="TitleScreen" type="Control" unique_id=139331980]
 layout_mode = 3
@@ -66,16 +77,18 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+theme_override_constants/margin_left = 50
 theme_override_constants/margin_top = 50
-theme_override_constants/margin_bottom = 200
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
 metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="CanvasLayer/MarginContainer" unique_id=188572968]
 layout_mode = 2
 size_flags_vertical = 0
-text = "3 Minutes
-to Midnight"
-label_settings = ExtResource("1_tg6gk")
+text = "3 Minutes to
+Midnight"
+label_settings = SubResource("LabelSettings_e2iei")
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -83,16 +96,29 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_vertical = 8
 mouse_filter = 2
+theme_override_constants/separation = 150
 
-[node name="PlayButton" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=382347819]
+[node name="PlayButton" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1280780642 instance=ExtResource("3_063bj")]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-theme_override_colors/font_color = Color(1, 0.84705883, 0.40392157, 1)
-theme_override_fonts/font = ExtResource("4_e2iei")
-theme_override_font_sizes/font_size = 36
-text = "PLAY"
-icon_alignment = 1
-script = ExtResource("5_xw5ij")
 
-[connection signal="pressed" from="CanvasLayer/MarginContainer/VBoxContainer/PlayButton" to="CanvasLayer/MarginContainer/VBoxContainer/PlayButton" method="_on_pressed"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1224913794]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ControlsScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=525668219 instance=ExtResource("5_063bj")]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="SettingsButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=382675568 instance=ExtResource("5_w03pj")]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="HowToPlayScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=536566276 instance=ExtResource("6_063bj")]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="ClockFace" type="Sprite2D" parent="." unique_id=1872736489]
+modulate = Color(1, 1, 1, 0.101960786)
+position = Vector2(1027, 558)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("7_w03pj")

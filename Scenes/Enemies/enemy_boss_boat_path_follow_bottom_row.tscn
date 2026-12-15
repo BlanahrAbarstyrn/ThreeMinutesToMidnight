@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_pjv47"]
 [ext_resource type="Script" uid="uid://damv0mmpgojw8" path="res://Scenes/Enemies/enemy_boss_boat_path_follow.gd" id="2_8seru"]
 [ext_resource type="PackedScene" uid="uid://cov1eei8wqsey" path="res://Scenes/Components/Projectiles/boss_canon_ball_projectile.tscn" id="2_wk3wc"]
-[ext_resource type="AudioStream" uid="uid://csxnrtl4er2de" path="res://Assets/Audio/SoundEfffects/cannon-shot.mp3" id="3_k2nxu"]
+[ext_resource type="AudioStream" uid="uid://xy01p3ihd2fc" path="res://Assets/Audio/SoundEfffects/cannon-shot.ogg" id="4_ij4nj"]
 [ext_resource type="Texture2D" uid="uid://crrfhbhmtktcm" path="res://Assets/TileSheets/tile_0063_scale3.png" id="5_ij4nj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ievau"]
@@ -20,7 +20,7 @@ spawn_powder_chance = 0.0
 shoot_wait = 20.0
 shoot_variance = 10.0
 projectileScene = ExtResource("2_wk3wc")
-launch_effect = ExtResource("3_k2nxu")
+launch_effect = ExtResource("4_ij4nj")
 
 [node name="HitBox" parent="." index="1" unique_id=1350447267]
 collision_shape = SubResource("RectangleShape2D_ievau")

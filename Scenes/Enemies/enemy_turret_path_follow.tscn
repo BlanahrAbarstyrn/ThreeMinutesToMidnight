@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://q6spldeno1m0"]
 
 [ext_resource type="PackedScene" uid="uid://b86yi8hwrc1k8" path="res://Scenes/Enemies/enemy_base_path_follow.tscn" id="1_1siur"]
-[ext_resource type="AudioStream" uid="uid://cogrd2rkxg0lu" path="res://Assets/Audio/SoundEfffects/685916_whoosh.wav" id="2_7say1"]
 [ext_resource type="PackedScene" uid="uid://diaod0cd0pwjy" path="res://Scenes/Components/Projectiles/turret_bomb_projectile.tscn" id="2_8blon"]
 [ext_resource type="Script" uid="uid://j7ucev3jcuun" path="res://Scenes/Enemies/enemy_turret_path_follow.gd" id="2_aed0l"]
 [ext_resource type="Texture2D" uid="uid://bfg75h74mheqe" path="res://Assets/Enemies/turret_large_cropped.png" id="3_8blon"]
+[ext_resource type="AudioStream" uid="uid://bx5napqxmpgxk" path="res://Assets/Audio/SoundEfffects/685916_whoosh.ogg" id="4_dg2h3"]
 [ext_resource type="Texture2D" uid="uid://fp1v5pqvohdy" path="res://Assets/TileSheets/tile_0044_scale3.png" id="6_dg2h3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aed0l"]
@@ -22,7 +22,7 @@ spawn_powder_chance = 0.0
 shoot_wait = 10.0
 shoot_variance = 3.0
 projectileScene = ExtResource("2_8blon")
-launch_effect = ExtResource("2_7say1")
+launch_effect = ExtResource("4_dg2h3")
 
 [node name="HitBox" parent="." index="1" unique_id=1350447267]
 collision_shape = SubResource("RectangleShape2D_aed0l")

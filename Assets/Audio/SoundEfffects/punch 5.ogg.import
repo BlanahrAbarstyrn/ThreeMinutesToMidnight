@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cs2xs2b3yiplr"
+path="res://.godot/imported/punch 5.ogg-8dc46fbd95c67f48ff0bb617ebda61d5.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Audio/SoundEfffects/punch 5.ogg"
+dest_files=["res://.godot/imported/punch 5.ogg-8dc46fbd95c67f48ff0bb617ebda61d5.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

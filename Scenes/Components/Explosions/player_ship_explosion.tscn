@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://d2ksxu23auntg" path="res://Scenes/Components/Explosions/explosion.tscn" id="1_2j13a"]
 [ext_resource type="Texture2D" uid="uid://cc735w82836jd" path="res://Assets/Particles/smoke_08.png" id="2_lcfpm"]
-[ext_resource type="AudioStream" uid="uid://c3kbqdpy8dqmp" path="res://Assets/Audio/SoundEfffects/wood-smash.mp3" id="3_hlcve"]
+[ext_resource type="AudioStream" uid="uid://hqg5w6ns1g7c" path="res://Assets/Audio/SoundEfffects/wood-smash.ogg" id="3_lcfpm"]
 
 [sub_resource type="Curve" id="Curve_73hck"]
 _data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.12290503, 0.6014235), 0.0, 0.0, 0, 0, Vector2(0.20670392, 0.658363), -2.918667, -2.918667, 0, 0, Vector2(0.30353814, 0.9145907), 0.0, 0.0, 0, 0, Vector2(0.45251393, 0.83629894), 0.0, 0.0, 0, 0, Vector2(0.66294223, 0.9466192), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
@@ -33,5 +33,4 @@ scale_amount_curve = SubResource("Curve_73hck")
 color_initial_ramp = SubResource("Gradient_n8bcc")
 
 [node name="ExplosionSound" parent="." index="1" unique_id=640794043]
-stream = ExtResource("3_hlcve")
-volume_db = 0.0
+stream = ExtResource("3_lcfpm")

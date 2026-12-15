@@ -1,0 +1,191 @@
+[gd_scene format=3 uid="uid://bxtnnrl7h0a6c"]
+
+[ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="1_tgv01"]
+[ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="2_p6qd1"]
+[ext_resource type="FontFile" uid="uid://boas52s4o4eqo" path="res://Assets/Fonts/FuturaHand.ttf" id="3_ete7n"]
+[ext_resource type="PackedScene" uid="uid://cix52tewgjv00" path="res://Scenes/UI/main_menu_button.tscn" id="4_e5stq"]
+[ext_resource type="PackedScene" uid="uid://dbcclp8jwtoif" path="res://Scenes/UI/controls_screen_button.tscn" id="6_e5stq"]
+[ext_resource type="PackedScene" uid="uid://x4ifxs3lxit4" path="res://Scenes/UI/settings_button.tscn" id="6_ete7n"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_tgv01"]
+font_size = 96
+font_color = Color(1, 0.84705883, 0.40392157, 1)
+outline_size = 25
+outline_color = Color(0, 0.09803922, 0.27450982, 1)
+shadow_size = 15
+shadow_color = Color(0.5661116, 0.5904773, 0.50529927, 1)
+shadow_offset = Vector2(5, 5)
+
+[node name="HowToPlayScreen" type="Control" unique_id=820950282]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ForegroundStars" type="CPUParticles2D" parent="." unique_id=591342725]
+position = Vector2(591, 352)
+texture = ExtResource("1_tgv01")
+emission_shape = 3
+emission_rect_extents = Vector2(720, 540)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 8.0
+initial_velocity_max = 12.0
+scale_amount_min = 0.8
+scale_amount_max = 1.2
+color_initial_ramp = ExtResource("2_p6qd1")
+
+[node name="BackgroundStars" type="CPUParticles2D" parent="." unique_id=1031232815]
+position = Vector2(601, 368)
+amount = 150
+texture = ExtResource("1_tgv01")
+lifetime = 40.0
+preprocess = 40.0
+emission_shape = 3
+emission_rect_extents = Vector2(700, 450)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.5
+initial_velocity_max = 5.0
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+color_ramp = ExtResource("2_p6qd1")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=30068973]
+layer = -10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1633354629]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.011764706, 0, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1180068140]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=822083178]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Label" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1657288053]
+layout_mode = 2
+text = "How to Play"
+label_settings = SubResource("LabelSettings_tgv01")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1481320028]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="TextEdit" type="TextEdit" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1792690548]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_placeholder_color = Color(1, 0.84705883, 0.40392157, 1)
+theme_override_fonts/font = ExtResource("3_ete7n")
+theme_override_font_sizes/font_size = 17
+placeholder_text = "FIRST THREE PHASES
+
+* Collect rockets and powder crates as they float downstream.
+
+* Destroyed enemy boats drop matching-color rockets and may also spawn powder crates or homing seagulls.
+
+* Colliding with an enemy boat or being hit by its projectile steals a matching-color rocket.
+
+* A homing seagull hit costs one powder crate.
+
+* Reach the end of the phase with as many rockets and powder as you can."
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+wrap_mode = 1
+tab_input_mode = false
+
+[node name="TextEdit2" type="TextEdit" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1382095698]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_placeholder_color = Color(1, 0.84705883, 0.40392157, 1)
+theme_override_fonts/font = ExtResource("3_ete7n")
+theme_override_font_sizes/font_size = 17
+placeholder_text = "BOSS PHASE
+
+* The boss ship has 14 cannons that fire cannonballs and targeting bombs.
+
+* Submarines circle the harbor firing targeting bombs.
+
+* Bumping a submarine or being hit by any projectile steals a random rocket or powder.
+
+* Destroy all 14 boss cannons before the round ends for a boss bonus."
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+wrap_mode = 1
+tab_input_mode = false
+
+[node name="TextEdit3" type="TextEdit" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=623746672]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_placeholder_color = Color(1, 0.84705883, 0.40392157, 1)
+theme_override_fonts/font = ExtResource("3_ete7n")
+theme_override_font_sizes/font_size = 18
+placeholder_text = "CUT SCENE
+
+Your rescue boat carries whatever loot you salvaged to the fireworks site.
+
+
+
+FIREWORKS SHOW
+
+Show length and crowd reaction depend on your balance score, which reflects how well the rocket progress bars were balanced and is capped by powder collected.
+
+No powder means no show, even if every rocket bar is full."
+editable = false
+context_menu_enabled = false
+emoji_menu_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+middle_mouse_paste_enabled = false
+wrap_mode = 1
+tab_input_mode = false
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1433256084]
+layout_mode = 2
+
+[node name="ControlsScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1056883365 instance=ExtResource("6_e5stq")]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="MainMenuButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=525668219 instance=ExtResource("4_e5stq")]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="SettingsButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1280780642 instance=ExtResource("6_ete7n")]
+layout_mode = 2
+size_flags_horizontal = 6

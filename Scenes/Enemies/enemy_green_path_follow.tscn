@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://b4wshgf2sjfjp" path="res://Scenes/Pickups/green_firework_pickup.tscn" id="2_8yt50"]
 [ext_resource type="Texture2D" uid="uid://isnyx5dj3neu" path="res://Assets/Enemies/ship_green.png" id="2_gvbic"]
 [ext_resource type="PackedScene" uid="uid://cwck4fk8px4yt" path="res://Scenes/Components/Projectiles/bomb_projectile.tscn" id="3_km1ib"]
-[ext_resource type="AudioStream" uid="uid://cogrd2rkxg0lu" path="res://Assets/Audio/SoundEfffects/685916_whoosh.wav" id="4_km1ib"]
+[ext_resource type="AudioStream" uid="uid://bx5napqxmpgxk" path="res://Assets/Audio/SoundEfffects/685916_whoosh.ogg" id="4_8yt50"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pjjqs"]
 radius = 45.0
@@ -16,7 +16,7 @@ spawn_firework_pickup = ExtResource("2_8yt50")
 
 [node name="Shooter" parent="." index="0" unique_id=227008559]
 projectileScene = ExtResource("3_km1ib")
-launch_effect = ExtResource("4_km1ib")
+launch_effect = ExtResource("4_8yt50")
 
 [node name="HitBox" parent="." index="1" unique_id=1350447267]
 collision_shape = SubResource("CapsuleShape2D_pjjqs")

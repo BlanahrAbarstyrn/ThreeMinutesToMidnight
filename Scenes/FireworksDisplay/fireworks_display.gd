@@ -15,11 +15,11 @@ extends Node2D
 @onready var main_menu_button: Button = $CanvasLayer/MarginContainer/MainMenuButton
 
 var crowd_sounds: Array[AudioStream] = [
-	preload("uid://bohthnka1pemb"), # best, index 0
-	preload("uid://byucqigaai3jn"), # mid, index 1
-	preload("uid://beljxdqayjuk4"), # low, index 2
-	preload("uid://cp7wa746gy1fy"), # poor, index 3
-	preload("uid://0434uxf7kjqx") # crickets, index 4
+	preload("uid://drt03ckeq1lyp"), # best, index 0 -
+	preload("uid://bb7x84stru2lf"), # mid, index 1 -
+	preload("uid://cceuifobfhpc3"), # low, index 2 -
+	preload("uid://n4xgqp67n62l"), # poor, index 3 -
+	preload("uid://bpgav8k4dk1k8") # crickets, index 4
 ]
 
 var crowd_index: int = 0
