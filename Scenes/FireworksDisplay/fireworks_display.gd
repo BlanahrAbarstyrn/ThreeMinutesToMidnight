@@ -12,6 +12,7 @@ extends Node2D
 @onready var fireworks_sound: AudioStreamPlayer = $FireworksSound
 @onready var crowd_response_sound: AudioStreamPlayer = $CrowdResponseSound
 @onready var thanks_label: Label = $CanvasLayer/MarginContainer/ThanksLabel
+@onready var main_menu_button: Button = $CanvasLayer/MarginContainer/MainMenuButton
 
 var crowd_sounds: Array[AudioStream] = [
 	preload("uid://bohthnka1pemb"), # best, index 0
@@ -26,8 +27,11 @@ var crowd_index: int = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if !enabled: return
+	thanks_label.hide()
+	main_menu_button.hide()
 	set_variables_based_on_balance_score()
 	show_setup()
+
 
 
 func show_setup() -> void:
@@ -76,6 +80,10 @@ func _on_show_timer_timeout() -> void:
 	launch_timer.stop()
 	thanks_label.show()
 	play_crowd_response(crowd_index)
+	main_menu_button.show()
+	main_menu_button.modulate.a = 0.0
+	var tween = main_menu_button.create_tween()
+	tween.tween_property(main_menu_button, "modulate:a", 1.0, 10.0)
 
 
 func _on_launch_timer_timeout() -> void:

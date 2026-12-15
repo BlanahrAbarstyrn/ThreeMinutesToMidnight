@@ -5,6 +5,7 @@ extends CanvasLayer
 @export var fw_display: PackedScene
 @export var boss: PackedScene
 @export var final_score: PackedScene
+@export var title_screen: PackedScene
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var background_music: AudioStreamPlayer = $BackgroundMusic
@@ -24,6 +25,7 @@ func start_transition(next_scene: PackedScene) -> void:
 
 
 func load_river_screen() -> void:
+	play_river_battle_music()
 	start_transition(river)
 
 
@@ -32,6 +34,7 @@ func load_display_screen() -> void:
 
 
 func load_boss_screen() -> void:
+	play_river_battle_music()
 	start_transition(boss)
 
 
@@ -39,9 +42,17 @@ func load_final_score_screen() -> void:
 	start_transition(final_score)
 
 
+func play_river_battle_music() -> void:
+	if !background_music.playing:
+		background_music.play()
+	if !background_sound.playing:
+		background_sound.play()
+
+
 func stop_river_battle_music() -> void:
 	background_music.stop()
 	background_sound.stop()
+
 
 func play_auld_lang_syne() -> void:
 	auld_lang_syne.play()
@@ -49,3 +60,9 @@ func play_auld_lang_syne() -> void:
 
 func stop_auld_lang_syne() -> void:
 	auld_lang_syne.stop()
+
+
+func load_title_screen() -> void:
+	if !background_sound.playing:
+		background_sound.play()
+	start_transition(title_screen)
