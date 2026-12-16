@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://dbcclp8jwtoif" path="res://Scenes/UI/controls_screen_button.tscn" id="5_063bj"]
 [ext_resource type="PackedScene" uid="uid://x4ifxs3lxit4" path="res://Scenes/UI/settings_button.tscn" id="5_w03pj"]
 [ext_resource type="PackedScene" uid="uid://bkndtbkm270bn" path="res://Scenes/UI/how_to_play_screen_button.tscn" id="6_063bj"]
-[ext_resource type="Texture2D" uid="uid://hsufll6kjrtj" path="res://Assets/UI/faded_clock_face.png" id="7_w03pj"]
+[ext_resource type="Texture2D" uid="uid://bcyc3n35ebj5n" path="res://Assets/UI/faded_clock_face.png" id="7_w03pj"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_e2iei"]
 font_size = 96
@@ -56,6 +56,11 @@ initial_velocity_max = 5.0
 scale_amount_min = 0.3
 scale_amount_max = 0.6
 color_ramp = ExtResource("2_063bj")
+
+[node name="ClockFace" type="Sprite2D" parent="." unique_id=1872736489]
+modulate = Color(1, 1, 1, 0.101960786)
+position = Vector2(1027, 558)
+texture = ExtResource("7_w03pj")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=75476362]
 layer = -10
@@ -116,9 +121,3 @@ size_flags_horizontal = 6
 [node name="HowToPlayScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=536566276 instance=ExtResource("6_063bj")]
 layout_mode = 2
 size_flags_horizontal = 6
-
-[node name="ClockFace" type="Sprite2D" parent="." unique_id=1872736489]
-modulate = Color(1, 1, 1, 0.101960786)
-position = Vector2(1027, 558)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("7_w03pj")

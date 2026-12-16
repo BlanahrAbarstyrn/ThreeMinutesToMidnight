@@ -34,6 +34,7 @@ position = Vector2(42, -32)
 
 [node name="MudSlideExplosionSound" type="AudioStreamPlayer" parent="." unique_id=25630581]
 stream = ExtResource("3_58gi2")
+bus = &"SFX"
 
 [node name="Timer" type="Timer" parent="." unique_id=1982519210]
 wait_time = 10.0

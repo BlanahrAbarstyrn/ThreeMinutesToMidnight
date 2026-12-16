@@ -171,3 +171,4 @@ vertical_alignment = 1
 [node name="NotificationSound" type="AudioStreamPlayer" parent="." unique_id=1166000121]
 stream = ExtResource("3_vheec")
 volume_db = -10.0
+bus = &"SFX"

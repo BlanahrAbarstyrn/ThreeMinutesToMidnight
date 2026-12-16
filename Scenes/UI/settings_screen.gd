@@ -1,14 +1,25 @@
 extends Control
 
+
 @onready var background_h_slider: HSlider = $CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer/BackgroundHSlider
 @onready var effects_h_slider: HSlider = $CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2/EffectsHSlider
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	slider_setup(background_h_slider, "BGM")
+	slider_setup(effects_h_slider, "SFX")
+	
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	pass
+func slider_setup(slider: HSlider, bus_name: String) -> void:
+	var bus_index = AudioServer.get_bus_index(bus_name)
+	
+	slider.set_value_no_signal(
+		db_to_linear(AudioServer.get_bus_volume_db(bus_index))
+	)
+	
+	slider.value_changed.connect(
+		func(value: float) -> void:
+			AudioServer.set_bus_volume_db(bus_index, linear_to_db(value))
+	)
