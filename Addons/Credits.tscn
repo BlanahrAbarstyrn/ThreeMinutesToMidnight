@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://cm56vj6x8j5f3"]
 
 [ext_resource type="Script" uid="uid://ckvsxjqmja4l4" path="res://Addons/credits.gd" id="1_abc12"]
+[ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="2_y8fff"]
+[ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="3_tag7d"]
+[ext_resource type="Texture2D" uid="uid://bo5ddic6hmnh3" path="res://Assets/UI/Cosmic_08_scaled.png" id="4_2o1vb"]
 
 [node name="Credits" type="Control" unique_id=1934115758]
 layout_mode = 3
@@ -43,3 +46,42 @@ grow_horizontal = 0
 grow_vertical = 0
 text = "Press ESC to Skip"
 horizontal_alignment = 2
+
+[node name="ForegroundStars" type="CPUParticles2D" parent="." unique_id=1702501517]
+position = Vector2(591, 352)
+texture = ExtResource("2_y8fff")
+emission_shape = 3
+emission_rect_extents = Vector2(720, 540)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 8.0
+initial_velocity_max = 12.0
+scale_amount_min = 0.8
+scale_amount_max = 1.2
+color_initial_ramp = ExtResource("3_tag7d")
+
+[node name="BackgroundStars" type="CPUParticles2D" parent="." unique_id=1186615558]
+position = Vector2(601, 368)
+amount = 150
+texture = ExtResource("2_y8fff")
+lifetime = 40.0
+preprocess = 40.0
+emission_shape = 3
+emission_rect_extents = Vector2(700, 450)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.5
+initial_velocity_max = 5.0
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+color_ramp = ExtResource("3_tag7d")
+
+[node name="ClockFace" type="Sprite2D" parent="." unique_id=853817017]
+modulate = Color(1, 1, 1, 0.05490196)
+position = Vector2(1100, 379.00003)
+rotation = -0.43633232
+scale = Vector2(1.6, 1.6)
+skew = 0.43633232
+texture = ExtResource("4_2o1vb")
