@@ -54,7 +54,6 @@ one_shot = true
 
 [node name="FireworksSound" type="AudioStreamPlayer" parent="." unique_id=1924646140]
 stream = ExtResource("2_es8ie")
-volume_db = -20.0
 bus = &"BGM"
 
 [node name="CrowdResponseSound" type="AudioStreamPlayer" parent="." unique_id=1415773961]

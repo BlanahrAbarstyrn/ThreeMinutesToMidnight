@@ -120,31 +120,42 @@ func start_next_wave() -> void:
 
 func display_notification(phase: int) -> void:
 	notification_timer.start()
-	phase_notification.notification_sound.play()
 	match phase:
 		1:
+			phase_notification.notification_sound.play()
+			phase_notification.notification_sound.play()
 			phase_notification.color_rect.show()
 			phase_notification.phase_one_label.show()
 		2:
+			phase_notification.notification_sound.play()
+			phase_notification.notification_sound.play()
 			phase_notification.color_rect.show()
 			phase_notification.phase_two_label.show()
 		3:
+			phase_notification.notification_sound.play()
+			phase_notification.notification_sound.play()
 			phase_notification.color_rect.show()
 			phase_notification.phase_three_label.show()
 		4:
 			phase_notification.color_rect.show()
 			phase_notification.end_phase_three_label.show()
 		5:
+			phase_notification.notification_sound.play()
+			phase_notification.notification_sound.play()
 			phase_notification.color_rect.show()
 			phase_notification.boss_phase_label.show()
 		6:
-			return
+			phase_notification.color_rect.show()
+			phase_notification.end_boss_phase_label.show()
 		7:
 			SignalHub.emit_boss_defeated()
 			phase_notification.color_rect.show()
 			phase_notification.final_score_label.show()
 			if GameData.boss_count >= 14:
 				phase_notification.with_bonus_label.show()
+		8:
+			phase_notification.color_rect.show()
+			phase_notification.show_phase_label.show()
 		_:
 			return
 

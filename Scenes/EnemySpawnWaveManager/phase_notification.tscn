@@ -142,6 +142,46 @@ label_settings = ExtResource("2_l8we5")
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="EndBossPhaseLabel" type="Label" parent="." unique_id=1217568840]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -504.5
+offset_top = -175.5
+offset_right = 504.5
+offset_bottom = 175.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "It's midnight!
+
+Sail to the launch site..."
+label_settings = SubResource("LabelSettings_vheec")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ShowPhaseLabel" type="Label" parent="." unique_id=1259900561]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -504.5
+offset_top = -175.5
+offset_right = 504.5
+offset_bottom = 175.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Start the show!"
+label_settings = SubResource("LabelSettings_vheec")
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="VBFinalScore" type="VBoxContainer" parent="." unique_id=1950222951]
 layout_mode = 1
 anchors_preset = 2
@@ -170,5 +210,4 @@ vertical_alignment = 1
 
 [node name="NotificationSound" type="AudioStreamPlayer" parent="." unique_id=1166000121]
 stream = ExtResource("3_vheec")
-volume_db = -10.0
 bus = &"SFX"

@@ -91,3 +91,17 @@ func load_settings_screen() -> void:
 	if !background_sound.playing:
 		background_sound.play()
 	ui_to_ui_transition(settings)
+
+
+func fade_audio_transition() -> void:
+	var bus = AudioServer.get_bus_index("Master")
+	var tween = create_tween()
+	
+	tween.tween_method(
+		func(db: float) -> void: AudioServer.set_bus_volume_db(bus, db),
+		AudioServer.get_bus_volume_db(bus), -80.0, 1.5
+	)
+	tween.tween_method(
+		func(db: float) -> void: AudioServer.set_bus_volume_db(bus, db),
+		-80.0, 0.0, 1.5
+	)

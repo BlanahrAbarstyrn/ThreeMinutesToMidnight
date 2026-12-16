@@ -182,5 +182,4 @@ vertical_alignment = 1
 
 [node name="BoostSound" type="AudioStreamPlayer" parent="." unique_id=2108960189]
 stream = ExtResource("9_s4f2v")
-volume_db = -10.0
 bus = &"SFX"

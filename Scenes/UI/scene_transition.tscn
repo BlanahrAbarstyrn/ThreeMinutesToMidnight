@@ -48,9 +48,12 @@ tracks/1/path = NodePath(".")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(4.5),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 4.5),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
+"args": [],
+"method": &"fade_audio_transition"
+}, {
 "args": [],
 "method": &"change_to_next"
 }]
@@ -131,16 +134,13 @@ libraries/ = SubResource("AnimationLibrary_lxr7h")
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1454915356]
 stream = SubResource("AudioStreamMP3_ecmap")
-volume_db = -5.0
 bus = &"BGM"
 
 [node name="BackgroundSound" type="AudioStreamPlayer" parent="." unique_id=1884367663]
 stream = SubResource("AudioStreamMP3_a8tr3")
-volume_db = 10.0
 autoplay = true
 bus = &"BGM"
 
 [node name="AuldLangSyne" type="AudioStreamPlayer" parent="." unique_id=1533991703]
 stream = SubResource("AudioStreamMP3_hlqkd")
-volume_db = -10.0
 bus = &"BGM"

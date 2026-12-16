@@ -5,9 +5,15 @@ extends Control
 @onready var phase_one_label: Label = $PhaseOneLabel
 @onready var phase_two_label: Label = $PhaseTwoLabel
 @onready var phase_three_label: Label = $PhaseThreeLabel
-@onready var boss_phase_label: Label = $BossPhaseLabel
-@onready var notification_sound: AudioStreamPlayer = $NotificationSound
 @onready var end_phase_three_label: Label = $EndPhaseThreeLabel
+
+@onready var boss_phase_label: Label = $BossPhaseLabel
+@onready var end_boss_phase_label: Label = $EndBossPhaseLabel
+
+@onready var show_phase_label: Label = $ShowPhaseLabel
+
+@onready var notification_sound: AudioStreamPlayer = $NotificationSound
+
 @onready var final_score_label: Label = $VBFinalScore/FinalScoreLabel
 @onready var with_bonus_label: Label = $VBFinalScore/WithBonusLabel
 
