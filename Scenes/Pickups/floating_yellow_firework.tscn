@@ -10,4 +10,7 @@ boost = "yellow"
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_5sl15")
 
+[node name="CollisionShape2D" parent="DetectPickedUp" parent_id_path=PackedInt32Array(1411102097) index="0" unique_id=1229256726]
+visible = true
+
 [editable path="ObjectMovementHoming"]

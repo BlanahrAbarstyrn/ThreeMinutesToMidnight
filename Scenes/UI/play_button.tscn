@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://damrvp2iusger"]
 
 [ext_resource type="FontFile" uid="uid://boas52s4o4eqo" path="res://Assets/Fonts/FuturaHand.ttf" id="1_yahri"]
-[ext_resource type="Script" uid="uid://cgbx3w8fb2u4c" path="res://Scenes/TitleScreen/play_button.gd" id="2_kt1f4"]
+[ext_resource type="Script" uid="uid://cgbx3w8fb2u4c" path="res://Scenes/UI/play_button.gd" id="2_kt1f4"]
 
 [node name="PlayButton" type="Button" unique_id=1280780642]
 anchors_preset = 8

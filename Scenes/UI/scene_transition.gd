@@ -9,6 +9,7 @@ extends CanvasLayer
 @export var controls_screen: PackedScene
 @export var how_to_play_screen: PackedScene
 @export var settings: PackedScene
+@export var credits: PackedScene
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var background_music: AudioStreamPlayer = $BackgroundMusic
@@ -91,6 +92,12 @@ func load_settings_screen() -> void:
 	if !background_sound.playing:
 		background_sound.play()
 	ui_to_ui_transition(settings)
+
+
+func load_credits_screen() -> void:
+	if !background_sound.playing:
+		background_sound.play()
+	ui_to_ui_transition(credits)
 
 
 func fade_audio_transition() -> void:

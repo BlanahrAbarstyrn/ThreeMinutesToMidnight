@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcyc3n35ebj5n"
-path="res://.godot/imported/faded_clock_face.png-03d73e7311733e3f887e261104f1d99a.ctex"
+uid="uid://bo5ddic6hmnh3"
+path="res://.godot/imported/Cosmic_08_scaled.png-5c177cf482b722089e92e6dde2ae13a5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/UI/faded_clock_face.png"
-dest_files=["res://.godot/imported/faded_clock_face.png-03d73e7311733e3f887e261104f1d99a.ctex"]
+source_file="res://Assets/UI/Cosmic_08_scaled.png"
+dest_files=["res://.godot/imported/Cosmic_08_scaled.png-5c177cf482b722089e92e6dde2ae13a5.ctex"]
 
 [params]
 

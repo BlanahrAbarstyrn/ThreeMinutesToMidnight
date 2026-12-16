@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://jmysni324t4t" path="res://Scenes/UI/controls_screen.tscn" id="7_a8tr3"]
 [ext_resource type="PackedScene" uid="uid://bxtnnrl7h0a6c" path="res://Scenes/UI/how_to_play_screen.tscn" id="8_hlqkd"]
 [ext_resource type="PackedScene" uid="uid://rn1gcd0tko5e" path="res://Scenes/UI/settings_screen.tscn" id="9_og8cq"]
+[ext_resource type="PackedScene" uid="uid://cm56vj6x8j5f3" path="res://Addons/Credits.tscn" id="10_a8tr3"]
 
 [sub_resource type="Animation" id="Animation_fdu45"]
 length = 0.001
@@ -118,6 +119,7 @@ title_screen = ExtResource("6_ecmap")
 controls_screen = ExtResource("7_a8tr3")
 how_to_play_screen = ExtResource("8_hlqkd")
 settings = ExtResource("9_og8cq")
+credits = ExtResource("10_a8tr3")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=990368154]
 z_index = 500

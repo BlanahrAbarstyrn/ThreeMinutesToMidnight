@@ -3,10 +3,11 @@
 [ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="1_xw5ij"]
 [ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="2_063bj"]
 [ext_resource type="PackedScene" uid="uid://damrvp2iusger" path="res://Scenes/UI/play_button.tscn" id="3_063bj"]
+[ext_resource type="Texture2D" uid="uid://bo5ddic6hmnh3" path="res://Assets/UI/Cosmic_08_scaled.png" id="3_w03pj"]
 [ext_resource type="PackedScene" uid="uid://dbcclp8jwtoif" path="res://Scenes/UI/controls_screen_button.tscn" id="5_063bj"]
 [ext_resource type="PackedScene" uid="uid://x4ifxs3lxit4" path="res://Scenes/UI/settings_button.tscn" id="5_w03pj"]
 [ext_resource type="PackedScene" uid="uid://bkndtbkm270bn" path="res://Scenes/UI/how_to_play_screen_button.tscn" id="6_063bj"]
-[ext_resource type="Texture2D" uid="uid://bcyc3n35ebj5n" path="res://Assets/UI/faded_clock_face.png" id="7_w03pj"]
+[ext_resource type="PackedScene" uid="uid://b3dl2pt82wvyp" path="res://Scenes/UI/credits_button.tscn" id="8_srlkp"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_e2iei"]
 font_size = 96
@@ -58,9 +59,12 @@ scale_amount_max = 0.6
 color_ramp = ExtResource("2_063bj")
 
 [node name="ClockFace" type="Sprite2D" parent="." unique_id=1872736489]
-modulate = Color(1, 1, 1, 0.101960786)
-position = Vector2(1027, 558)
-texture = ExtResource("7_w03pj")
+modulate = Color(1, 1, 1, 0.05490196)
+position = Vector2(1100, 379.00003)
+rotation = -0.43633232
+scale = Vector2(1.6, 1.6)
+skew = 0.43633232
+texture = ExtResource("3_w03pj")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=75476362]
 layer = -10
@@ -113,11 +117,19 @@ size_flags_vertical = 3
 [node name="ControlsScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=525668219 instance=ExtResource("5_063bj")]
 layout_mode = 2
 size_flags_horizontal = 6
+text = "controls"
 
 [node name="SettingsButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=382675568 instance=ExtResource("5_w03pj")]
 layout_mode = 2
 size_flags_horizontal = 6
+text = "settings"
 
 [node name="HowToPlayScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=536566276 instance=ExtResource("6_063bj")]
 layout_mode = 2
 size_flags_horizontal = 6
+text = "how to play"
+
+[node name="CreditsButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=2023406501 instance=ExtResource("8_srlkp")]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "credits"

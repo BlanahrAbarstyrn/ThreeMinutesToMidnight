@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b3dl2pt82wvyp"]
+
+[ext_resource type="FontFile" uid="uid://boas52s4o4eqo" path="res://Assets/Fonts/FuturaHand.ttf" id="1_fcuif"]
+[ext_resource type="Script" uid="uid://cdw6ma4xjyv4" path="res://Scenes/UI/credits_button.gd" id="2_fcuif"]
+
+[node name="CreditsButton" type="Button" unique_id=1280780642]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -49.5
+offset_top = -26.0
+offset_right = 49.5
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_colors/font_color = Color(1, 0.84705883, 0.40392157, 1)
+theme_override_fonts/font = ExtResource("1_fcuif")
+theme_override_font_sizes/font_size = 36
+text = "Credits"
+icon_alignment = 1
+script = ExtResource("2_fcuif")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

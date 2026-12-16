@@ -105,15 +105,15 @@ theme_override_fonts/font = ExtResource("3_ete7n")
 theme_override_font_sizes/font_size = 17
 placeholder_text = "FIRST THREE PHASES
 
-* Collect rockets and powder crates as they float downstream.
+Gather rockets and powder crates as they float downstream.
 
-* Destroyed enemy boats drop matching-color rockets and may also spawn powder crates or homing seagulls.
+Enemy boats drop rockets on destruction, and might also spawn a powder crate or a homing seagull.
 
-* Colliding with an enemy boat or being hit by its projectile steals a matching-color rocket.
+Colliding with an enemy boat or being hit by its projectile steals a rocket.
 
-* A homing seagull hit costs one powder crate.
+Avoid homing seagulls or they will steal a powder crate.
 
-* Reach the end of the phase with as many rockets and powder as you can."
+Reach the end of the phase with as many rockets and powder crates as you can."
 editable = false
 context_menu_enabled = false
 emoji_menu_enabled = false
@@ -132,13 +132,11 @@ theme_override_fonts/font = ExtResource("3_ete7n")
 theme_override_font_sizes/font_size = 17
 placeholder_text = "BOSS PHASE
 
-* The boss ship has 14 cannons that fire cannonballs and targeting bombs.
+The boss ship and circling submarines are all take and no give unless you beat the boss before time runs out.
 
-* Submarines circle the harbor firing targeting bombs.
+Colliding with a submarine or being hit by any projectile steals a random rocket or powder.
 
-* Bumping a submarine or being hit by any projectile steals a random rocket or powder.
-
-* Destroy all 14 boss cannons before the round ends for a boss bonus."
+Destroy all 14 boss cannons and turrets before the round ends for a boss bonus."
 editable = false
 context_menu_enabled = false
 emoji_menu_enabled = false
@@ -163,9 +161,9 @@ Your rescue boat carries whatever loot you salvaged to the fireworks site.
 
 FIREWORKS SHOW
 
-Show length and crowd reaction depend on your balance score, which reflects how well the rocket progress bars were balanced and is capped by powder collected.
+Show length and crowd reaction depend on your balance score, which reflects how well the rocket progress bars were balanced.
 
-No powder means no show, even if every rocket bar is full."
+However, the score is capped by powder collected. No powder means no show, even if every rocket bar is full."
 editable = false
 context_menu_enabled = false
 emoji_menu_enabled = false
