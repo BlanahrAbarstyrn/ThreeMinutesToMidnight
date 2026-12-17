@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cjefsk44t7urq" path="res://Scenes/FireworksDisplay/fireworks_display.gd" id="1_3xhn8"]
 [ext_resource type="Texture2D" uid="uid://b0x37300wecqa" path="res://Assets/Particles/star_05.png" id="1_7ukit"]
-[ext_resource type="AudioStream" uid="uid://60ceqab5b7ns" path="res://Assets/Audio/SoundEfffects/fireworks.ogg" id="2_es8ie"]
+[ext_resource type="AudioStream" uid="uid://60ceqab5b7ns" path="res://Assets/Audio/SoundEfffects/FireworksShow/fireworks.ogg" id="2_es8ie"]
 [ext_resource type="FontFile" uid="uid://duu5pp68lfy8s" path="res://Assets/Fonts/Magiera Script.ttf" id="2_q7lmv"]
 [ext_resource type="PackedScene" uid="uid://cix52tewgjv00" path="res://Scenes/UI/main_menu_button.tscn" id="3_es8ie"]
 [ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="5_xl0hd"]

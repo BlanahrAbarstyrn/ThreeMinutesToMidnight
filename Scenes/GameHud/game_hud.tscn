@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://c1w52r8yfeb78" path="res://Scenes/Components/FireworksProgressBar/green_fireworks_progress_bar.tscn" id="5_chrbn"]
 [ext_resource type="PackedScene" uid="uid://cdbnnqiswow23" path="res://Scenes/Components/FireworksProgressBar/powder_fireworks_progress_bar.tscn" id="5_hnx28"]
 [ext_resource type="PackedScene" uid="uid://de5c54ap0myfw" path="res://Scenes/Components/FireworksProgressBar/yellow_fireworks_progress_bar.tscn" id="6_yg7ov"]
-[ext_resource type="AudioStream" uid="uid://msv8eqxmlvd7" path="res://Assets/Audio/SoundEfffects/pickup_sound_effect.ogg" id="9_s4f2v"]
+[ext_resource type="AudioStream" uid="uid://ejtbo5752qk8" path="res://Assets/Audio/SoundEfffects/pickup_sound_effect.mp3" id="9_s4f2v"]
 
 [node name="GameHud" type="Control" unique_id=1758575208]
 process_mode = 3

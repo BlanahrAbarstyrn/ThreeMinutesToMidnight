@@ -15,7 +15,7 @@ var phase: int = 0
 var boss_count: int = 0
 
 # setings for timers
-var phase_timer_wait_time: float = 20.0
+var phase_timer_wait_time: float = 40.0
 
 # setting for game controller rumbles
 var controller_rumbles_allowed: bool = true

@@ -23,4 +23,4 @@ func reset_for_new_game() -> void:
 	GameData.phase = 0
 	GameData.boss_count = 0
 	
-	GameData.phase_timer_wait_time = 20.0
+	GameData.phase_timer_wait_time = 40.0

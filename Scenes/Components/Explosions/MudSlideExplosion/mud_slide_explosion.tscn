@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kbfl2dpt6cra"]
 
 [ext_resource type="Script" uid="uid://j4t5v26b86mq" path="res://Scenes/Components/Explosions/MudSlideExplosion/mud_slide_explosion.gd" id="1_nnos1"]
-[ext_resource type="AudioStream" uid="uid://der08ffdq1fm1" path="res://Assets/Audio/SoundEfffects/large-underwater-explosion.ogg" id="3_58gi2"]
+[ext_resource type="AudioStream" uid="uid://e3c641843bi1" path="res://Assets/Audio/SoundEfffects/large-underwater-explosion.mp3" id="3_58gi2"]
 [ext_resource type="PackedScene" uid="uid://476u8bpqhmtu" path="res://Scenes/Components/Explosions/MudSlideExplosion/mud_piece.tscn" id="3_yx0ll"]
 
 [node name="MudSlideExplosion" type="Node2D" unique_id=244933110]

@@ -9,6 +9,7 @@ script = ExtResource("1_tigow")
 wait_time = 0.1
 
 [node name="LaunchSound" type="AudioStreamPlayer2D" parent="." unique_id=1292844295]
+volume_db = 5.0
 bus = &"SFX"
 
 [connection signal="timeout" from="CoolDownTimer" to="." method="_on_cool_down_timer_timeout"]

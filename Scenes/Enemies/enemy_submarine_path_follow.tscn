@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://ciy7t6vo6ejos" path="res://Scenes/Components/Projectiles/submarine_bomb_projectile.tscn" id="2_dkuyu"]
 [ext_resource type="Texture2D" uid="uid://ma1x1al5ocsa" path="res://Assets/Enemies/unit_submarine.png" id="2_h3as2"]
 [ext_resource type="Script" uid="uid://dfdietm1mq216" path="res://Scenes/Enemies/enemy_submarine_path_follow.gd" id="2_soy8r"]
-[ext_resource type="AudioStream" uid="uid://bx5napqxmpgxk" path="res://Assets/Audio/SoundEfffects/685916_whoosh.ogg" id="4_soy8r"]
+[ext_resource type="AudioStream" uid="uid://cogrd2rkxg0lu" path="res://Assets/Audio/SoundEfffects/685916_whoosh.wav" id="4_soy8r"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4gaiy"]
 radius = 20.0
