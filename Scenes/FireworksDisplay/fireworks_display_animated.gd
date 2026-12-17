@@ -105,3 +105,4 @@ func _on_show_button_timer_timeout() -> void:
 	var tween = main_menu_button.create_tween()
 	tween.tween_property(thanks_label, "modulate:a", 1.0, 5.0)
 	tween.tween_property(main_menu_button, "modulate:a", 1.0, 5.0)
+	main_menu_button.grab_focus.call_deferred()

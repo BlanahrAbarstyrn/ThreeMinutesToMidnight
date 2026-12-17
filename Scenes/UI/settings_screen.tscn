@@ -171,6 +171,10 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+focus_neighbor_top = NodePath("../../../../MarginContainer2/HBoxContainer/MainMenuButton")
+focus_neighbor_bottom = NodePath("../../HBoxContainer2/EffectsHSlider")
+focus_next = NodePath("../../HBoxContainer2/EffectsHSlider")
+focus_previous = NodePath("../../HBoxContainer3/CheckButton")
 theme_override_styles/slider = SubResource("StyleBoxFlat_6m2x1")
 theme_override_styles/grabber_area = SubResource("StyleBoxFlat_34vp5")
 max_value = 1.0
@@ -194,6 +198,10 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+focus_neighbor_top = NodePath("../../HBoxContainer/BackgroundHSlider")
+focus_neighbor_bottom = NodePath("../../HBoxContainer3/CheckButton")
+focus_next = NodePath("../../HBoxContainer3/CheckButton")
+focus_previous = NodePath("../../HBoxContainer/BackgroundHSlider")
 theme_override_styles/slider = SubResource("StyleBoxFlat_6jhrl")
 theme_override_styles/grabber_area = SubResource("StyleBoxFlat_nsb5c")
 max_value = 1.0
@@ -217,6 +225,12 @@ vertical_alignment = 1
 layout_mode = 2
 offset_transform_enabled = true
 offset_transform_scale = Vector2(1.5, 1.5)
+focus_neighbor_left = NodePath("../../HBoxContainer2/EffectsHSlider")
+focus_neighbor_top = NodePath("../../HBoxContainer2/EffectsHSlider")
+focus_neighbor_right = NodePath("../../HBoxContainer/BackgroundHSlider")
+focus_neighbor_bottom = NodePath("../../../../MarginContainer2/HBoxContainer/MainMenuButton")
+focus_next = NodePath("../../HBoxContainer/BackgroundHSlider")
+focus_previous = NodePath("../../HBoxContainer2/EffectsHSlider")
 theme_override_colors/button_checked_color = Color(1, 0.84705883, 0.40392157, 0.5019608)
 theme_override_colors/button_unchecked_color = Color(1, 1, 1, 0.93333334)
 button_pressed = true
@@ -239,13 +253,31 @@ mouse_filter = 2
 [node name="ControlsScreenButton" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=317260747 instance=ExtResource("6_6jhrl")]
 layout_mode = 2
 size_flags_horizontal = 6
+focus_neighbor_left = NodePath("../HowToPlayScreenButton")
+focus_neighbor_top = NodePath("../../../MarginContainer/VBoxContainer/HBoxContainer3/CheckButton")
+focus_neighbor_right = NodePath("../MainMenuButton")
+focus_neighbor_bottom = NodePath("../../../MarginContainer/VBoxContainer/HBoxContainer/BackgroundHSlider")
+focus_next = NodePath("../MainMenuButton")
+focus_previous = NodePath("../HowToPlayScreenButton")
 
 [node name="MainMenuButton" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=525668219 instance=ExtResource("4_nsb5c")]
 layout_mode = 2
 size_flags_horizontal = 6
+focus_neighbor_left = NodePath("../ControlsScreenButton")
+focus_neighbor_top = NodePath("../../../MarginContainer/VBoxContainer/HBoxContainer3/CheckButton")
+focus_neighbor_right = NodePath("../HowToPlayScreenButton")
+focus_neighbor_bottom = NodePath("../../../MarginContainer/VBoxContainer/HBoxContainer/BackgroundHSlider")
+focus_next = NodePath("../HowToPlayScreenButton")
+focus_previous = NodePath("../ControlsScreenButton")
 
 [node name="HowToPlayScreenButton" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=2056525373 instance=ExtResource("5_ds8do")]
 layout_mode = 2
 size_flags_horizontal = 6
+focus_neighbor_left = NodePath("../MainMenuButton")
+focus_neighbor_top = NodePath("../../../MarginContainer/VBoxContainer/HBoxContainer3/CheckButton")
+focus_neighbor_right = NodePath("../ControlsScreenButton")
+focus_neighbor_bottom = NodePath("../../../MarginContainer/VBoxContainer/HBoxContainer/BackgroundHSlider")
+focus_next = NodePath("../ControlsScreenButton")
+focus_previous = NodePath("../MainMenuButton")
 
 [connection signal="toggled" from="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer3/CheckButton" to="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer3/CheckButton" method="_on_toggled"]

@@ -1,14 +1,9 @@
 extends Button
 
 
-
-
 func _on_pressed() -> void:
 	SceneTransition.load_river_screen()
 	reset_for_new_game()
-
-
-
 
 
 func reset_for_new_game() -> void:

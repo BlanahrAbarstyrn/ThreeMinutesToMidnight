@@ -3,10 +3,12 @@ extends Control
 
 @onready var background_h_slider: HSlider = $CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer/BackgroundHSlider
 @onready var effects_h_slider: HSlider = $CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2/EffectsHSlider
+@onready var main_menu_button: Button = $CanvasLayer/MarginContainer2/HBoxContainer/MainMenuButton
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	main_menu_button.grab_focus.call_deferred()
 	slider_setup(background_h_slider, "BGM")
 	slider_setup(effects_h_slider, "SFX")
 	

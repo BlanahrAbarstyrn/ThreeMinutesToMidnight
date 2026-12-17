@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bxtnnrl7h0a6c"]
 
+[ext_resource type="Script" uid="uid://cq413ib8bx3vp" path="res://Scenes/UI/how_to_play_screen.gd" id="1_e5stq"]
 [ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="1_tgv01"]
 [ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="2_p6qd1"]
 [ext_resource type="FontFile" uid="uid://boas52s4o4eqo" path="res://Assets/Fonts/FuturaHand.ttf" id="3_ete7n"]
@@ -24,6 +25,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+script = ExtResource("1_e5stq")
 
 [node name="ForegroundStars" type="CPUParticles2D" parent="." unique_id=591342725]
 position = Vector2(591, 352)
@@ -179,11 +181,29 @@ layout_mode = 2
 [node name="ControlsScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1056883365 instance=ExtResource("6_e5stq")]
 layout_mode = 2
 size_flags_horizontal = 6
+focus_neighbor_left = NodePath("../SettingsButton")
+focus_neighbor_top = NodePath("../SettingsButton")
+focus_neighbor_right = NodePath("../MainMenuButton")
+focus_neighbor_bottom = NodePath("../MainMenuButton")
+focus_next = NodePath("../MainMenuButton")
+focus_previous = NodePath("../SettingsButton")
 
 [node name="MainMenuButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=525668219 instance=ExtResource("4_e5stq")]
 layout_mode = 2
 size_flags_horizontal = 6
+focus_neighbor_left = NodePath("../ControlsScreenButton")
+focus_neighbor_top = NodePath("../ControlsScreenButton")
+focus_neighbor_right = NodePath("../SettingsButton")
+focus_neighbor_bottom = NodePath("../SettingsButton")
+focus_next = NodePath("../SettingsButton")
+focus_previous = NodePath("../ControlsScreenButton")
 
 [node name="SettingsButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1280780642 instance=ExtResource("6_ete7n")]
 layout_mode = 2
 size_flags_horizontal = 6
+focus_neighbor_left = NodePath("../MainMenuButton")
+focus_neighbor_top = NodePath("../MainMenuButton")
+focus_neighbor_right = NodePath("../ControlsScreenButton")
+focus_neighbor_bottom = NodePath("../ControlsScreenButton")
+focus_next = NodePath("../ControlsScreenButton")
+focus_previous = NodePath("../MainMenuButton")

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://o4f0m5xhvdc1"]
 
+[ext_resource type="Script" uid="uid://cw6m485dg6y2h" path="res://Scenes/TitleScreen/title_screen.gd" id="1_qveh3"]
 [ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="1_xw5ij"]
 [ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="2_063bj"]
 [ext_resource type="PackedScene" uid="uid://damrvp2iusger" path="res://Scenes/UI/play_button.tscn" id="3_063bj"]
@@ -26,6 +27,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+script = ExtResource("1_qveh3")
 
 [node name="ForegroundStars" type="CPUParticles2D" parent="." unique_id=189022494]
 position = Vector2(591, 352)
@@ -109,6 +111,12 @@ theme_override_constants/separation = 150
 
 [node name="PlayButton" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1280780642 instance=ExtResource("3_063bj")]
 layout_mode = 2
+focus_neighbor_left = NodePath("../HBoxContainer/ControlsScreenButton")
+focus_neighbor_top = NodePath("../HBoxContainer/ControlsScreenButton")
+focus_neighbor_right = NodePath("../HBoxContainer/ControlsScreenButton")
+focus_neighbor_bottom = NodePath("../HBoxContainer/ControlsScreenButton")
+focus_next = NodePath("../HBoxContainer/ControlsScreenButton")
+focus_previous = NodePath("../HBoxContainer/ControlsScreenButton")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1224913794]
 layout_mode = 2
@@ -117,19 +125,39 @@ size_flags_vertical = 3
 [node name="ControlsScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=525668219 instance=ExtResource("5_063bj")]
 layout_mode = 2
 size_flags_horizontal = 6
-text = "controls"
+focus_neighbor_left = NodePath("../CreditsButton")
+focus_neighbor_top = NodePath("../../PlayButton")
+focus_neighbor_right = NodePath("../SettingsButton")
+focus_neighbor_bottom = NodePath("../../PlayButton")
+focus_next = NodePath("../SettingsButton")
+focus_previous = NodePath("../CreditsButton")
 
 [node name="SettingsButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=382675568 instance=ExtResource("5_w03pj")]
 layout_mode = 2
 size_flags_horizontal = 6
-text = "settings"
+focus_neighbor_left = NodePath("../ControlsScreenButton")
+focus_neighbor_top = NodePath("../../PlayButton")
+focus_neighbor_right = NodePath("../HowToPlayScreenButton")
+focus_neighbor_bottom = NodePath("../../PlayButton")
+focus_next = NodePath("../HowToPlayScreenButton")
+focus_previous = NodePath("../ControlsScreenButton")
 
 [node name="HowToPlayScreenButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=536566276 instance=ExtResource("6_063bj")]
 layout_mode = 2
 size_flags_horizontal = 6
-text = "how to play"
+focus_neighbor_left = NodePath("../SettingsButton")
+focus_neighbor_top = NodePath("../../PlayButton")
+focus_neighbor_right = NodePath("../CreditsButton")
+focus_neighbor_bottom = NodePath("../../PlayButton")
+focus_next = NodePath("../CreditsButton")
+focus_previous = NodePath("../SettingsButton")
 
 [node name="CreditsButton" parent="CanvasLayer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=2023406501 instance=ExtResource("8_srlkp")]
 layout_mode = 2
 size_flags_horizontal = 6
-text = "credits"
+focus_neighbor_left = NodePath("../HowToPlayScreenButton")
+focus_neighbor_top = NodePath("../../PlayButton")
+focus_neighbor_right = NodePath("../ControlsScreenButton")
+focus_neighbor_bottom = NodePath("../../PlayButton")
+focus_next = NodePath("../ControlsScreenButton")
+focus_previous = NodePath("../HowToPlayScreenButton")
