@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://55sxqtl8for3" path="res://Scenes/Components/Projectiles/rescue_boat_projectile.tscn" id="9_obfue"]
 [ext_resource type="PackedScene" uid="uid://cxwm48vat68t0" path="res://Scenes/Components/HitBox/hit_box.tscn" id="10_obfue"]
 [ext_resource type="AudioStream" uid="uid://cs2xs2b3yiplr" path="res://Assets/Audio/SoundEfffects/punch 5.ogg" id="11_ssat0"]
+[ext_resource type="AudioStream" uid="uid://djhraknfdjcrj" path="res://Assets/Audio/SoundEfffects/mistake-sound.mp3" id="13_y8o7p"]
 
 [sub_resource type="Gradient" id="Gradient_qsdye"]
 offsets = PackedFloat32Array(0, 0.086904764, 1)
@@ -63,5 +64,8 @@ damage_dealt = 0
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1519034259]
 rect = Rect2(-36, -60, 71, 121)
+
+[node name="HitSound" type="AudioStreamPlayer" parent="." unique_id=169387443]
+stream = ExtResource("13_y8o7p")
 
 [connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]

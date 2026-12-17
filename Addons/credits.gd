@@ -13,7 +13,7 @@ var credits_data = [
 	{"role": "", "url": "", "name": "",},
 	{"role": "Artist (Fireworks Show Assets)", "url": "", "name": "AeryPear"},
 	{"role": "", "url": "", "name": "",},
-	{"role": "Artist (Tile and Asset Kits)", "url": "https://kenney.nl/", "name": "Kenny Vleugels"},
+	{"role": "Artist (Tile and Asset Kits)", "url": "https://kenney.nl/", "name": "Kenney Vleugels"},
 	{"role": "", "url": "", "name": "",},
 	{"role": "Artist (Cosmic Time - Magic Effect)", "url": "https://opengameart.org/content/cosmic-time-magic-effect", "name": "Cethiel"},
 	{"role": "", "url": "", "name": "",},
@@ -24,8 +24,6 @@ var credits_data = [
 	{"role": "Foley Artist", "url": "https://pixabay.com/users/universfield-28281460/", "name": "Universfied"},
 	{"role": "", "url": "", "name": "",},
 	{"role": "Foley Artist", "url": "https://pixabay.com/users/farshad_hamzavi-45259344/", "name": "Farshad Hamzavi"},
-	{"role": "", "url": "", "name": "",},
-	{"role": "Foley Artist", "url": "https://pixabay.com/users/loswin23-15879800/", "name": "Jennifer Wilson"},
 	{"role": "", "url": "", "name": "",},
 	{"role": "Foley Artist", "url": "https://pixabay.com/users/freesound_community-46691455/", "name": "freesound_community"},
 	{"role": "", "url": "", "name": "",},
@@ -45,6 +43,8 @@ var credits_data = [
 	{"role": "", "url": "", "name": "",},
 	{"role": "Foley Artist", "url": "https://pixabay.com/users/audiobay_bgm-36414218/", "name": "AudioBay_BGM"},
 	{"role": "", "url": "", "name": "",},
+	{"role": "Foley Artist", "url": "https://pixabay.com/users/lesiakower-25701529/", "name": "Lesiakower"},
+	{"role": "", "url": "", "name": "",},
 	{"role": "", "url": "", "name": "",},
 	{"role": "", "url": "", "name": "Made for"},
 	{"role": "", "url": "", "name": "One Month - One Game #4 Game Jam"},
@@ -62,6 +62,7 @@ func _ready() -> void:
 			role_label.add_theme_color_override("font_color", Color.GRAY)
 			credits_container.add_child(role_label)
 		
+		# modified original template to add url entry
 		if entry["url"] != "":
 			var url_label = Label.new()
 			url_label.text = entry["url"]

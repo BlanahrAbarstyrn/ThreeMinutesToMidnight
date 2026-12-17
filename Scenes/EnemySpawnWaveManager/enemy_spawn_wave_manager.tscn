@@ -13,65 +13,65 @@
 [sub_resource type="Resource" id="Resource_ofl6g"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("3_4gaiy")
-enemy_count = 2
+enemy_count = 4
 spawn_interval = 2.0
-wave_interval = 4.0
+wave_interval = 8.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_wrx8h"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("4_onb84")
-enemy_count = 2
-spawn_interval = 2.5
-wave_interval = 4.0
+enemy_count = 3
+spawn_interval = 1.5
+wave_interval = 8.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_y3yvh"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("5_e8q7j")
-enemy_count = 2
-spawn_interval = 2.5
-wave_interval = 4.0
+enemy_count = 4
+spawn_interval = 1.25
+wave_interval = 8.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_jbi1a"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("6_pq1q2")
-enemy_count = 2
-spawn_interval = 2.5
+enemy_count = 3
+spawn_interval = 1.5
+wave_interval = 8.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_onb84"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("5_e8q7j")
+enemy_count = 4
+spawn_interval = 1.25
 wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_j0nb5"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("3_4gaiy")
-enemy_count = 4
-spawn_interval = 2.0
-wave_interval = 6.0
-metadata/_custom_type_script = "uid://ckeh6a7bia48s"
-
-[sub_resource type="Resource" id="Resource_4gaiy"]
-script = ExtResource("2_j0nb5")
-enemy_scene = ExtResource("4_onb84")
-enemy_count = 3
-spawn_interval = 2.0
-wave_interval = 6.0
-metadata/_custom_type_script = "uid://ckeh6a7bia48s"
-
-[sub_resource type="Resource" id="Resource_onb84"]
-script = ExtResource("2_j0nb5")
-enemy_scene = ExtResource("5_e8q7j")
-enemy_count = 2
-spawn_interval = 2.5
-wave_interval = 6.0
+enemy_count = 5
+spawn_interval = 1.25
+wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_e8q7j"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("6_pq1q2")
-enemy_count = 2
+enemy_count = 5
 spawn_interval = 1.5
-wave_interval = 6.0
+wave_interval = 4.0
+metadata/_custom_type_script = "uid://ckeh6a7bia48s"
+
+[sub_resource type="Resource" id="Resource_4gaiy"]
+script = ExtResource("2_j0nb5")
+enemy_scene = ExtResource("4_onb84")
+enemy_count = 5
+spawn_interval = 1.5
+wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_pq1q2"]
@@ -93,7 +93,7 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 [sub_resource type="Resource" id="Resource_o00uo"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("5_e8q7j")
-enemy_count = 3
+enemy_count = 4
 spawn_interval = 1.5
 wave_interval = 6.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
@@ -101,7 +101,7 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 [sub_resource type="Resource" id="Resource_w5u82"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("6_pq1q2")
-enemy_count = 3
+enemy_count = 5
 spawn_interval = 1.5
 wave_interval = 6.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
@@ -116,73 +116,73 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Curve2D" id="Curve2D_rwkru"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 239, -62, 0, 0, 0, 0, 439, 95, 0, 0, 0, 0, 734, 94, 0, 0, 0, 0, 450, 359, 0, 0, 0, 0, 1038, 864)
+"points": PackedVector2Array(0, 0, 0, 0, 202, -389, -288.60342, -112.09151, 288.60342, 112.09151, 642, -137, 10.307265, 230.62506, -10.307265, -230.62506, 1420, -291, 398.11813, -256.39322, -398.11813, 256.39322, 484, -345, 0, 0, 0, 0, 1601, -25)
 }
 point_count = 5
 
 [sub_resource type="Curve2D" id="Curve2D_j0nb5"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 589, -68, 0, 0, 0, 0, 405, 212, 0, 0, 0, 0, 179, 314, 0, 0, 0, 0, 351, 560, 0, 0, 0, 0, 154, 857)
+"points": PackedVector2Array(0, 0, 0, 0, 912, -104, 5.8080006, -202.31201, -5.8080006, 202.31201, 1104, 192, 57.499203, -292.82, -57.499203, 292.82, 88, 160, 59.266777, -350.44702, -59.266777, 350.44702, 1100, 206, 0, 0, 0, 0, -78, 415)
 }
 point_count = 5
 
 [sub_resource type="Curve2D" id="Curve2D_4gaiy"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 996, -73, 0, 0, 0, 0, 722, 222, 0, 0, 0, 0, 1011, 453, 0, 0, 0, 0, 648, 854)
+"points": PackedVector2Array(0, 0, 0, 0, 640, 301, 31.124918, -192.97449, -31.124918, 192.97449, 866, 365, -365.19904, 220.77948, 365.19904, -220.77948, 1231, 401, -310.41916, 294.4417, 310.41916, -294.4417, 1754, 451, 0, 0, 0, 0, 2047, 242)
 }
-point_count = 4
+point_count = 5
 
 [sub_resource type="Curve2D" id="Curve2D_onb84"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 820, -77, 0, 0, 0, 0, 1035, 139, 0, 0, 0, 0, 382, 844)
+"points": PackedVector2Array(0, 0, 0, 0, -96, 104, -59.34484, -312.70166, 59.34484, 312.70166, 1056, 288, 0, 0, 0, 0, -93, 460)
 }
 point_count = 3
 
 [sub_resource type="Curve2D" id="Curve2D_l2cea"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 105, -82, 0, 0, 0, 0, 1124, 918)
+"points": PackedVector2Array(0, 0, 0, 0, -80, 79, 0, 0, 0, 0, 1281, 501)
 }
 point_count = 2
 
 [sub_resource type="Curve2D" id="Curve2D_g7r53"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1123, -115, 0, 0, 0, 0, 132, 871)
+"points": PackedVector2Array(0, 0, 0, 0, -78, 518, 0, 0, 0, 0, 1258, 94)
 }
 point_count = 2
 
 [sub_resource type="Curve2D" id="Curve2D_yf3hf"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -77, 71, 0, 0, 0, 0, 205, 81, 0, 0, 0, 0, 277, 217, 0, 0, 0, 0, 565, 217, 0, 0, 0, 0, 773, 309, 0, 0, 0, 0, 1034, 310, 0, 0, 0, 0, 565, 82, 0, 0, 0, 0, 137, 358, 0, 0, 0, 0, 514, 384, 0, 0, 0, 0, 515, 537, 0, 0, 0, 0, 1007, 537, 0, 0, 0, 0, 1005, 723, 0, 0, 0, 0, 121, 475, 0, 0, 0, 0, 611, 860)
+"points": PackedVector2Array(0, 0, 0, 0, -77, 71, -138.74867, 272.82043, 138.74867, -272.82043, 1034, 310, 274.3794, 12.471791, -274.3794, -12.471791, 565, 82, -20.26666, -221.3743, 20.26666, 221.3743, 169, 251, 98.215355, -358.564, -98.215355, 358.564, 1083, 342, 0, 0, 0, 0, -98, 426)
 }
-point_count = 14
+point_count = 6
 
 [sub_resource type="Curve2D" id="Curve2D_5aeei"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1285, 79, 0, 0, 0, 0, 611, 66, 0, 0, 0, 0, 611, 465, 0, 0, 0, 0, 120, 445, 0, 0, 0, 0, 147, 219, 0, 0, 0, 0, 1055, 252, 0, 0, 0, 0, 1056, 541, 0, 0, 0, 0, 145, 603, 0, 0, 0, 0, 131, 857)
+"points": PackedVector2Array(0, 0, 0, 0, 1285, 79, 339.85632, -1.5589739, -339.85632, 1.5589739, 611, 66, 678.1536, -110.68715, -678.1536, 110.68715, 611, 465, -106.29366, 143.14214, 106.29366, -143.14214, 147, 219, -90.703926, -104.87641, 90.703926, 104.87641, 1055, 252, 196.99759, -43.934715, -196.99759, 43.934715, 1056, 541, 0, 0, 0, 0, 145, 603, 0, 0, 0, 0, -69, 604)
 }
-point_count = 9
+point_count = 8
 
 [sub_resource type="Curve2D" id="Curve2D_e8q7j"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1086, 864, 0, 0, 0, 0, 1069, 479, 0, 0, 0, 0, 113, 475, 0, 0, 0, 0, 111, 253, 0, 0, 0, 0, 1075, 226, 0, 0, 0, 0, 1075, -68)
+"points": PackedVector2Array(0, 0, 0, 0, -76, 201, -40.434128, 252.6246, 40.434128, -252.6246, 1123, 369, 121.8834, -178.57335, -121.8834, 178.57335, 594, 232, -100.624664, 359.9812, 100.624664, -359.9812, 111, 253, -83.61768, 119.048904, 83.61768, -119.048904, 1075, 226, 0, 0, 0, 0, 1075, -68)
 }
 point_count = 6
 
 [sub_resource type="Curve2D" id="Curve2D_pq1q2"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 576, -77, 0, 0, 0, 0, 580, 343, 0, 0, 0, 0, 141, 361, 0, 0, 0, 0, 1056, 338, 0, 0, 0, 0, 141, 392, 0, 0, 0, 0, 128, 888)
+"points": PackedVector2Array(0, 0, 0, 0, 576, -77, 339.54453, -341.2594, -339.54453, 341.2594, 580, 343, 82.31382, 248.65634, -82.31382, -248.65634, 141, 361, 30.867683, -439.00705, -30.867683, 439.00705, 1056, 338, 124.581604, -243.8392, -124.581604, 243.8392, 141, 392, 0, 0, 0, 0, 128, 888)
 }
 point_count = 6
 
 [sub_resource type="Curve2D" id="Curve2D_8xq31"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 577, 868, 0, 0, 0, 0, 577, 642, 0, 0, 0, 0, 1028, 625, 0, 0, 0, 0, 1061, 96, 0, 0, 0, 0, 300, 85, 0, 0, 0, 0, 300, 863)
+"points": PackedVector2Array(0, 0, 0, 0, -95, 690, -103.45917, 143.14214, 103.45917, -143.14214, 157, 551, -179.9906, 90.703926, 179.9906, -90.703926, 999, 516, 133.22139, 111.96266, -133.22139, -111.96266, 1016, 131, 56.68995, -282.0325, -56.68995, 282.0325, 118, 276, 0, 0, 0, 0, 1290, 552)
 }
 point_count = 6
 
 [sub_resource type="Curve2D" id="Curve2D_o00uo"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1000, -67, 0, 0, 0, 0, 964, 143, 0, 0, 0, 0, 115, 58, 0, 0, 0, 0, 1000, 537, 0, 0, 0, 0, 467, 567, 0, 0, 0, 0, 441, 842)
+"points": PackedVector2Array(0, 0, 0, 0, 1111, -89, 196.99759, -153.06288, -196.99759, 153.06288, 964, 143, 170.06985, -233.84605, -170.06985, 233.84605, 105, 154, 89.286674, -274.9463, -89.286674, 274.9463, 1130, 419, 323.13275, -136.0559, -323.13275, 136.0559, 221, 478, 0, 0, 0, 0, 256, 862)
 }
 point_count = 6
 
@@ -203,14 +203,14 @@ script = ExtResource("1_rwkru")
 phase_one_paths_list = [NodePath("PhaseOnePaths/OnePath2D"), NodePath("PhaseOnePaths/OnePath2D2"), NodePath("PhaseOnePaths/OnePath2D3"), NodePath("PhaseOnePaths/OnePath2D4")]
 phase_one_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_ofl6g"), SubResource("Resource_wrx8h"), SubResource("Resource_y3yvh"), SubResource("Resource_jbi1a")])
 phase_two_paths_list = [NodePath("PhaseTwoPaths/TwoPath2D"), NodePath("PhaseTwoPaths/TwoPath2D2"), NodePath("PhaseTwoPaths/TwoPath2D3"), NodePath("PhaseTwoPaths/TwoPath2D4")]
-phase_two_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_j0nb5"), SubResource("Resource_4gaiy"), SubResource("Resource_onb84"), SubResource("Resource_e8q7j")])
+phase_two_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_onb84"), SubResource("Resource_j0nb5"), SubResource("Resource_e8q7j"), SubResource("Resource_4gaiy")])
 phase_three_paths_list = [NodePath("PhaseThreePaths/ThreePath2D"), NodePath("PhaseThreePaths/ThreePath2D2"), NodePath("PhaseThreePaths/ThreePath2D3"), NodePath("PhaseThreePaths/ThreePath2D4")]
 phase_three_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_pq1q2"), SubResource("Resource_8xq31"), SubResource("Resource_o00uo"), SubResource("Resource_w5u82")])
 phase_boss_paths_list = [NodePath("PhaseBossPaths/BossPath2D"), NodePath("PhaseBossPaths/BossPath2D2")]
 phase_boss_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_dkuyu")])
 
 [node name="PhaseTimer" type="Timer" parent="." unique_id=2033851746]
-wait_time = 60.0
+wait_time = 75.0
 one_shot = true
 
 [node name="PhaseCoolDownTimer" type="Timer" parent="." unique_id=1001263000]
@@ -218,7 +218,7 @@ wait_time = 15.0
 one_shot = true
 
 [node name="WaveTimer" type="Timer" parent="." unique_id=1015084846]
-wait_time = 20.0
+wait_time = 40.0
 one_shot = true
 
 [node name="EnemyShipTimer" type="Timer" parent="." unique_id=518155675]
@@ -227,12 +227,15 @@ one_shot = true
 [node name="PhaseOnePaths" type="Node" parent="." unique_id=330242141]
 
 [node name="OnePath2D" type="Path2D" parent="PhaseOnePaths" unique_id=939396387]
+position = Vector2(-317, 610)
 curve = SubResource("Curve2D_rwkru")
 
 [node name="OnePath2D2" type="Path2D" parent="PhaseOnePaths" unique_id=357849086]
+position = Vector2(0, 24)
 curve = SubResource("Curve2D_j0nb5")
 
 [node name="OnePath2D3" type="Path2D" parent="PhaseOnePaths" unique_id=2058878717]
+position = Vector2(-749, -167)
 curve = SubResource("Curve2D_4gaiy")
 
 [node name="OnePath2D4" type="Path2D" parent="PhaseOnePaths" unique_id=721708452]
