@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cudnnlpbo1cio" path="res://Scenes/UI/scene_transition.gd" id="1_w4kej"]
 [ext_resource type="PackedScene" uid="uid://fg7imlcukvjk" path="res://Scenes/Levels/river.tscn" id="2_fbbep"]
-[ext_resource type="PackedScene" uid="uid://byyhx2lv3a3sw" path="res://Scenes/FireworksDisplay/fireworks_display.tscn" id="3_ticgi"]
+[ext_resource type="PackedScene" uid="uid://cje6v512qryva" path="res://Scenes/FireworksDisplay/fireworks_display_animated.tscn" id="3_l0eto"]
 [ext_resource type="PackedScene" uid="uid://b06b0jdlfr3n8" path="res://Scenes/Levels/boss_scene.tscn" id="4_o1veb"]
 [ext_resource type="PackedScene" uid="uid://bnu2umkrby1o" path="res://Scenes/FinalScore/present_final_score.tscn" id="5_o1veb"]
 [ext_resource type="PackedScene" uid="uid://o4f0m5xhvdc1" path="res://Scenes/TitleScreen/title_screen.tscn" id="6_ecmap"]
@@ -104,7 +104,7 @@ _data = {
 [node name="SceneTransition" type="CanvasLayer" unique_id=67064700]
 script = ExtResource("1_w4kej")
 river = ExtResource("2_fbbep")
-fw_display = ExtResource("3_ticgi")
+fw_display = ExtResource("3_l0eto")
 boss = ExtResource("4_o1veb")
 final_score = ExtResource("5_o1veb")
 title_screen = ExtResource("6_ecmap")

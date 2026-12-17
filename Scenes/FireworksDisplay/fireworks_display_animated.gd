@@ -1,18 +1,20 @@
-class_name FireworksDisplay
+class_name FireworksDisplayAnimated
 extends Node2D
 
-@export var fireworks_particles: Array[CPUParticles2D] = []
-@export var chance_spawn: Array[int] = [60, 50, 40, 30]
-@export var wait_time: float = 1.0
+
+@export var firework_animations: Array[PackedScene] = []
+@export var chance_spawn: Array[int] = [40, 50, 50, 50, 60, 30, 20, 10]
 @export var show_time: float = 32.0
+@export var launch_wait_time: float = 1.0
 @export var enabled: bool = true
 
-@onready var show_timer: Timer = $ShowTimer
+@onready var show_duration: Timer = $ShowDuration
 @onready var launch_timer: Timer = $LaunchTimer
 @onready var fireworks_sound: AudioStreamPlayer = $FireworksSound
 @onready var crowd_response_sound: AudioStreamPlayer = $CrowdResponseSound
 @onready var thanks_label: Label = $CanvasLayer/MarginContainer/ThanksLabel
 @onready var main_menu_button: Button = $CanvasLayer/MarginContainer/MainMenuButton
+@onready var show_button_timer: Timer = $ShowButtonTimer
 
 var crowd_sounds: Array[AudioStream] = [
 	preload("uid://drt03ckeq1lyp"), # best, index 0 -
@@ -33,10 +35,9 @@ func _ready() -> void:
 	show_setup()
 
 
-
 func show_setup() -> void:
 	launch_timer.start(randf_range(0.5,1.0))
-	show_timer.start(show_time)
+	show_duration.start(show_time)
 	fireworks_sound.play()
 
 
@@ -74,25 +75,33 @@ func play_crowd_response(index: int) -> void:
 		crowd_response_sound.play()
 
 
-func _on_show_timer_timeout() -> void:
+func _on_show_duration_timeout() -> void:
 	enabled = false
 	fireworks_sound.stop()
 	launch_timer.stop()
-	thanks_label.show()
 	play_crowd_response(crowd_index)
-	main_menu_button.show()
-	main_menu_button.modulate.a = 0.0
-	var tween = main_menu_button.create_tween()
-	tween.tween_property(main_menu_button, "modulate:a", 1.0, 10.0)
+	show_button_timer.start()
 
 
 func _on_launch_timer_timeout() -> void:
-	if !fireworks_particles: return
+	if !firework_animations: return
 	
 	var rng = RandomNumberGenerator.new()
 	var rand_x: float = randf_range(400.0,800.0)
 	var rand_y: float = randf_range(300.0,600.0)
-	var chosen_firework: CPUParticles2D = fireworks_particles[rng.rand_weighted(chance_spawn)]
-	chosen_firework.position = Vector2(rand_x, rand_y)
-	chosen_firework.restart()
-	launch_timer.start(randf_range(0.5,1.0))
+	var chosen_firework: PackedScene = firework_animations[rng.rand_weighted(chance_spawn)]
+	var firework = chosen_firework.instantiate()
+	add_child(firework)
+	firework.position = Vector2(rand_x, rand_y)
+	firework.play("launch")
+	launch_timer.start(randf_range(0.5, 0.75))
+
+
+func _on_show_button_timer_timeout() -> void:
+	thanks_label.show()
+	thanks_label.modulate.a = 0.0
+	main_menu_button.show()
+	main_menu_button.modulate.a = 0.0
+	var tween = main_menu_button.create_tween()
+	tween.tween_property(thanks_label, "modulate:a", 1.0, 5.0)
+	tween.tween_property(main_menu_button, "modulate:a", 1.0, 5.0)

@@ -36,7 +36,7 @@ invincible_duration = 1.0
 
 [node name="ObjectMovementHoming" type="Node" parent="." index="4" unique_id=1849801286]
 script = ExtResource("3_gyhid")
-speed = 100.0
+speed = 200.0
 rotation_speed_degrees = 30.0
 metadata/_custom_type_script = "uid://bfl8l6bauyqwe"
 

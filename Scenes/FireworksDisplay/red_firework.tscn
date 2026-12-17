@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://c23xx58f354n2"]
+
+[ext_resource type="Texture2D" uid="uid://b7y8wde7uu4bd" path="res://Assets/FireworkSpriteSheets/red_Firework.png" id="1_2cs4f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vcjfy"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(0, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_anb6s"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(225, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rrw3v"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(450, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62u75"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(675, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wj5ca"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(900, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mt7q6"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1125, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a0f7e"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1350, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xrw1y"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1575, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jv6m5"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1800, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lw2lv"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(2025, 0, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y8c6m"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(0, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6va3p"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(225, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6tqp3"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(450, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2j1ib"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(675, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6yg61"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(900, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jerkv"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1125, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ncma8"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1350, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ecy8i"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1575, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e8v08"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(1800, 292, 225, 292)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xj7w5"]
+atlas = ExtResource("1_2cs4f")
+region = Rect2(2025, 292, 225, 292)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o27da"]
+animations = [{
+"frames": [{
+"duration": 0.1,
+"texture": SubResource("AtlasTexture_vcjfy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_anb6s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rrw3v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_62u75")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wj5ca")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mt7q6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a0f7e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xrw1y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jv6m5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lw2lv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y8c6m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6va3p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6tqp3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2j1ib")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6yg61")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jerkv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ncma8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ecy8i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e8v08")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xj7w5")
+}],
+"loop": 0,
+"name": &"launch",
+"speed": 8.5
+}]
+
+[node name="RedFirework" type="AnimatedSprite2D" unique_id=1702924823]
+z_index = 1000
+sprite_frames = SubResource("SpriteFrames_o27da")
+animation = &"launch"

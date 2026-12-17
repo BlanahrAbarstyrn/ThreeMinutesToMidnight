@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://cje6v512qryva"]
+
+[ext_resource type="AudioStream" uid="uid://60ceqab5b7ns" path="res://Assets/Audio/SoundEfffects/FireworksShow/fireworks.ogg" id="1_scuig"]
+[ext_resource type="Script" uid="uid://d05kdpgqyh5gj" path="res://Scenes/FireworksDisplay/fireworks_display_animated.gd" id="1_u7yrq"]
+[ext_resource type="Texture2D" uid="uid://dr2efo5gr13ql" path="res://Assets/Particles/StarDot.png" id="2_64rmo"]
+[ext_resource type="PackedScene" uid="uid://c23xx58f354n2" path="res://Scenes/FireworksDisplay/red_firework.tscn" id="3_64rmo"]
+[ext_resource type="Gradient" uid="uid://dxrem84k2slwb" path="res://Resources/BackgroundStars.tres" id="3_jk37y"]
+[ext_resource type="PackedScene" uid="uid://dlo25jfgwnnpw" path="res://Scenes/FireworksDisplay/yellow_firework.tscn" id="4_jk37y"]
+[ext_resource type="Texture2D" uid="uid://dgllcy4xxm804" path="res://Assets/Particles/flame_04.png" id="4_wtb68"]
+[ext_resource type="Gradient" uid="uid://dmjvd7onl1ls6" path="res://Resources/color_ramp.tres" id="5_7xh41"]
+[ext_resource type="PackedScene" uid="uid://b8inuec7k82kv" path="res://Scenes/FireworksDisplay/blue_firework.tscn" id="5_wtb68"]
+[ext_resource type="PackedScene" uid="uid://bi3wm7kwgim83" path="res://Scenes/FireworksDisplay/pink_firework.tscn" id="6_7xh41"]
+[ext_resource type="Gradient" uid="uid://byuivk4aplhd5" path="res://Resources/fog.tres" id="6_5503y"]
+[ext_resource type="PackedScene" uid="uid://f7w8tea5kblf" path="res://Scenes/FireworksDisplay/green_firework.tscn" id="7_5503y"]
+[ext_resource type="FontFile" uid="uid://duu5pp68lfy8s" path="res://Assets/Fonts/Magiera Script.ttf" id="7_di6uw"]
+[ext_resource type="PackedScene" uid="uid://cix52tewgjv00" path="res://Scenes/UI/main_menu_button.tscn" id="8_bh3w5"]
+[ext_resource type="PackedScene" uid="uid://cmoemvu54mk4p" path="res://Scenes/FireworksDisplay/orange_firework.tscn" id="8_di6uw"]
+[ext_resource type="PackedScene" uid="uid://csdlwnn63c2kh" path="res://Scenes/FireworksDisplay/purple_firework.tscn" id="9_bh3w5"]
+[ext_resource type="PackedScene" uid="uid://dtqe6s22ug5n0" path="res://Scenes/FireworksDisplay/original_firework.tscn" id="10_k471t"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1stwa"]
+font = ExtResource("7_di6uw")
+font_size = 96
+font_color = Color(1.2198138, 0.8475134, 0.4058008, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_eukdf"]
+font = ExtResource("7_di6uw")
+font_size = 48
+font_color = Color(1.2198138, 0.8475134, 0.4058008, 1)
+
+[node name="FireworksDisplayAnimated" type="Node2D" unique_id=1163928368]
+script = ExtResource("1_u7yrq")
+firework_animations = Array[PackedScene]([ExtResource("10_k471t"), ExtResource("3_64rmo"), ExtResource("5_wtb68"), ExtResource("7_5503y"), ExtResource("4_jk37y"), ExtResource("8_di6uw"), ExtResource("6_7xh41"), ExtResource("9_bh3w5")])
+
+[node name="FireworksSound" type="AudioStreamPlayer" parent="." unique_id=1969600345]
+stream = ExtResource("1_scuig")
+bus = &"BGM"
+
+[node name="CrowdResponseSound" type="AudioStreamPlayer" parent="." unique_id=1203596655]
+bus = &"BGM"
+
+[node name="BackgroundStars" type="CPUParticles2D" parent="." unique_id=240784999]
+position = Vector2(601, 368)
+amount = 150
+texture = ExtResource("2_64rmo")
+lifetime = 40.0
+preprocess = 40.0
+emission_shape = 3
+emission_rect_extents = Vector2(700, 450)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 2.5
+initial_velocity_max = 5.0
+scale_amount_min = 0.3
+scale_amount_max = 0.6
+color_ramp = ExtResource("3_jk37y")
+
+[node name="ForegroundStars" type="CPUParticles2D" parent="." unique_id=534112431]
+position = Vector2(591, 352)
+texture = ExtResource("2_64rmo")
+emission_shape = 3
+emission_rect_extents = Vector2(720, 540)
+direction = Vector2(0, -1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 8.0
+initial_velocity_max = 12.0
+scale_amount_min = 0.8
+scale_amount_max = 1.2
+color_initial_ramp = ExtResource("3_jk37y")
+
+[node name="Fog" type="CPUParticles2D" parent="." unique_id=866585345]
+position = Vector2(602, 1075)
+amount = 10
+texture = ExtResource("4_wtb68")
+lifetime = 15.0
+preprocess = 90.0
+emission_shape = 3
+emission_rect_extents = Vector2(600, 1)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 20.0
+angular_velocity_min = 1.0
+angular_velocity_max = 2.0
+angle_min = -360.0
+angle_max = 360.0
+scale_amount_min = 2.0
+scale_amount_max = 3.0
+color_ramp = ExtResource("5_7xh41")
+color_initial_ramp = ExtResource("6_5503y")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1902580439]
+layer = -10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=496416372]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.011764706, 0, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=292382753]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="HappyNewYearLabel" type="Label" parent="CanvasLayer/MarginContainer" unique_id=840771981]
+layout_mode = 2
+size_flags_vertical = 0
+text = "Happy New Year!!!"
+label_settings = SubResource("LabelSettings_1stwa")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ThanksLabel" type="Label" parent="CanvasLayer/MarginContainer" unique_id=68439004]
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+text = "thanks for playing"
+label_settings = SubResource("LabelSettings_eukdf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MainMenuButton" parent="CanvasLayer/MarginContainer" unique_id=525668219 instance=ExtResource("8_bh3w5")]
+visible = false
+layout_mode = 2
+
+[node name="ShowDuration" type="Timer" parent="." unique_id=534957687]
+wait_time = 32.0
+one_shot = true
+
+[node name="LaunchTimer" type="Timer" parent="." unique_id=734455652]
+one_shot = true
+
+[node name="ShowButtonTimer" type="Timer" parent="." unique_id=1717977327]
+wait_time = 10.0
+one_shot = true
+
+[connection signal="timeout" from="ShowDuration" to="." method="_on_show_duration_timeout"]
+[connection signal="timeout" from="LaunchTimer" to="." method="_on_launch_timer_timeout"]
+[connection signal="timeout" from="ShowButtonTimer" to="." method="_on_show_button_timer_timeout"]
