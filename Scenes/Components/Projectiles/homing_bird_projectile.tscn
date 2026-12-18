@@ -44,4 +44,5 @@ metadata/_custom_type_script = "uid://bfl8l6bauyqwe"
 stream = ExtResource("5_dxad5")
 volume_db = 10.0
 autoplay = true
+bus = &"SFX"
 script = ExtResource("6_dxad5")

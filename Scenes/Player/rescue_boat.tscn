@@ -67,5 +67,6 @@ rect = Rect2(-36, -60, 71, 121)
 
 [node name="HitSound" type="AudioStreamPlayer" parent="." unique_id=169387443]
 stream = ExtResource("13_y8o7p")
+bus = &"SFX"
 
 [connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]
