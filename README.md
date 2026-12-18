@@ -13,10 +13,10 @@
 
 <h2>About the Game</h2>
 <p>
-  The New Year's fireworks show is in jeopardy! All of the rockets and launch powder fell into the river while being transported to the launch site.
+  The New Year's fireworks show is in jeopardy! The firework rockets and launch powder fell into the river while being transported to the launch site.
 </p>
 <p>
-  Rescue as many rockets and barrels as you can before midnight arrives in order to save the show. However, all is not smooth sailing. Enemy boats, seagulls, and a large boat boss all conspire to steal your loot before reaching the launch site.
+  Rescue as many rockets and crates as you can before midnight arrives in order to save the show. However, all is not smooth sailing. Enemy boats, seagulls, and a large boat boss all conspire to steal your loot before reaching the launch site.
 </p>
 <p>
   <strong>Will the crowd cheer at midnight, or will there be crickets?</strong>
