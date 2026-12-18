@@ -1,3 +1,5 @@
+
+<img width="1197" height="804" alt="TitleScreen" src="https://github.com/user-attachments/assets/04bf3819-a564-48b5-b2c2-14b674df5a76" />
 <div align="center">
   <h1>Three Minutes To Midnight</h1>
   <p><em>Rescue the fireworks before the clock strikes midnight!</em></p>
@@ -52,3 +54,9 @@
 <p>
   Distributed under the MIT License. See <code>LICENSE</code> for more information.
 </p>
+<img width="1202" height="802" alt="GamePlay1" src="https://github.com/user-attachments/assets/b1005160-7f61-4e27-b73f-ed25b16e4ceb" />
+<img width="1199" height="802" alt="GamePlay2" src="https://github.com/user-attachments/assets/50a386bf-3803-4e1d-a6fb-ee61405da6d6" />
+<img width="1199" height="802" alt="GamePlay3" src="https://github.com/user-attachments/assets/72d3fd42-53b7-40da-b5bf-bac63a341647" />
+<img width="1209" height="810" alt="GamePlay4" src="https://github.com/user-attachments/assets/01727bc7-4c32-45e3-b28f-8701cf1f95ff" />
+
+
