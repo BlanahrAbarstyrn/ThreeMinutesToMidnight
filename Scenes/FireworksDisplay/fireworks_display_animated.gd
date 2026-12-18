@@ -36,6 +36,10 @@ func _ready() -> void:
 
 
 func show_setup() -> void:
+	if show_time <= 0.0:
+		play_crowd_response(crowd_index)
+		show_button_timer.start()
+		return
 	launch_timer.start(randf_range(0.5,1.0))
 	show_duration.start(show_time)
 	fireworks_sound.play()
@@ -64,7 +68,7 @@ func set_variables_based_on_balance_score() -> void:
 		crowd_index = 3
 		return
 	else:
-		show_time = 0.05
+		show_time = 0.0
 		enabled = false
 		crowd_index = 4
 
@@ -103,6 +107,6 @@ func _on_show_button_timer_timeout() -> void:
 	main_menu_button.show()
 	main_menu_button.modulate.a = 0.0
 	var tween = main_menu_button.create_tween()
-	tween.tween_property(thanks_label, "modulate:a", 1.0, 5.0)
+	tween.tween_property(thanks_label, "modulate:a", 1.0, 2.5)
 	tween.tween_property(main_menu_button, "modulate:a", 1.0, 5.0)
 	main_menu_button.grab_focus.call_deferred()

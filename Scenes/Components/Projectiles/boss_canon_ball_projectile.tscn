@@ -5,3 +5,6 @@
 
 [node name="BossCanonBallProjectile" unique_id=400920510 instance=ExtResource("1_ge600")]
 script = ExtResource("2_pjgl2")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1590158588]
+modulate = Color(2.0905173, 0.8848965, 2.3298683, 1)
