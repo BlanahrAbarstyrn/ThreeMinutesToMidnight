@@ -11,12 +11,10 @@ radius = 45.0
 height = 90.0
 
 [node name="EnemyRedPathFollow" unique_id=790899944 instance=ExtResource("1_a5gkt")]
-loop = true
 _speed = 150.0
 spawn_firework_pickup = ExtResource("2_npbwp")
 
 [node name="Shooter" parent="." index="0" unique_id=227008559]
-shoot_wait = 1.5
 shoot_variance = 0.75
 projectileScene = ExtResource("3_hpm7x")
 launch_effect = ExtResource("4_npbwp")

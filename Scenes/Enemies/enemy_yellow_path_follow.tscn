@@ -11,11 +11,11 @@ radius = 45.0
 height = 90.0
 
 [node name="EnemyYellowPathFollow" unique_id=790899944 instance=ExtResource("1_vj3we")]
-loop = true
 _speed = 160.0
 spawn_firework_pickup = ExtResource("2_v4lih")
 
 [node name="Shooter" parent="." index="0" unique_id=227008559]
+shoot_wait = 5.0
 shoot_variance = 0.1
 projectileScene = ExtResource("4_23uoo")
 launch_effect = ExtResource("4_v4lih")

@@ -4,6 +4,7 @@ extends Button
 func _on_pressed() -> void:
 	SceneTransition.load_river_screen()
 	reset_for_new_game()
+	print("Phase wait time on play: ", GameData.phase_timer_wait_time)
 
 
 func reset_for_new_game() -> void:
@@ -18,4 +19,3 @@ func reset_for_new_game() -> void:
 	GameData.phase = 0
 	GameData.boss_count = 0
 	
-	GameData.phase_timer_wait_time = 40.0

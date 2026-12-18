@@ -13,39 +13,39 @@
 [sub_resource type="Resource" id="Resource_ofl6g"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("3_4gaiy")
-enemy_count = 4
-spawn_interval = 2.0
-wave_interval = 8.0
+enemy_count = 10
+spawn_interval = 1.0
+wave_interval = 5.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_wrx8h"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("4_onb84")
-enemy_count = 3
-spawn_interval = 1.5
-wave_interval = 8.0
+enemy_count = 10
+spawn_interval = 1.0
+wave_interval = 5.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_y3yvh"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("5_e8q7j")
-enemy_count = 4
-spawn_interval = 1.25
-wave_interval = 8.0
+enemy_count = 10
+spawn_interval = 1.0
+wave_interval = 5.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_jbi1a"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("6_pq1q2")
-enemy_count = 3
-spawn_interval = 1.5
-wave_interval = 8.0
+enemy_count = 10
+spawn_interval = 1.0
+wave_interval = 5.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_onb84"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("5_e8q7j")
-enemy_count = 4
+enemy_count = 8
 spawn_interval = 1.25
 wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
@@ -53,7 +53,7 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 [sub_resource type="Resource" id="Resource_j0nb5"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("3_4gaiy")
-enemy_count = 5
+enemy_count = 7
 spawn_interval = 1.25
 wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
@@ -61,7 +61,7 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 [sub_resource type="Resource" id="Resource_e8q7j"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("6_pq1q2")
-enemy_count = 5
+enemy_count = 9
 spawn_interval = 1.5
 wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
@@ -69,7 +69,7 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 [sub_resource type="Resource" id="Resource_4gaiy"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("4_onb84")
-enemy_count = 5
+enemy_count = 8
 spawn_interval = 1.5
 wave_interval = 4.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
@@ -77,33 +77,33 @@ metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 [sub_resource type="Resource" id="Resource_pq1q2"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("3_4gaiy")
-enemy_count = 5
+enemy_count = 8
 spawn_interval = 1.0
-wave_interval = 6.0
+wave_interval = 3.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_8xq31"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("4_onb84")
-enemy_count = 4
+enemy_count = 9
 spawn_interval = 1.5
-wave_interval = 6.0
+wave_interval = 3.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_o00uo"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("5_e8q7j")
-enemy_count = 4
+enemy_count = 7
 spawn_interval = 1.5
-wave_interval = 6.0
+wave_interval = 3.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_w5u82"]
 script = ExtResource("2_j0nb5")
 enemy_scene = ExtResource("6_pq1q2")
-enemy_count = 5
+enemy_count = 6
 spawn_interval = 1.5
-wave_interval = 6.0
+wave_interval = 3.0
 metadata/_custom_type_script = "uid://ckeh6a7bia48s"
 
 [sub_resource type="Resource" id="Resource_dkuyu"]
@@ -152,15 +152,15 @@ point_count = 2
 
 [sub_resource type="Curve2D" id="Curve2D_yf3hf"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -77, 71, -138.74867, 272.82043, 138.74867, -272.82043, 1034, 310, 274.3794, 12.471791, -274.3794, -12.471791, 565, 82, -20.26666, -221.3743, 20.26666, 221.3743, 169, 251, 98.215355, -358.564, -98.215355, 358.564, 1083, 342, 0, 0, 0, 0, -98, 426)
+"points": PackedVector2Array(0, 0, 0, 0, -77, 71, -138.74867, 272.82043, 138.74867, -272.82043, 1086, 431, 274.3794, 12.471791, -274.3794, -12.471791, 565, 82, -20.26666, -221.3743, 20.26666, 221.3743, 135, 394, -2.4093094, -1.4172974, 2.4093094, 1.4172974, 1275, 466)
 }
-point_count = 6
+point_count = 5
 
 [sub_resource type="Curve2D" id="Curve2D_5aeei"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1285, 79, 339.85632, -1.5589739, -339.85632, 1.5589739, 611, 66, 678.1536, -110.68715, -678.1536, 110.68715, 611, 465, -106.29366, 143.14214, 106.29366, -143.14214, 147, 219, -90.703926, -104.87641, 90.703926, 104.87641, 1055, 252, 196.99759, -43.934715, -196.99759, 43.934715, 1056, 541, 0, 0, 0, 0, 145, 603, 0, 0, 0, 0, -69, 604)
+"points": PackedVector2Array(0, 0, 0, 0, 1285, 79, 678.1536, -110.68715, -678.1536, 110.68715, 611, 465, -106.29366, 143.14214, 106.29366, -143.14214, 147, 219, -90.703926, -104.87641, 90.703926, 104.87641, 1055, 252, 196.99759, -43.934715, -196.99759, 43.934715, 969, 526, 0, 0, 0, 0, 145, 603, 0, 0, 0, 0, -69, 604)
 }
-point_count = 8
+point_count = 7
 
 [sub_resource type="Curve2D" id="Curve2D_e8q7j"]
 _data = {
@@ -210,7 +210,6 @@ phase_boss_paths_list = [NodePath("PhaseBossPaths/BossPath2D"), NodePath("PhaseB
 phase_boss_wave_list = Array[ExtResource("2_j0nb5")]([SubResource("Resource_dkuyu")])
 
 [node name="PhaseTimer" type="Timer" parent="." unique_id=2033851746]
-wait_time = 75.0
 one_shot = true
 
 [node name="PhaseCoolDownTimer" type="Timer" parent="." unique_id=1001263000]
@@ -218,7 +217,6 @@ wait_time = 15.0
 one_shot = true
 
 [node name="WaveTimer" type="Timer" parent="." unique_id=1015084846]
-wait_time = 40.0
 one_shot = true
 
 [node name="EnemyShipTimer" type="Timer" parent="." unique_id=518155675]

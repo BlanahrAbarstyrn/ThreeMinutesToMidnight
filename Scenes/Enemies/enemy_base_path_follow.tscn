@@ -16,6 +16,7 @@ _speed = 25.0
 explosion_scene = ExtResource("2_xvc5f")
 spawn_homingbird_scene = ExtResource("3_wtbgd")
 spawn_homingbird_chance = 0.1
+spawn_firework_chance = 0.3
 spawn_powder_scene = ExtResource("4_iglbf")
 spawn_powder_chance = 0.2
 

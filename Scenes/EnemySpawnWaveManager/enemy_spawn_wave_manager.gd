@@ -114,6 +114,7 @@ func start_next_wave() -> void:
 			SceneTransition.play_auld_lang_syne()
 		8:
 			print("Phase _: ", _current_phase)
+			GameData.phase_timer_wait_time = 90.0
 			SceneTransition.stop_auld_lang_syne()
 			spawn_node.process_mode = Node.PROCESS_MODE_DISABLED
 			SceneTransition.load_display_screen()
