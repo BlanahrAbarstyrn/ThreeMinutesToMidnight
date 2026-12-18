@@ -109,7 +109,7 @@ placeholder_text = "FIRST THREE PHASES
 
 Gather rockets and crates as they float downstream.
 
-Enemy boats drop rockets on destruction, and might also spawn a crate or a seagull.
+Enemy boats might spawn a rocket, crate or seagull on destruction.
 
 Colliding with an enemy or being hit by a projectile steals a rocket.
 
@@ -165,7 +165,7 @@ FIREWORKS SHOW
 
 Show length and crowd reaction depend on your balance score and how well the progress bars were balanced.
 
-The score is capped by powder bar. No powder means no show, even if every rocket bar is full."
+The score is capped by the powder bar. No powder means no show, even if every rocket bar is full."
 editable = false
 context_menu_enabled = false
 emoji_menu_enabled = false
