@@ -30,6 +30,9 @@
 
 <h2>How to Play / Development Setup</h2>
 <ol>
+	<li>
+		Play in browser for free on <a href="https://blanahrabarstyrn.itch.io/three-minutes-to-midnight">itch.io</a>. Linux and Windows versions available for download, too.
+	</li>
   <li>
     Download and install 
     <a href="https://godotengine.org/download/">Godot Engine (v4.7.2)</a>.
